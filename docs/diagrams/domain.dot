@@ -1,0 +1,14 @@
+digraph Domain {
+ graph [rankdir=TB, bgcolor="white", pad="0.15", nodesep="0.35", ranksep="0.65"];
+ node [shape=record, fontname="Arial", fontsize=11, color="#34495e", style=filled, fillcolor="#f5f8fa"];
+ edge [fontname="Arial", fontsize=10, color="#34495e"];
+ state [label="{LibraryState|+ Players : IReadOnlyList\<Player\>\l+ Games : IReadOnlyList\<Game\>\l+ Records : IReadOnlyList\<GameplayRecord\>\l|- Validate()\l}"];
+ player [label="{Player|+ Id : Guid [read only]\l+ Username : string [read only]\l|+ Player(id, username)\l}"];
+ game [label="{Game|+ Id : Guid [read only]\l+ Title : string [read only]\l|+ Game(id, title)\l}"];
+ record [label="{GameplayRecord|+ Id : Guid [read only]\l+ PlayerId : Guid\l+ GameId : Guid\l+ Hours : decimal\l+ Score : long\l|+ GameplayRecord(...)\l}"];
+ state -> player [arrowhead=none,taillabel="1",headlabel="0..*",label="contains"];
+ state -> game [arrowhead=none,taillabel="1",headlabel="0..*",label="contains"];
+ state -> record [arrowhead=none,taillabel="1",headlabel="0..*",label="contains"];
+ player -> record [arrowhead=none,taillabel="1",headlabel="0..*",label="PlayerId"];
+ game -> record [arrowhead=none,taillabel="1",headlabel="0..*",label="GameId"];
+}

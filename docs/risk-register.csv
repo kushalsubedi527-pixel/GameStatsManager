@@ -1,0 +1,16 @@
+Risk,Prevention,Detection,Recovery
+Scope creep,Fixed required backlog,Review added tasks,Defer unrelated features
+Toolchain or runner mismatch,Verify SDK IDE and adapter,Restore build and nonzero test discovery,Use compatible supported versions
+Missing packages,Restore early and lock dependencies,NuGet errors,Resolve authorised connectivity and retry
+Data loss,Save candidate through temporary file and backup,Round-trip and failure checks,Preserve original and restore verified backup
+Incorrect aggregation,Session source of truth and known fixtures,Repeated/corrected session tests,Fix logic and add regression
+Invalid score comparisons,Per-game ranking,Review report grouping,Correct grouping before export
+Numeric precision or overflow,Decimal hours validation and checked totals,Boundary tests,Reject operation without committing
+File access failure,Writable data path and explicit exceptions,Read/write failure result,Keep prior state and choose accessible folder
+Concurrent writers,Exclusive directory handle,Two-process launch check,Refuse second instance
+Native execution restrictions,Inspect toolchain before implementation,Execution errors,Record NOT RUN and verify on authorised machine
+Missing evidence,Evidence ledger and capture checkpoints,Checklist review,Capture actual outstanding evidence
+Diagram code mismatch,Review final names and behavior,Compare diagrams with source,Update exports and report
+Recording problems,Short trial and readable font,Full playback and duration check,Re-record real demonstration
+Packaging or submission failure,Fresh extraction and Canvas checklist,Missing files or failed setup,Repackage and retain duplicate
+CSV interpretation,Quote fields and formula-prefix handling,Escaping tests,Fix writer and re-export

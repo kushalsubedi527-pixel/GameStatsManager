@@ -1,0 +1,81 @@
+# GameStats Manager
+
+CET2007 Scenario 1: Game Library & Player Stats Manager. This console application manages players, a minimal game catalogue and gameplay statistics. It searches by immutable player ID or exact username, ranks real records, saves JSON, logs changes to TXT and exports CSV reports.
+
+## Open in Visual Studio 2026
+
+1. Extract the ZIP to a normal writable folder. Do not open the solution inside the ZIP.
+2. Open `GameStatsManager.sln`.
+3. Install the .NET 10 SDK / .NET desktop development workload through Visual Studio Installer if prompted.
+4. Allow NuGet package restore. The first restore needs internet access.
+5. In Solution Explorer, right-click `GameStats.Console` and choose **Set as Startup Project**.
+6. Press **Ctrl+F5** to run without debugging.
+7. Open **Test > Test Explorer**, then choose **Run All Tests**.
+
+The solution uses a standard `.sln`, a console project and a separate MSTest project. Production code has no external package dependency. Exact test package versions and transitive dependencies are locked in `packages.lock.json`.
+
+## Command line
+
+Run these commands separately from the solution folder:
+
+```sh
+dotnet restore GameStatsManager.sln --locked-mode --disable-parallel -m:1
+```
+
+```sh
+dotnet build GameStatsManager.sln --no-restore -m:1
+```
+
+```sh
+dotnet test tests/GameStats.Tests/GameStats.Tests.csproj --no-restore -m:1 --logger "trx;LogFileName=results.trx"
+```
+
+```sh
+dotnet run --project src/GameStats.Console -- --data-dir .runtime/demo
+```
+
+The single-worker switches make execution reproducible in constrained build environments. Visual Studio's regular build and Test Explorer are also supported by the project configuration but require verification on the target Windows machine.
+
+## Data location and sample data
+
+Without arguments, data is stored under the operating system's local application data folder in `GameStatsManager`. The application prints the exact location. Pass `--data-dir DIRECTORY` to select another directory.
+
+Each data directory contains `library.json`, `library.json.bak` after a subsequent save, `activity.txt`, `session.lock` and a `reports` subdirectory after CSV export. `session.lock` may remain after exit; the operating-system file handle, not file existence, determines whether the directory is locked. Only one running instance may use a directory.
+
+For an isolated demonstration, create `.runtime/demo`, copy `samples/library.json` into it, then use the command above. Never copy sample data over an existing live library. The files in `samples/` are demonstration material, not personal activity records.
+
+Malformed JSON or invalid relationships stop startup without resetting the original. Close the application, copy the affected file somewhere safe, inspect it, and restore a known valid backup manually. Unsupported schema versions are rejected. The application never silently discards malformed records.
+
+## Menu and business rules
+
+1 Add player; 2 list players; 3 rename player; 4 add game; 5 list games; 6 rename game; 7 record gameplay; 8 list gameplay; 9 correct gameplay; 10 search players; 11 sort players; 12 most active; 13 game high scores; 14 export CSV; 15 reload; 0 exit.
+
+Enter `:cancel` at any data-entry prompt to return without committing an incomplete operation. End-of-input exits cleanly. IDs must be the full nonempty GUID displayed by the application. Search uses an exact, trimmed, case-insensitive username or a player ID.
+
+Usernames contain 3-30 letters/digits/underscores/hyphens and are unique ignoring case. Game titles contain 1-100 non-control characters and are unique ignoring case. IDs are immutable. Hours use decimal precision, a decimal point and at most two fractional digits; each record accepts 0-24 hours. Scores are nonnegative 64-bit integers. The catalogue supports games in which a higher score is better.
+
+Recording adds a session. Correction replaces one identified session while preserving its ID and player/game references. Totals and best scores are recalculated from current sessions. A recorded zero score is different from having no score. There is no global comparison of unrelated games' raw scores.
+
+Most-active ranking uses descending total hours, then case-insensitive username, then ID. Game-score ranking uses descending best score, then username, then ID. Empty reports retain headers. Most-active reports include registered players with zero hours; game-score reports include only players with records for that game.
+
+## Architecture and design choices
+
+`Program.cs` constructs dependencies and holds the exclusive data-directory lock. `ConsoleApplication` owns interaction. Validated immutable models prevent uncontrolled changes. `LibraryService` constructs a complete candidate state, saves it and only then publishes the in-memory change.
+
+`ILibraryRepository` and `JsonLibraryRepository` implement a Repository boundary over the whole related dataset. `IActivityLogger` separates logging. A log-write failure after a successful save returns a warning and does not incorrectly claim the data was rolled back.
+
+`ReportBase<T>.Generate()` implements Template Method: the shared workflow calls derived selection/ordering and formatting methods. `MostActiveReport` and `GameHighScoresReport` demonstrate inheritance and runtime polymorphism. Explicit constructor injection avoids a dependency-injection framework.
+
+Linear search is O(n). Manual insertion sort is O(n²) worst case and O(n) best case, using an O(n) copied list so stored order is preserved. The console compares it with built-in ordering using the same tie-breaking comparator. Statistics use typed dictionaries for aggregation.
+
+JSON schema version 1 uses PascalCase properties `SchemaVersion`, `Players`, `Games`, `Records`. Persistence DTOs are separate from validated domain classes. Saves flush a same-directory temporary file and publish it through file replacement, retaining the previous file as a backup. Hardware-level durability is not guaranteed. File access errors remain visible.
+
+TXT log timestamps are UTC ISO 8601. CSV fields are quoted, embedded quotes doubled, and formula-like text prefixed with an apostrophe. Exports use unique filenames and `CreateNew` to avoid overwriting.
+
+## Development history
+
+The portable `development-history.bundle` contains actual local commits. See `docs/github-and-agile.md` to clone and push them to your authorised account. Commit author identity is neutral and has not been rewritten as student activity.
+
+## Evidence and submission
+
+See `docs/verification-results.md`, `docs/requirements.csv`, `docs/evidence-checklist.md` and `docs/screencast-script.md`. A script is not a completed recording. Required personal/title-page details, GitHub/Agile screenshots, Visual Studio debugger screenshots and the MP4 must be completed before submission. No Canvas submission or public release has been performed.

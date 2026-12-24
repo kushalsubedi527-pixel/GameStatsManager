@@ -1,0 +1,272 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="8e032a7f-c60b-4233-83bb-1815bf460a6c" name="@c262841c20b3 2026-12-25 01:48:31" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-25T01:48:31.6473245+05:45" queuing="2026-12-25T01:48:31.6473246+05:45" start="2026-12-25T01:48:30.7424622+05:45" finish="2026-12-25T01:48:31.7313596+05:45" />
+  <TestSettings name="default" id="4be059df-7c2c-495e-97d9-704eb08f2c98">
+    <Deployment runDeploymentRoot="_c262841c20b3_2026-12-25_01_48_31" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="d22c42aa-1d17-4c79-902f-f4c6d0233d97" testId="e72bf809-20bd-18a4-f2b1-fd03742b36db" testName="InvalidUsernameRejected (&quot;has space&quot;)" computerName="c262841c20b3" duration="00:00:00.0000451" startTime="2026-12-25T01:48:31.4204363+05:45" endTime="2026-12-25T01:48:31.4205419+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d22c42aa-1d17-4c79-902f-f4c6d0233d97" />
+    <UnitTestResult executionId="ea3056d5-5e11-4c65-aa29-478bb40b93a8" testId="f381a41d-5ea3-75f6-e426-e0571f7dedb4" testName="EmptyPlayerIdRejected" computerName="c262841c20b3" duration="00:00:00.0007425" startTime="2026-12-25T01:48:31.4206656+05:45" endTime="2026-12-25T01:48:31.4214767+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ea3056d5-5e11-4c65-aa29-478bb40b93a8" />
+    <UnitTestResult executionId="1119e446-088c-40a9-b4b6-3f357a5208f8" testId="24fc23c2-4def-5aa3-0469-0d9d3305b899" testName="MissingRequiredJsonFieldRejected" computerName="c262841c20b3" duration="00:00:00.0008270" startTime="2026-12-25T01:48:31.6186602+05:45" endTime="2026-12-25T01:48:31.6195838+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1119e446-088c-40a9-b4b6-3f357a5208f8" />
+    <UnitTestResult executionId="97ad8dc6-01e7-48cc-ab98-8a1ac58a727a" testId="0c0b08a7-e8fd-08a8-0678-e57a504110f8" testName="CorrectionRecalculatesPreviousBest" computerName="c262841c20b3" duration="00:00:00.0013236" startTime="2026-12-25T01:48:31.5520590+05:45" endTime="2026-12-25T01:48:31.5534885+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="97ad8dc6-01e7-48cc-ab98-8a1ac58a727a" />
+    <UnitTestResult executionId="f646cd34-f31e-4e11-a4ae-161c2d028cf5" testId="49118830-2aff-f78f-6db8-0e990a4eb441" testName="FailedSavePreservesMemoryAndRepository" computerName="c262841c20b3" duration="00:00:00.0007801" startTime="2026-12-25T01:48:31.5610438+05:45" endTime="2026-12-25T01:48:31.5619040+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f646cd34-f31e-4e11-a4ae-161c2d028cf5" />
+    <UnitTestResult executionId="0b6427dd-b1de-4d0d-920e-c0726e1dfe55" testId="7c2cf423-8bc5-6c9b-005c-16208907a994" testName="DuplicateIdsRejected" computerName="c262841c20b3" duration="00:00:00.0006065" startTime="2026-12-25T01:48:31.4359805+05:45" endTime="2026-12-25T01:48:31.4366683+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0b6427dd-b1de-4d0d-920e-c0726e1dfe55" />
+    <UnitTestResult executionId="dd1d78a1-4343-4a07-8dc0-d6ea3a2d27b6" testId="c3f2e4cc-db0f-5271-66d1-6296355c3aa4" testName="MissingSearchReturnsNull" computerName="c262841c20b3" duration="00:00:00.0001309" startTime="2026-12-25T01:48:31.5635821+05:45" endTime="2026-12-25T01:48:31.5637978+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dd1d78a1-4343-4a07-8dc0-d6ea3a2d27b6" />
+    <UnitTestResult executionId="839612dd-e91c-4508-a3c6-e663953d3887" testId="3225c0b6-d398-a736-5d0e-ef52355339e2" testName="SearchFindsIdAndCaseInsensitiveUsername" computerName="c262841c20b3" duration="00:00:00.0009537" startTime="2026-12-25T01:48:31.5624963+05:45" endTime="2026-12-25T01:48:31.5635462+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="839612dd-e91c-4508-a3c6-e663953d3887" />
+    <UnitTestResult executionId="34296b21-334b-459c-90e2-0d9f81bd53a1" testId="877f3d71-3254-1b2f-56e2-c083cf95be60" testName="ExcessPrecisionRejected" computerName="c262841c20b3" duration="00:00:00.0004546" startTime="2026-12-25T01:48:31.5397682+05:45" endTime="2026-12-25T01:48:31.5403330+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="34296b21-334b-459c-90e2-0d9f81bd53a1" />
+    <UnitTestResult executionId="ede017cc-9995-4cb7-8d5c-9e0188882856" testId="af921e6a-ea35-565f-74f6-08a149559492" testName="SaveReloadAndBackupWork" computerName="c262841c20b3" duration="00:00:00.0337530" startTime="2026-12-25T01:48:31.5807877+05:45" endTime="2026-12-25T01:48:31.6146384+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ede017cc-9995-4cb7-8d5c-9e0188882856" />
+    <UnitTestResult executionId="62b53aa1-76b0-4e65-9525-5896a830893b" testId="dbc54d11-5990-93d6-74cc-ba22d1311845" testName="InvalidRelationshipsRejectedOnLoad" computerName="c262841c20b3" duration="00:00:00.0041320" startTime="2026-12-25T01:48:31.6202706+05:45" endTime="2026-12-25T01:48:31.6244873+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="62b53aa1-76b0-4e65-9525-5896a830893b" />
+    <UnitTestResult executionId="4bb32e62-7bb8-41c9-a424-797864df617e" testId="dd0a1c64-f590-08fb-2136-58a1956d7dd7" testName="InvalidUsernameRejected (&quot;ab&quot;)" computerName="c262841c20b3" duration="00:00:00.0001719" startTime="2026-12-25T01:48:31.4201248+05:45" endTime="2026-12-25T01:48:31.4204061+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4bb32e62-7bb8-41c9-a424-797864df617e" />
+    <UnitTestResult executionId="a8d9a121-f5b6-46c1-a605-b9e6ad112cab" testId="4e318136-2d06-234c-3fe6-147140e01d30" testName="BoundaryValuesAccepted" computerName="c262841c20b3" duration="00:00:00.0011487" startTime="2026-12-25T01:48:31.5413992+05:45" endTime="2026-12-25T01:48:31.5427075+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a8d9a121-f5b6-46c1-a605-b9e6ad112cab" />
+    <UnitTestResult executionId="013ce28f-5a38-4d79-baa8-81b8544d673a" testId="8562ec1d-1258-2e31-42cf-0bbe8ab2ee3b" testName="NegativeHoursRejected" computerName="c262841c20b3" duration="00:00:00.0006951" startTime="2026-12-25T01:48:31.5387305+05:45" endTime="2026-12-25T01:48:31.5397154+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="013ce28f-5a38-4d79-baa8-81b8544d673a" />
+    <UnitTestResult executionId="5a27c662-733e-451a-83cd-34561635f385" testId="a73986cf-ce23-e343-8f16-a73ad9d790ed" testName="RepeatedGameplayCalculatesTotalsAndBest" computerName="c262841c20b3" duration="00:00:00.0071888" startTime="2026-12-25T01:48:31.5447406+05:45" endTime="2026-12-25T01:48:31.5520122+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5a27c662-733e-451a-83cd-34561635f385" />
+    <UnitTestResult executionId="eb273b29-e853-47aa-820a-87ad2d2267e4" testId="d105bac6-9894-f235-9a73-eefeff3c9bec" testName="CsvEscapesQuotesAndCommas" computerName="c262841c20b3" duration="00:00:00.0003734" startTime="2026-12-25T01:48:31.5727159+05:45" endTime="2026-12-25T01:48:31.5731727+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eb273b29-e853-47aa-820a-87ad2d2267e4" />
+    <UnitTestResult executionId="8a76c952-25a0-4160-9aaa-c1d6eee6e93b" testId="5099d21a-1d66-e6c1-1584-8bc87b7d66b9" testName="RenamePreservesIdAndGameplay" computerName="c262841c20b3" duration="00:00:00.0015277" startTime="2026-12-25T01:48:31.5593979+05:45" endTime="2026-12-25T01:48:31.5610081+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8a76c952-25a0-4160-9aaa-c1d6eee6e93b" />
+    <UnitTestResult executionId="e104e158-e11d-492d-80b5-9df4cb322c7c" testId="6f58a23b-0880-ac05-f1cc-8ba290c00e99" testName="CsvWritesHeaderAndWillNotOverwrite" computerName="c262841c20b3" duration="00:00:00.0020071" startTime="2026-12-25T01:48:31.6245243+05:45" endTime="2026-12-25T01:48:31.6266156+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e104e158-e11d-492d-80b5-9df4cb322c7c" />
+    <UnitTestResult executionId="303013f5-7c81-427e-8e58-d1f40c511901" testId="e300de67-741a-c8a4-80bc-3955a6656271" testName="MissingReferencesRejected" computerName="c262841c20b3" duration="00:00:00.0018580" startTime="2026-12-25T01:48:31.5427536+05:45" endTime="2026-12-25T01:48:31.5447039+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="303013f5-7c81-427e-8e58-d1f40c511901" />
+    <UnitTestResult executionId="69ba3c27-fd4e-405a-bf0d-b75fcca8c495" testId="ab358636-f158-6a61-541f-d2f188305570" testName="BlankGameRejected" computerName="c262841c20b3" duration="00:00:00.0005690" startTime="2026-12-25T01:48:31.5376615+05:45" endTime="2026-12-25T01:48:31.5386508+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="69ba3c27-fd4e-405a-bf0d-b75fcca8c495" />
+    <UnitTestResult executionId="6ce0d51f-7c96-4b50-a828-cb22849b280f" testId="c587b884-3753-898d-bda7-a9f92f4c4b0a" testName="DuplicateUsernameRejectedIgnoringCase" computerName="c262841c20b3" duration="00:00:00.0142901" startTime="2026-12-25T01:48:31.4215064+05:45" endTime="2026-12-25T01:48:31.4358727+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6ce0d51f-7c96-4b50-a828-cb22849b280f" />
+    <UnitTestResult executionId="47682ff8-6fd8-4c9b-8edb-5ece8af4ce57" testId="7c143c5c-e7ac-5872-e13c-472d0f9d0941" testName="DuplicateGameTitleRejected" computerName="c262841c20b3" duration="00:00:00.0031118" startTime="2026-12-25T01:48:31.4367042+05:45" endTime="2026-12-25T01:48:31.4399082+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47682ff8-6fd8-4c9b-8edb-5ece8af4ce57" />
+    <UnitTestResult executionId="46bb1d7e-f828-412f-bab2-0395a4f689f5" testId="d33870f3-cab6-bf9f-aed1-296dd95475f0" testName="PlayerTrimsUsername" computerName="c262841c20b3" duration="00:00:00.0100500" startTime="2026-12-25T01:48:31.3650469+05:45" endTime="2026-12-25T01:48:31.4113168+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="46bb1d7e-f828-412f-bab2-0395a4f689f5" />
+    <UnitTestResult executionId="ff2b433d-715a-4859-9f79-f1cd3e72bffe" testId="e8887639-f633-120f-250b-c1e5073ac95b" testName="InvalidUsernameRejected (&quot;&quot;)" computerName="c262841c20b3" duration="00:00:00.0015236" startTime="2026-12-25T01:48:31.4162027+05:45" endTime="2026-12-25T01:48:31.4197582+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ff2b433d-715a-4859-9f79-f1cd3e72bffe" />
+    <UnitTestResult executionId="012babb8-61a4-41b0-a899-523067f988db" testId="7d4ea8e6-6d30-8235-a12b-27527bf45de1" testName="ScoreTiesUseUsername" computerName="c262841c20b3" duration="00:00:00.0008042" startTime="2026-12-25T01:48:31.5717745+05:45" endTime="2026-12-25T01:48:31.5726725+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="012babb8-61a4-41b0-a899-523067f988db" />
+    <UnitTestResult executionId="54a4afdd-dc54-4f19-a499-58b82eaa0cb8" testId="5c47b8c2-a237-b86e-2972-e8655eca745c" testName="ManualSortMatchesBuiltInIncludingTies" computerName="c262841c20b3" duration="00:00:00.0055450" startTime="2026-12-25T01:48:31.5638309+05:45" endTime="2026-12-25T01:48:31.5694653+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="54a4afdd-dc54-4f19-a499-58b82eaa0cb8" />
+    <UnitTestResult executionId="39e39b2e-6a6e-4536-8811-544c0618dbe8" testId="3d11298d-4560-61fc-a823-7467df45d5fd" testName="FailedLogReportsWarningAfterSuccessfulSave" computerName="c262841c20b3" duration="00:00:00.0004084" startTime="2026-12-25T01:48:31.5619833+05:45" endTime="2026-12-25T01:48:31.5624640+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="39e39b2e-6a6e-4536-8811-544c0618dbe8" />
+    <UnitTestResult executionId="1aca35c3-cb7d-49dd-9466-4cf12168d600" testId="31fc8a51-099b-96ff-c2f0-2822b7b10a43" testName="CsvProtectsFormulaLikeText (&quot; +1&quot;)" computerName="c262841c20b3" duration="00:00:00.0001759" startTime="2026-12-25T01:48:31.5735120+05:45" endTime="2026-12-25T01:48:31.5737845+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1aca35c3-cb7d-49dd-9466-4cf12168d600" />
+    <UnitTestResult executionId="1d9a8b37-b265-4acc-8726-2b52f3d3ad4a" testId="3cd9743e-4bd4-520f-1b40-9acd30496c84" testName="CsvProtectsFormulaLikeText (&quot;=1+1&quot;)" computerName="c262841c20b3" duration="00:00:00.0001607" startTime="2026-12-25T01:48:31.5732128+05:45" endTime="2026-12-25T01:48:31.5734758+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1d9a8b37-b265-4acc-8726-2b52f3d3ad4a" />
+    <UnitTestResult executionId="53253e24-c569-4e56-9c2f-c41c95ed40fc" testId="00a1c7ab-6cfa-b3ac-b5dc-3613284b8eeb" testName="EmptyAndSingleSortWork" computerName="c262841c20b3" duration="00:00:00.0004196" startTime="2026-12-25T01:48:31.5695050+05:45" endTime="2026-12-25T01:48:31.5700161+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="53253e24-c569-4e56-9c2f-c41c95ed40fc" />
+    <UnitTestResult executionId="93d5256d-f2c3-404d-b48f-1dad827d0432" testId="6bd40605-9480-768b-f9ad-cafd2d3cb27c" testName="GamesStaySeparated" computerName="c262841c20b3" duration="00:00:00.0005673" startTime="2026-12-25T01:48:31.5587075+05:45" endTime="2026-12-25T01:48:31.5593639+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="93d5256d-f2c3-404d-b48f-1dad827d0432" />
+    <UnitTestResult executionId="e1289c74-143e-4304-bacb-a9e4893bfc62" testId="851e8972-a797-8a22-ba29-260eaff44e3d" testName="ZeroScoreDiffersFromNoGameplay" computerName="c262841c20b3" duration="00:00:00.0033121" startTime="2026-12-25T01:48:31.5552517+05:45" endTime="2026-12-25T01:48:31.5586676+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e1289c74-143e-4304-bacb-a9e4893bfc62" />
+    <UnitTestResult executionId="069795d3-74d5-4158-8e69-92cc90c1af16" testId="bd86b168-57c8-c023-5566-af83269610f8" testName="MoreThan24HoursRejected" computerName="c262841c20b3" duration="00:00:00.0002730" startTime="2026-12-25T01:48:31.5403791+05:45" endTime="2026-12-25T01:48:31.5408344+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="069795d3-74d5-4158-8e69-92cc90c1af16" />
+    <UnitTestResult executionId="1a19083a-e39b-48d6-9d07-2fb54ab24337" testId="10258e22-0a55-290c-ef9f-fe64e20d97ba" testName="NegativeScoreRejected" computerName="c262841c20b3" duration="00:00:00.0002558" startTime="2026-12-25T01:48:31.5408765+05:45" endTime="2026-12-25T01:48:31.5413594+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1a19083a-e39b-48d6-9d07-2fb54ab24337" />
+    <UnitTestResult executionId="9b04fc98-955b-4eb6-9574-e65236f2d62b" testId="639c2638-83d9-f184-cc0e-acaae28726c6" testName="TextLogHasUtcTimestampAndAction" computerName="c262841c20b3" duration="00:00:00.0015309" startTime="2026-12-25T01:48:31.6266515+05:45" endTime="2026-12-25T01:48:31.6316026+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9b04fc98-955b-4eb6-9574-e65236f2d62b" />
+    <UnitTestResult executionId="268fa5a3-8d81-4183-b606-405b91d62737" testId="df682a27-86ad-3390-bd32-c7234bc56e76" testName="MalformedFilePreserved" computerName="c262841c20b3" duration="00:00:00.0017413" startTime="2026-12-25T01:48:31.6167210+05:45" endTime="2026-12-25T01:48:31.6186138+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="268fa5a3-8d81-4183-b606-405b91d62737" />
+    <UnitTestResult executionId="556b9fc7-f8f7-4c2f-8f4c-32f67c7fe9be" testId="fad3c510-5801-1bd4-2e26-b85ef4229019" testName="ReportsRunPolymorphically" computerName="c262841c20b3" duration="00:00:00.0008730" startTime="2026-12-25T01:48:31.5741382+05:45" endTime="2026-12-25T01:48:31.5759574+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="556b9fc7-f8f7-4c2f-8f4c-32f67c7fe9be" />
+    <UnitTestResult executionId="1e236122-7cd6-4ed8-bd6f-51f55dbb8dcd" testId="123e6339-2fb8-37d6-9504-55064d622245" testName="UnknownSchemaRejected" computerName="c262841c20b3" duration="00:00:00.0005346" startTime="2026-12-25T01:48:31.6196202+05:45" endTime="2026-12-25T01:48:31.6202376+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1e236122-7cd6-4ed8-bd6f-51f55dbb8dcd" />
+    <UnitTestResult executionId="3c966e75-7e33-490b-856b-83ad96a5cabf" testId="37c0f6e8-4c8f-9af3-a486-ed0d8ad719ae" testName="CsvProtectsFormulaLikeText (&quot;@SUM(A1)&quot;)" computerName="c262841c20b3" duration="00:00:00.0000101" startTime="2026-12-25T01:48:31.5738194+05:45" endTime="2026-12-25T01:48:31.5739879+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3c966e75-7e33-490b-856b-83ad96a5cabf" />
+    <UnitTestResult executionId="550e2248-13c0-446e-bab5-032870325d55" testId="29ac71a2-1a7f-7dd3-2d5b-a1a6c6c01711" testName="CsvProtectsFormulaLikeText (&quot;&#x9;value&quot;)" computerName="c262841c20b3" duration="00:00:00.0000081" startTime="2026-12-25T01:48:31.5740216+05:45" endTime="2026-12-25T01:48:31.5741100+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="550e2248-13c0-446e-bab5-032870325d55" />
+    <UnitTestResult executionId="bdf28179-fa36-457c-9ca2-29073e2c3c48" testId="b2de7534-4593-304f-99ca-c12f96ca9a3c" testName="MissingFileStartsEmpty" computerName="c262841c20b3" duration="00:00:00.0046081" startTime="2026-12-25T01:48:31.5760034+05:45" endTime="2026-12-25T01:48:31.5807520+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bdf28179-fa36-457c-9ca2-29073e2c3c48" />
+    <UnitTestResult executionId="4e8f89bf-1444-4861-ad40-016b77b56de7" testId="b6a65229-5f46-5de2-3cd2-ca81646c0798" testName="InvalidUsernameRejected (&quot;=formula&quot;)" computerName="c262841c20b3" duration="00:00:00.0000300" startTime="2026-12-25T01:48:31.4205647+05:45" endTime="2026-12-25T01:48:31.4206448+05:45" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e8f89bf-1444-4861-ad40-016b77b56de7" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ScoreTiesUseUsername" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="7d4ea8e6-6d30-8235-a12b-27527bf45de1">
+      <Execution id="012babb8-61a4-41b0-a899-523067f988db" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="ScoreTiesUseUsername" />
+    </UnitTest>
+    <UnitTest name="CorrectionRecalculatesPreviousBest" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="0c0b08a7-e8fd-08a8-0678-e57a504110f8">
+      <Execution id="97ad8dc6-01e7-48cc-ab98-8a1ac58a727a" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="CorrectionRecalculatesPreviousBest" />
+    </UnitTest>
+    <UnitTest name="DuplicateIdsRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="7c2cf423-8bc5-6c9b-005c-16208907a994">
+      <Execution id="0b6427dd-b1de-4d0d-920e-c0726e1dfe55" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="DuplicateIdsRejected" />
+    </UnitTest>
+    <UnitTest name="EmptyPlayerIdRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="f381a41d-5ea3-75f6-e426-e0571f7dedb4">
+      <Execution id="ea3056d5-5e11-4c65-aa29-478bb40b93a8" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="EmptyPlayerIdRejected" />
+    </UnitTest>
+    <UnitTest name="NegativeScoreRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="10258e22-0a55-290c-ef9f-fe64e20d97ba">
+      <Execution id="1a19083a-e39b-48d6-9d07-2fb54ab24337" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="NegativeScoreRejected" />
+    </UnitTest>
+    <UnitTest name="FailedLogReportsWarningAfterSuccessfulSave" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="3d11298d-4560-61fc-a823-7467df45d5fd">
+      <Execution id="39e39b2e-6a6e-4536-8811-544c0618dbe8" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="FailedLogReportsWarningAfterSuccessfulSave" />
+    </UnitTest>
+    <UnitTest name="ManualSortMatchesBuiltInIncludingTies" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="5c47b8c2-a237-b86e-2972-e8655eca745c">
+      <Execution id="54a4afdd-dc54-4f19-a499-58b82eaa0cb8" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="ManualSortMatchesBuiltInIncludingTies" />
+    </UnitTest>
+    <UnitTest name="ZeroScoreDiffersFromNoGameplay" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="851e8972-a797-8a22-ba29-260eaff44e3d">
+      <Execution id="e1289c74-143e-4304-bacb-a9e4893bfc62" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="ZeroScoreDiffersFromNoGameplay" />
+    </UnitTest>
+    <UnitTest name="EmptyAndSingleSortWork" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="00a1c7ab-6cfa-b3ac-b5dc-3613284b8eeb">
+      <Execution id="53253e24-c569-4e56-9c2f-c41c95ed40fc" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="EmptyAndSingleSortWork" />
+    </UnitTest>
+    <UnitTest name="CsvEscapesQuotesAndCommas" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="d105bac6-9894-f235-9a73-eefeff3c9bec">
+      <Execution id="eb273b29-e853-47aa-820a-87ad2d2267e4" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="CsvEscapesQuotesAndCommas" />
+    </UnitTest>
+    <UnitTest name="InvalidUsernameRejected (&quot;&quot;)" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="e8887639-f633-120f-250b-c1e5073ac95b">
+      <Execution id="ff2b433d-715a-4859-9f79-f1cd3e72bffe" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="InvalidUsernameRejected" />
+    </UnitTest>
+    <UnitTest name="MoreThan24HoursRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="bd86b168-57c8-c023-5566-af83269610f8">
+      <Execution id="069795d3-74d5-4158-8e69-92cc90c1af16" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="MoreThan24HoursRejected" />
+    </UnitTest>
+    <UnitTest name="InvalidUsernameRejected (&quot;has space&quot;)" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="e72bf809-20bd-18a4-f2b1-fd03742b36db">
+      <Execution id="d22c42aa-1d17-4c79-902f-f4c6d0233d97" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="InvalidUsernameRejected" />
+    </UnitTest>
+    <UnitTest name="CsvProtectsFormulaLikeText (&quot;=1+1&quot;)" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="3cd9743e-4bd4-520f-1b40-9acd30496c84">
+      <Execution id="1d9a8b37-b265-4acc-8726-2b52f3d3ad4a" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="CsvProtectsFormulaLikeText" />
+    </UnitTest>
+    <UnitTest name="ExcessPrecisionRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="877f3d71-3254-1b2f-56e2-c083cf95be60">
+      <Execution id="34296b21-334b-459c-90e2-0d9f81bd53a1" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="ExcessPrecisionRejected" />
+    </UnitTest>
+    <UnitTest name="NegativeHoursRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="8562ec1d-1258-2e31-42cf-0bbe8ab2ee3b">
+      <Execution id="013ce28f-5a38-4d79-baa8-81b8544d673a" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="NegativeHoursRejected" />
+    </UnitTest>
+    <UnitTest name="TextLogHasUtcTimestampAndAction" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="639c2638-83d9-f184-cc0e-acaae28726c6">
+      <Execution id="9b04fc98-955b-4eb6-9574-e65236f2d62b" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.FileTests" name="TextLogHasUtcTimestampAndAction" />
+    </UnitTest>
+    <UnitTest name="SearchFindsIdAndCaseInsensitiveUsername" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="3225c0b6-d398-a736-5d0e-ef52355339e2">
+      <Execution id="839612dd-e91c-4508-a3c6-e663953d3887" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="SearchFindsIdAndCaseInsensitiveUsername" />
+    </UnitTest>
+    <UnitTest name="BoundaryValuesAccepted" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="4e318136-2d06-234c-3fe6-147140e01d30">
+      <Execution id="a8d9a121-f5b6-46c1-a605-b9e6ad112cab" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="BoundaryValuesAccepted" />
+    </UnitTest>
+    <UnitTest name="SaveReloadAndBackupWork" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="af921e6a-ea35-565f-74f6-08a149559492">
+      <Execution id="ede017cc-9995-4cb7-8d5c-9e0188882856" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.FileTests" name="SaveReloadAndBackupWork" />
+    </UnitTest>
+    <UnitTest name="FailedSavePreservesMemoryAndRepository" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="49118830-2aff-f78f-6db8-0e990a4eb441">
+      <Execution id="f646cd34-f31e-4e11-a4ae-161c2d028cf5" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="FailedSavePreservesMemoryAndRepository" />
+    </UnitTest>
+    <UnitTest name="MissingRequiredJsonFieldRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="24fc23c2-4def-5aa3-0469-0d9d3305b899">
+      <Execution id="1119e446-088c-40a9-b4b6-3f357a5208f8" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.FileTests" name="MissingRequiredJsonFieldRejected" />
+    </UnitTest>
+    <UnitTest name="CsvProtectsFormulaLikeText (&quot;@SUM(A1)&quot;)" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="37c0f6e8-4c8f-9af3-a486-ed0d8ad719ae">
+      <Execution id="3c966e75-7e33-490b-856b-83ad96a5cabf" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="CsvProtectsFormulaLikeText" />
+    </UnitTest>
+    <UnitTest name="DuplicateUsernameRejectedIgnoringCase" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="c587b884-3753-898d-bda7-a9f92f4c4b0a">
+      <Execution id="6ce0d51f-7c96-4b50-a828-cb22849b280f" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="DuplicateUsernameRejectedIgnoringCase" />
+    </UnitTest>
+    <UnitTest name="InvalidUsernameRejected (&quot;ab&quot;)" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="dd0a1c64-f590-08fb-2136-58a1956d7dd7">
+      <Execution id="4bb32e62-7bb8-41c9-a424-797864df617e" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="InvalidUsernameRejected" />
+    </UnitTest>
+    <UnitTest name="GamesStaySeparated" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="6bd40605-9480-768b-f9ad-cafd2d3cb27c">
+      <Execution id="93d5256d-f2c3-404d-b48f-1dad827d0432" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="GamesStaySeparated" />
+    </UnitTest>
+    <UnitTest name="RenamePreservesIdAndGameplay" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="5099d21a-1d66-e6c1-1584-8bc87b7d66b9">
+      <Execution id="8a76c952-25a0-4160-9aaa-c1d6eee6e93b" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="RenamePreservesIdAndGameplay" />
+    </UnitTest>
+    <UnitTest name="InvalidRelationshipsRejectedOnLoad" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="dbc54d11-5990-93d6-74cc-ba22d1311845">
+      <Execution id="62b53aa1-76b0-4e65-9525-5896a830893b" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.FileTests" name="InvalidRelationshipsRejectedOnLoad" />
+    </UnitTest>
+    <UnitTest name="MissingSearchReturnsNull" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="c3f2e4cc-db0f-5271-66d1-6296355c3aa4">
+      <Execution id="dd1d78a1-4343-4a07-8dc0-d6ea3a2d27b6" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="MissingSearchReturnsNull" />
+    </UnitTest>
+    <UnitTest name="InvalidUsernameRejected (&quot;=formula&quot;)" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="b6a65229-5f46-5de2-3cd2-ca81646c0798">
+      <Execution id="4e8f89bf-1444-4861-ad40-016b77b56de7" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="InvalidUsernameRejected" />
+    </UnitTest>
+    <UnitTest name="CsvProtectsFormulaLikeText (&quot; +1&quot;)" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="31fc8a51-099b-96ff-c2f0-2822b7b10a43">
+      <Execution id="1aca35c3-cb7d-49dd-9466-4cf12168d600" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="CsvProtectsFormulaLikeText" />
+    </UnitTest>
+    <UnitTest name="CsvWritesHeaderAndWillNotOverwrite" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="6f58a23b-0880-ac05-f1cc-8ba290c00e99">
+      <Execution id="e104e158-e11d-492d-80b5-9df4cb322c7c" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.FileTests" name="CsvWritesHeaderAndWillNotOverwrite" />
+    </UnitTest>
+    <UnitTest name="BlankGameRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="ab358636-f158-6a61-541f-d2f188305570">
+      <Execution id="69ba3c27-fd4e-405a-bf0d-b75fcca8c495" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="BlankGameRejected" />
+    </UnitTest>
+    <UnitTest name="PlayerTrimsUsername" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="d33870f3-cab6-bf9f-aed1-296dd95475f0">
+      <Execution id="46bb1d7e-f828-412f-bab2-0395a4f689f5" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="PlayerTrimsUsername" />
+    </UnitTest>
+    <UnitTest name="MalformedFilePreserved" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="df682a27-86ad-3390-bd32-c7234bc56e76">
+      <Execution id="268fa5a3-8d81-4183-b606-405b91d62737" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.FileTests" name="MalformedFilePreserved" />
+    </UnitTest>
+    <UnitTest name="MissingReferencesRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="e300de67-741a-c8a4-80bc-3955a6656271">
+      <Execution id="303013f5-7c81-427e-8e58-d1f40c511901" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="MissingReferencesRejected" />
+    </UnitTest>
+    <UnitTest name="ReportsRunPolymorphically" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="fad3c510-5801-1bd4-2e26-b85ef4229019">
+      <Execution id="556b9fc7-f8f7-4c2f-8f4c-32f67c7fe9be" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="ReportsRunPolymorphically" />
+    </UnitTest>
+    <UnitTest name="CsvProtectsFormulaLikeText (&quot;&#x9;value&quot;)" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="29ac71a2-1a7f-7dd3-2d5b-a1a6c6c01711">
+      <Execution id="550e2248-13c0-446e-bab5-032870325d55" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="CsvProtectsFormulaLikeText" />
+    </UnitTest>
+    <UnitTest name="MissingFileStartsEmpty" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="b2de7534-4593-304f-99ca-c12f96ca9a3c">
+      <Execution id="bdf28179-fa36-457c-9ca2-29073e2c3c48" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.FileTests" name="MissingFileStartsEmpty" />
+    </UnitTest>
+    <UnitTest name="DuplicateGameTitleRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="7c143c5c-e7ac-5872-e13c-472d0f9d0941">
+      <Execution id="47682ff8-6fd8-4c9b-8edb-5ece8af4ce57" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="DuplicateGameTitleRejected" />
+    </UnitTest>
+    <UnitTest name="RepeatedGameplayCalculatesTotalsAndBest" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="a73986cf-ce23-e343-8f16-a73ad9d790ed">
+      <Execution id="5a27c662-733e-451a-83cd-34561635f385" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.LibraryTests" name="RepeatedGameplayCalculatesTotalsAndBest" />
+    </UnitTest>
+    <UnitTest name="UnknownSchemaRejected" storage="/tmp/gamestats-clean-check/gamestatsmanager/tests/gamestats.tests/bin/release/net10.0/gamestats.tests.dll" id="123e6339-2fb8-37d6-9504-55064d622245">
+      <Execution id="1e236122-7cd6-4ed8-bd6f-51f55dbb8dcd" />
+      <TestMethod codeBase="/tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="GameStats.Tests.FileTests" name="UnknownSchemaRejected" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="e72bf809-20bd-18a4-f2b1-fd03742b36db" executionId="d22c42aa-1d17-4c79-902f-f4c6d0233d97" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f381a41d-5ea3-75f6-e426-e0571f7dedb4" executionId="ea3056d5-5e11-4c65-aa29-478bb40b93a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="24fc23c2-4def-5aa3-0469-0d9d3305b899" executionId="1119e446-088c-40a9-b4b6-3f357a5208f8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0c0b08a7-e8fd-08a8-0678-e57a504110f8" executionId="97ad8dc6-01e7-48cc-ab98-8a1ac58a727a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="49118830-2aff-f78f-6db8-0e990a4eb441" executionId="f646cd34-f31e-4e11-a4ae-161c2d028cf5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7c2cf423-8bc5-6c9b-005c-16208907a994" executionId="0b6427dd-b1de-4d0d-920e-c0726e1dfe55" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c3f2e4cc-db0f-5271-66d1-6296355c3aa4" executionId="dd1d78a1-4343-4a07-8dc0-d6ea3a2d27b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3225c0b6-d398-a736-5d0e-ef52355339e2" executionId="839612dd-e91c-4508-a3c6-e663953d3887" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="877f3d71-3254-1b2f-56e2-c083cf95be60" executionId="34296b21-334b-459c-90e2-0d9f81bd53a1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="af921e6a-ea35-565f-74f6-08a149559492" executionId="ede017cc-9995-4cb7-8d5c-9e0188882856" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dbc54d11-5990-93d6-74cc-ba22d1311845" executionId="62b53aa1-76b0-4e65-9525-5896a830893b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dd0a1c64-f590-08fb-2136-58a1956d7dd7" executionId="4bb32e62-7bb8-41c9-a424-797864df617e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4e318136-2d06-234c-3fe6-147140e01d30" executionId="a8d9a121-f5b6-46c1-a605-b9e6ad112cab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8562ec1d-1258-2e31-42cf-0bbe8ab2ee3b" executionId="013ce28f-5a38-4d79-baa8-81b8544d673a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a73986cf-ce23-e343-8f16-a73ad9d790ed" executionId="5a27c662-733e-451a-83cd-34561635f385" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d105bac6-9894-f235-9a73-eefeff3c9bec" executionId="eb273b29-e853-47aa-820a-87ad2d2267e4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5099d21a-1d66-e6c1-1584-8bc87b7d66b9" executionId="8a76c952-25a0-4160-9aaa-c1d6eee6e93b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6f58a23b-0880-ac05-f1cc-8ba290c00e99" executionId="e104e158-e11d-492d-80b5-9df4cb322c7c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e300de67-741a-c8a4-80bc-3955a6656271" executionId="303013f5-7c81-427e-8e58-d1f40c511901" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ab358636-f158-6a61-541f-d2f188305570" executionId="69ba3c27-fd4e-405a-bf0d-b75fcca8c495" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c587b884-3753-898d-bda7-a9f92f4c4b0a" executionId="6ce0d51f-7c96-4b50-a828-cb22849b280f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7c143c5c-e7ac-5872-e13c-472d0f9d0941" executionId="47682ff8-6fd8-4c9b-8edb-5ece8af4ce57" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d33870f3-cab6-bf9f-aed1-296dd95475f0" executionId="46bb1d7e-f828-412f-bab2-0395a4f689f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e8887639-f633-120f-250b-c1e5073ac95b" executionId="ff2b433d-715a-4859-9f79-f1cd3e72bffe" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d4ea8e6-6d30-8235-a12b-27527bf45de1" executionId="012babb8-61a4-41b0-a899-523067f988db" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5c47b8c2-a237-b86e-2972-e8655eca745c" executionId="54a4afdd-dc54-4f19-a499-58b82eaa0cb8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3d11298d-4560-61fc-a823-7467df45d5fd" executionId="39e39b2e-6a6e-4536-8811-544c0618dbe8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="31fc8a51-099b-96ff-c2f0-2822b7b10a43" executionId="1aca35c3-cb7d-49dd-9466-4cf12168d600" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3cd9743e-4bd4-520f-1b40-9acd30496c84" executionId="1d9a8b37-b265-4acc-8726-2b52f3d3ad4a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="00a1c7ab-6cfa-b3ac-b5dc-3613284b8eeb" executionId="53253e24-c569-4e56-9c2f-c41c95ed40fc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6bd40605-9480-768b-f9ad-cafd2d3cb27c" executionId="93d5256d-f2c3-404d-b48f-1dad827d0432" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="851e8972-a797-8a22-ba29-260eaff44e3d" executionId="e1289c74-143e-4304-bacb-a9e4893bfc62" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bd86b168-57c8-c023-5566-af83269610f8" executionId="069795d3-74d5-4158-8e69-92cc90c1af16" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="10258e22-0a55-290c-ef9f-fe64e20d97ba" executionId="1a19083a-e39b-48d6-9d07-2fb54ab24337" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="639c2638-83d9-f184-cc0e-acaae28726c6" executionId="9b04fc98-955b-4eb6-9574-e65236f2d62b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="df682a27-86ad-3390-bd32-c7234bc56e76" executionId="268fa5a3-8d81-4183-b606-405b91d62737" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fad3c510-5801-1bd4-2e26-b85ef4229019" executionId="556b9fc7-f8f7-4c2f-8f4c-32f67c7fe9be" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="123e6339-2fb8-37d6-9504-55064d622245" executionId="1e236122-7cd6-4ed8-bd6f-51f55dbb8dcd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="37c0f6e8-4c8f-9af3-a486-ed0d8ad719ae" executionId="3c966e75-7e33-490b-856b-83ad96a5cabf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29ac71a2-1a7f-7dd3-2d5b-a1a6c6c01711" executionId="550e2248-13c0-446e-bab5-032870325d55" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b2de7534-4593-304f-99ca-c12f96ca9a3c" executionId="bdf28179-fa36-457c-9ca2-29073e2c3c48" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b6a65229-5f46-5de2-3cd2-ca81646c0798" executionId="4e8f89bf-1444-4861-ad40-016b77b56de7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="42" executed="42" passed="42" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+  </ResultSummary>
+</TestRun>

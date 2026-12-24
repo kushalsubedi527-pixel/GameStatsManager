@@ -1,0 +1,34 @@
+ID,Requirement,Mandatory_or_Prompt,Marking_criterion,Component,Acceptance_criterion,Evidence,Status
+R01,C# console implementation of Scenario 1,M,Implementation,ConsoleApplication,Menu and workflows execute,e2e-results.txt,Verified on Linux
+R02,Add and manage players,M,Implementation,LibraryService.AddPlayer/RenamePlayer,Valid changes survive restart,console-transcript.txt,Verified on Linux
+R03,Record and update hours/high scores,M,Implementation,RecordGameplay/CorrectGameplay,Totals and best scores recompute,results.trx,Verified on Linux
+R04,Search by ID or username,M,Algorithms,PlayerSearch,Exact ID and case-insensitive username,results.trx,Verified on Linux
+R05,Manual sorting on real records,M,Algorithms,PlayerSorter.InsertionSort,Matches built-in comparison including ties,results.trx,Verified on Linux
+R06,Most active and top-score reports,M,Implementation,MostActiveReport/GameHighScoresReport,Hours and per-game score ranking correct,report-1.csv; report-2.csv,Verified on Linux
+R07,Classes and encapsulation,M,OOP,Validated immutable models,Read-only state; minimal Program,domain.svg; source,Implemented and reviewed
+R08,Inheritance and polymorphism,M,OOP,ReportBase<T> hierarchy,Derived methods invoked via base type,results.trx; reports.svg,Verified on Linux
+R09,Interfaces,M,OOP,Repository/logger contracts,Production and test replacements work,results.trx; services.svg,Verified on Linux
+R10,Apply and justify design patterns,M,OOP,Repository and Template Method,Participants/tradeoffs documented,Design Document,Implemented; screencast pending
+R11,Collections and generics,M,Data,"IReadOnlyList, Dictionary, HashSet",Typed storage and aggregation,source; report,Implemented and tested
+R12,JSON persistence,M,Persistence,JsonLibraryRepository,Save/reload and backup round-trip,results.trx,Verified on Linux
+R13,Missing/malformed data handling,M,File I/O,Repository and startup filter,Empty first run; invalid source preserved,results.trx; e2e-results.txt,Verified on Linux
+R14,TXT logs,M,Persistence,TextActivityLogger,UTC action and affected ID recorded,activity.txt; results.trx,Verified on Linux
+R15,Invalid input and exception handling,M,Code quality,Console helpers/service boundaries,No state change after rejected input,console-transcript.txt,Verified on Linux
+R16,UML class diagram,M,Design,Three complementary UML class views,Classes/relations match implementation,domain.svg; services.svg; reports.svg,Created and reviewed
+R17,At least one sequence diagram,M,Design,RecordGameplay sequence,Save/log success and failure branches,record-gameplay-sequence.svg,Created and reviewed
+R18,GitHub with regular commits,M,Design,Actual local Git history,Hosted commit list visible,E11-github-commits.png,Local commits complete; remote pending
+R19,README or Wiki,M,Design,README.md,Purpose/run/design documented,README.md; E12-github-readme.png,README complete; hosted screenshot pending
+R20,Agile board screenshots,M,Design,Backlog/local board; GitHub handoff,True progress visible in hosted board,E13/E14/E15 screenshots,Local board created; hosted evidence pending
+R21,At least five unit tests in separate project,M,Testing,GameStats.Tests,Nonzero suite executed successfully,results.trx; E16-tests.png,42 pass; Windows screenshot pending
+R22,Genuine debugging reflection,M,Testing,Malformed-JSON defect record,Reproduction/cause/fix/regression,debugging-reflection.md,CLI reflection complete; VS pending
+R23,Visual Studio debugging screenshots,M,Testing,Student Visual Studio,Breakpoint/Watch/Call Stack captured,E17/E18 screenshots,Pending user machine
+R24,Screencast at most 10 minutes,M,Screencast,9:20 script and actual recording,Required functions/tests/patterns visible,GameStats-Demonstration.mp4,Script complete; MP4 pending
+R25,Single design document with evidence,M,Design,Editable Word and PDF,All required evidence inserted,GameStats-Design-Document.docx/pdf,Draft; evidence pending
+R26,Full Visual Studio source ZIP,M,Submission,Solution/source/tests/data,Clean extraction restore/build/test/run,GameStats-Source.zip,Prepared; see package verification
+R27,Declaration and Canvas submission,M,Submission,User checklist,Truthful official form and upload,submission-checklist.md,Pending user
+R28,Minimal games and per-game scores,P,Correctness,GameHighScoresReport,No unrelated score comparison,results.trx,Verified on Linux
+R29,Safe saves/schema/concurrency,P,Persistence,Repository and OS file lock,Candidate commits; invalid schema rejected,results.trx; e2e-results.txt,Verified within documented limits
+R30,CSV escaping/formula protection,P,Reports,CsvReportWriter,Quoted text and formula prefix checks,results.trx,Verified on Linux
+R31,Harvard references/source register,P,Documentation,Report/source-register.csv,Inspected sources support claims,source-register.csv,Created
+R32,Honest verification and progress ledger,P,All,Verification/evidence documents,Missing checks explicitly identified,verification-results.md,Created
+R33,Fresh extraction verification,P,Submission,Package check,Restore/build/test/run after extraction,package-verification.md,Final check recorded separately

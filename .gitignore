@@ -5,3 +5,4 @@ TestResults/
 .runtime/
 *.user
 *.suo
+development-history.bundle

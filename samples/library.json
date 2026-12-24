@@ -1,0 +1,53 @@
+{
+  "SchemaVersion": 1,
+  "Players": [
+    {
+      "Id": "68a67ef7-32be-47a8-bfc4-2fb44c3edbb3",
+      "Username": "Alice"
+    },
+    {
+      "Id": "f9993e0d-dd1a-461e-b8c1-c03aa4696dfe",
+      "Username": "Bobby"
+    }
+  ],
+  "Games": [
+    {
+      "Id": "8a5d1cce-70cc-4bc6-bb15-d20910c56bb7",
+      "Title": "Space Race"
+    },
+    {
+      "Id": "a9eb5a38-6033-4b26-94ff-39956ee0ae2c",
+      "Title": "Puzzle Quest"
+    }
+  ],
+  "Records": [
+    {
+      "Id": "409aff6a-7926-474a-930e-f57e042a2de2",
+      "PlayerId": "68a67ef7-32be-47a8-bfc4-2fb44c3edbb3",
+      "GameId": "8a5d1cce-70cc-4bc6-bb15-d20910c56bb7",
+      "Hours": 0.5,
+      "Score": 10
+    },
+    {
+      "Id": "b34644e6-76d5-42b7-afa2-95a4bd7454d5",
+      "PlayerId": "68a67ef7-32be-47a8-bfc4-2fb44c3edbb3",
+      "GameId": "8a5d1cce-70cc-4bc6-bb15-d20910c56bb7",
+      "Hours": 2.5,
+      "Score": 50
+    },
+    {
+      "Id": "776d9fa3-8a3b-4692-9109-3549f272eb9e",
+      "PlayerId": "f9993e0d-dd1a-461e-b8c1-c03aa4696dfe",
+      "GameId": "8a5d1cce-70cc-4bc6-bb15-d20910c56bb7",
+      "Hours": 3.75,
+      "Score": 100
+    },
+    {
+      "Id": "0187112d-3a70-4a64-b5ca-eaecbd8dddcf",
+      "PlayerId": "68a67ef7-32be-47a8-bfc4-2fb44c3edbb3",
+      "GameId": "a9eb5a38-6033-4b26-94ff-39956ee0ae2c",
+      "Hours": 1,
+      "Score": 999
+    }
+  ]
+}

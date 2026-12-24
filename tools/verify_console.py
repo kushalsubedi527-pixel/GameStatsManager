@@ -21,6 +21,14 @@ assert json.loads((folder/'library.json').read_text())['Records'][0]['Score']==1
 reports=list((folder/'reports').glob('*.csv'));assert len(reports)==2
 with reports[0].open() as f: first=list(csv.reader(f))
 assert len(first)==3
+exported=[]
+for report_path in reports:
+ with report_path.open() as stream: exported.append(list(csv.reader(stream)))
+active=next(rows for rows in exported if rows[0]==['Player ID','Username','Total hours'])
+scores=next(rows for rows in exported if 'Best score' in rows[0])
+assert [row[1:] for row in active[1:]]==[['Alice','4.00'],['Bobby','3.75']]
+assert [row[1:] for row in scores[1:]]==[['Bobby','100','3.75'],['Alice','50','3.00']]
+assert 'GAMEPLAY_CORRECTED' in (folder/'activity.txt').read_text()
 before=(folder/'library.json').read_bytes()
 out=run(['1','ALICE','1',':cancel','7',a,g,'-1','20','7',a,g,'abc','999','10','unknown','0'])
 assert before==(folder/'library.json').read_bytes()

@@ -1,0 +1,15 @@
+ID,Item,Dependency,Status,Acceptance
+B01,Toolchain and solution,None,Done,SDK installed; projects build
+B02,Models and validation,B01,Done,Validation tests pass
+B03,JSON and safe saves,B02,Done,"Round-trip, malformed data and backup pass"
+B04,Player and game management,"B02,B03",Done,Create/rename/restart verified
+B05,Gameplay and statistics,B04,Done,Repeated sessions/correction verified
+B06,Search and manual sorting,B05,Done,Search and deterministic order verified
+B07,Reports and logging,"B05,B06",Done,Screen/CSV/TXT checked
+B08,Console robustness,B04-B07,Done,"Cancellation, EOF and invalid input checked"
+B09,Documentation and UML,B01-B08,In Progress,Draft complete; insert target-machine evidence
+B10,Visual Studio debugger evidence,B08,Todo,Real breakpoint/Watch/Call Stack screenshots
+B11,Hosted GitHub and Agile evidence,B01,Todo,Actual hosted commits/README/board screenshots
+B12,Screencast MP4,"B08,B10",Todo,Readable real recording below 10 minutes
+B13,Windows final verification,B08,Todo,Build/Test Explorer and workflows on target PC
+B14,Submission and declaration,B09-B13,Todo,Verified final files and truthful official form

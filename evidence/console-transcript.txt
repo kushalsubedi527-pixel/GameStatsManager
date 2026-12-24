@@ -1,0 +1,221 @@
+GameStats Manager | Data: /tmp/gamestats-e2e-6efmg0g6
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Username (:cancel to return): Saved. ID: e517a099-38d9-433a-a6ab-90165332f96d
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Username (:cancel to return): Saved. ID: 8d46e467-f1c0-487c-a234-918dfcfe0feb
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Game title (:cancel to return): Saved. ID: 47f1a2a1-ea4b-4ebf-908d-f780bfb5fcee
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Game title (:cancel to return): Saved. ID: 7bae6a41-0bc1-43e7-9716-1cb99f592ec1
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: 
+
+GameStats Manager | Data: /tmp/gamestats-e2e-6efmg0g6
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Players:
+e517a099-38d9-433a-a6ab-90165332f96d | Alice
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby
+Player ID (:cancel to return): Games:
+47f1a2a1-ea4b-4ebf-908d-f780bfb5fcee | Space Race
+7bae6a41-0bc1-43e7-9716-1cb99f592ec1 | Puzzle Quest
+Game ID (:cancel to return): Hours, use decimal point (:cancel to return): Score (:cancel to return): Saved. ID: a62d3384-6903-4fb2-8488-47f5975500af
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Players:
+e517a099-38d9-433a-a6ab-90165332f96d | Alice
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby
+Player ID (:cancel to return): Games:
+47f1a2a1-ea4b-4ebf-908d-f780bfb5fcee | Space Race
+7bae6a41-0bc1-43e7-9716-1cb99f592ec1 | Puzzle Quest
+Game ID (:cancel to return): Hours, use decimal point (:cancel to return): Score (:cancel to return): Saved. ID: 7b21196d-57f0-4d11-8e1f-f22a0c085e86
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Players:
+e517a099-38d9-433a-a6ab-90165332f96d | Alice
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby
+Player ID (:cancel to return): Games:
+47f1a2a1-ea4b-4ebf-908d-f780bfb5fcee | Space Race
+7bae6a41-0bc1-43e7-9716-1cb99f592ec1 | Puzzle Quest
+Game ID (:cancel to return): Hours, use decimal point (:cancel to return): Score (:cancel to return): Saved. ID: 180fc681-7ad2-4573-92dc-dfcd1f0b3207
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Players:
+e517a099-38d9-433a-a6ab-90165332f96d | Alice
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby
+Player ID (:cancel to return): Games:
+47f1a2a1-ea4b-4ebf-908d-f780bfb5fcee | Space Race
+7bae6a41-0bc1-43e7-9716-1cb99f592ec1 | Puzzle Quest
+Game ID (:cancel to return): Hours, use decimal point (:cancel to return): Score (:cancel to return): Saved. ID: 8b829358-1772-4e5a-a55b-144e003da6d3
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: 
+
+GameStats Manager | Data: /tmp/gamestats-e2e-6efmg0g6
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Gameplay records:
+a62d3384-6903-4fb2-8488-47f5975500af | Alice | Space Race | 1.25 hours | score 100
+7b21196d-57f0-4d11-8e1f-f22a0c085e86 | Alice | Space Race | 2.50 hours | score 50
+180fc681-7ad2-4573-92dc-dfcd1f0b3207 | Bobby | Space Race | 3.75 hours | score 100
+8b829358-1772-4e5a-a55b-144e003da6d3 | Alice | Puzzle Quest | 1.00 hours | score 999
+Record ID (:cancel to return): Hours, use decimal point (:cancel to return): Score (:cancel to return): Saved. ID: a62d3384-6903-4fb2-8488-47f5975500af
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Exact username or player ID (:cancel to return): e517a099-38d9-433a-a6ab-90165332f96d | Alice
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Exact username or player ID (:cancel to return): e517a099-38d9-433a-a6ab-90165332f96d | Alice
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Sort by 1 total hours or 2 username (:cancel to return): Alice | 4.00 hours
+Bobby | 3.75 hours
+Manual insertion sort agrees with built-in ordering: True
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Most active players
+Player ID | Username | Total hours
+e517a099-38d9-433a-a6ab-90165332f96d | Alice | 4.00
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby | 3.75
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Games:
+47f1a2a1-ea4b-4ebf-908d-f780bfb5fcee | Space Race
+7bae6a41-0bc1-43e7-9716-1cb99f592ec1 | Puzzle Quest
+Game ID (:cancel to return): High scores: Space Race
+Player ID | Username | Best score | Game hours
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby | 100 | 3.75
+e517a099-38d9-433a-a6ab-90165332f96d | Alice | 50 | 3.00
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Report: 1 most active or 2 per-game scores (:cancel to return): Most active players
+Player ID | Username | Total hours
+e517a099-38d9-433a-a6ab-90165332f96d | Alice | 4.00
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby | 3.75
+Exported: /tmp/gamestats-e2e-6efmg0g6/reports/report-20261224-200412-eefdec91b2ee4d628830249a57187982.csv
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Report: 1 most active or 2 per-game scores (:cancel to return): Games:
+47f1a2a1-ea4b-4ebf-908d-f780bfb5fcee | Space Race
+7bae6a41-0bc1-43e7-9716-1cb99f592ec1 | Puzzle Quest
+Game ID (:cancel to return): High scores: Space Race
+Player ID | Username | Best score | Game hours
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby | 100 | 3.75
+e517a099-38d9-433a-a6ab-90165332f96d | Alice | 50 | 3.00
+Exported: /tmp/gamestats-e2e-6efmg0g6/reports/report-20261224-200412-ddc7172b35f04505b128bdca794636bb.csv
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Saved data reloaded.
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Gameplay records:
+a62d3384-6903-4fb2-8488-47f5975500af | Alice | Space Race | 0.50 hours | score 10
+7b21196d-57f0-4d11-8e1f-f22a0c085e86 | Alice | Space Race | 2.50 hours | score 50
+180fc681-7ad2-4573-92dc-dfcd1f0b3207 | Bobby | Space Race | 3.75 hours | score 100
+8b829358-1772-4e5a-a55b-144e003da6d3 | Alice | Puzzle Quest | 1.00 hours | score 999
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: 
+
+GameStats Manager | Data: /tmp/gamestats-e2e-6efmg0g6
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Username (:cancel to return): Operation failed: Duplicate usernames in library.
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Username (:cancel to return): Cancelled. No change made.
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Players:
+e517a099-38d9-433a-a6ab-90165332f96d | Alice
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby
+Player ID (:cancel to return): Games:
+47f1a2a1-ea4b-4ebf-908d-f780bfb5fcee | Space Race
+7bae6a41-0bc1-43e7-9716-1cb99f592ec1 | Puzzle Quest
+Game ID (:cancel to return): Hours, use decimal point (:cancel to return): Score (:cancel to return): Operation failed: Hours must be between 0 and 24 with at most two decimal places.
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Players:
+e517a099-38d9-433a-a6ab-90165332f96d | Alice
+8d46e467-f1c0-487c-a234-918dfcfe0feb | Bobby
+Player ID (:cancel to return): Games:
+47f1a2a1-ea4b-4ebf-908d-f780bfb5fcee | Space Race
+7bae6a41-0bc1-43e7-9716-1cb99f592ec1 | Puzzle Quest
+Game ID (:cancel to return): Hours, use decimal point (:cancel to return): Operation failed: Enter a numeric hours value.
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Choose one of the listed menu numbers.
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: Exact username or player ID (:cancel to return): Player not found.
+
+1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game
+7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players
+11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit
+Choice: 
+
+Startup failed: The process cannot access the file '/tmp/gamestats-e2e-6efmg0g6/session.lock' because it is being used by another process.
+Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.
+
+
+Startup failed: Saved data is invalid. Original file was preserved. 'b' is an invalid start of a property name. Expected a '"'. Path: $ | LineNumber: 0 | BytePositionInLine: 1.
+Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.

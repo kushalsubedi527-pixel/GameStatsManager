@@ -1,0 +1,1 @@
+PASS: create players/games; record sessions; correct gameplay; ID/username search; manual/built-in sorting; reports/CSV; reload/restart; duplicate/negative/malformed input; cancellation; EOF; exclusive concurrent-instance lock; malformed JSON preserved.
