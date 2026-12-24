@@ -18,7 +18,7 @@ try
     new ConsoleApplication(new LibraryService(repository, logger), dataDirectory).Run();
     return 0;
 }
-catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or ArgumentException)
+catch (Exception ex) when (ex is InvalidDataException or IOException or UnauthorizedAccessException or ArgumentException)
 {
     Console.Error.WriteLine("Startup failed: " + ex.Message);
     Console.Error.WriteLine("Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.");

@@ -42,7 +42,7 @@ public sealed class ConsoleApplication(LibraryService service, string dataDirect
                 }
             }
             catch (OperationCanceledException) { Console.WriteLine("Cancelled. No change made."); }
-            catch (Exception ex) when (ex is ArgumentException or FormatException or OverflowException or IOException or UnauthorizedAccessException)
+            catch (Exception ex) when (ex is ArgumentException or FormatException or OverflowException or InvalidDataException or IOException or UnauthorizedAccessException)
             { Console.WriteLine("Operation failed: " + ex.Message); }
         }
     }
