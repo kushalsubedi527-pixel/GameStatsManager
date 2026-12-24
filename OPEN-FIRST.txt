@@ -1,6 +1,8 @@
 GameStats Manager
 
 1. Extract the complete ZIP to a writable folder.
+   For a quick sample run, double-click Run-Demo.cmd.
+   Run.cmd starts normal data; Test.cmd runs the tests.
 2. Open GameStatsManager.sln in Visual Studio 2026.
 3. Allow NuGet package restore. Install .NET 10 components if prompted.
 4. Set GameStats.Console as the startup project.
@@ -11,7 +13,7 @@ README.md contains complete instructions, command-line alternatives and data pat
 The application prints where it stores library.json, activity.txt and CSV reports.
 Sample data is separate. Never overwrite live data with sample files.
 
-Verified on Linux: Release build, 42 passing test cases and actual console workflows.
+Verified on Linux: Release build, 63 passing test cases and actual console workflows.
 Still required for the assessment: target Windows verification, genuine Visual Studio/GitHub/Agile screenshots, final report details, actual MP4 and official declaration.
 
 The Word and PDF are drafts awaiting required evidence, not final submissions.

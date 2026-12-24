@@ -1,0 +1,146 @@
+GameStats Manager | Data: /tmp/gamestats-number-demo-ypr9iy1a
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+0 players   0 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+15  Reload saved data        0  Exit
+Choice: 
+ADD PLAYER
+Username (:cancel to return): Saved. ID: 7deb0ea8-1c71-4cb6-b402-6c9fe996d1cb
+
+GAMESTATS MANAGER
+1 players   0 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+15  Reload saved data        0  Exit
+Choice: 
+ADD GAME
+Game title (:cancel to return): Saved. ID: 239c2e81-eca0-456e-9d6f-c57fceee1ffa
+
+GAMESTATS MANAGER
+1 players   1 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+15  Reload saved data        0  Exit
+Choice: 
+RECORD GAMEPLAY
+
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Rupak                     0.00      7deb0ea8-1c71-4cb6-b402-6c9fe996d1cb
+1 record(s)
+Player number or full ID (:cancel to return): Selected player: Rupak
+
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      239c2e81-eca0-456e-9d6f-c57fceee1ffa
+1 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Space Race
+Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: 2a717a03-eb87-4c65-8282-8b03b6afabc2
+
+GAMESTATS MANAGER
+1 players   1 games   1 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+15  Reload saved data        0  Exit
+Choice: 
+MOST ACTIVE PLAYERS
+Rank   Username                        Total hours 
+1      Rupak                           1.25        
+1 record(s)
+Full player IDs are included in exported CSV reports.
+
+GAMESTATS MANAGER
+1 players   1 games   1 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+15  Reload saved data        0  Exit
+Choice: 
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      239c2e81-eca0-456e-9d6f-c57fceee1ffa
+1 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Space Race
+
+HIGH SCORES: SPACE RACE
+Rank   Username                        Best score           Game hours  
+1      Rupak                           100                  1.25        
+1 record(s)
+Full player IDs are included in exported CSV reports.
+
+GAMESTATS MANAGER
+1 players   1 games   1 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.

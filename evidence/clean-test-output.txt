@@ -1,6 +1,7 @@
-Test run for /tmp/gamestats-clean-check/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll (.NETCoreApp,Version=v10.0)
+Test run for /tmp/gamestats-v2-clean-ah8y5118/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll (.NETCoreApp,Version=v10.0)
 A total of 1 test files matched the specified pattern.
-Results File: /tmp/gamestats-clean-test/clean-results.trx
+WARNING: Overwriting results file: /tmp/gamestats-v2-clean-ah8y5118/GameStatsManager/evidence/test-results/clean-results.trx
+Results File: /tmp/gamestats-v2-clean-ah8y5118/GameStatsManager/evidence/test-results/clean-results.trx
 
-Passed!  - Failed:     0, Passed:    42, Skipped:     0, Total:    42, Duration: 266 ms - GameStats.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:    63, Skipped:     0, Total:    63, Duration: 252 ms - GameStats.Tests.dll (net10.0)
 VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project.

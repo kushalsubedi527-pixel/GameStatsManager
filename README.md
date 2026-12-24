@@ -14,6 +14,12 @@ CET2007 Scenario 1: Game Library & Player Stats Manager. This console applicatio
 
 The solution uses a standard `.sln`, a console project and a separate MSTest project. Production code has no external package dependency. Exact test package versions and transitive dependencies are locked in `packages.lock.json`.
 
+## Quick Windows launch
+
+After extraction, double-click `Run.cmd` for normal use, `Run-Demo.cmd` for isolated sample data, or `Test.cmd` to execute tests. These scripts require the .NET 10 SDK. The demo launcher creates a separate `.runtime/demo` folder and copies the sample library only if that folder has no library yet. It never replaces an existing library. The launchers have not been executed on Windows in this verification environment.
+
+The menu groups player, game, gameplay and report actions. Listings show numbered choices, and successful selections confirm the chosen name. Full IDs remain available for exact search and CSV export. Long display text uses a visible `~` marker while complete stored values are preserved.
+
 ## Command line
 
 Run these commands separately from the solution folder:
@@ -50,7 +56,7 @@ Malformed JSON or invalid relationships stop startup without resetting the origi
 
 1 Add player; 2 list players; 3 rename player; 4 add game; 5 list games; 6 rename game; 7 record gameplay; 8 list gameplay; 9 correct gameplay; 10 search players; 11 sort players; 12 most active; 13 game high scores; 14 export CSV; 15 reload; 0 exit.
 
-Enter `:cancel` at any data-entry prompt to return without committing an incomplete operation. End-of-input exits cleanly. IDs must be the full nonempty GUID displayed by the application. Search uses an exact, trimmed, case-insensitive username or a player ID.
+Enter `:cancel` at any data-entry prompt to return without committing an incomplete operation. End-of-input exits cleanly. For record selection, enter the row number shown in the current list, or paste a full nonempty GUID. Row numbers are temporary choices; persistent IDs remain unchanged. Search uses an exact, trimmed, case-insensitive username or a player ID.
 
 Usernames contain 3-30 letters/digits/underscores/hyphens and are unique ignoring case. Game titles contain 1-100 non-control characters and are unique ignoring case. IDs are immutable. Hours use decimal precision, a decimal point and at most two fractional digits; each record accepts 0-24 hours. Scores are nonnegative 64-bit integers. The catalogue supports games in which a higher score is better.
 
@@ -60,7 +66,7 @@ Most-active ranking uses descending total hours, then case-insensitive username,
 
 ## Architecture and design choices
 
-`Program.cs` constructs dependencies and holds the exclusive data-directory lock. `ConsoleApplication` owns interaction. Validated immutable models prevent uncontrolled changes. `LibraryService` constructs a complete candidate state, saves it and only then publishes the in-memory change.
+`Program.cs` constructs dependencies and holds the exclusive data-directory lock. `ConsoleApplication` owns interaction. `ConsoleInput` handles parsing, cancellation and numbered/full-ID selection. `ConsoleView` handles readable tables and colors, preserving plain redirected output. Validated immutable models prevent uncontrolled changes. `LibraryService` constructs a complete candidate state, saves it and only then publishes the in-memory change.
 
 `ILibraryRepository` and `JsonLibraryRepository` implement a Repository boundary over the whole related dataset. `IActivityLogger` separates logging. A log-write failure after a successful save returns a warning and does not incorrectly claim the data was rolled back.
 

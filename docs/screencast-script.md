@@ -2,7 +2,7 @@
 
 Target 9 minutes 20 seconds. Maximum 10 minutes. This file is a recording aid; no completed MP4 is included.
 
-Prepare Visual Studio, Test Explorer, the solution, samples and a text editor. Use an isolated demo data directory. Copy `samples/library.json` into it only if it does not contain live data. IDs are displayed by options 2, 5 and 8; copy the actual IDs, never type guessed IDs. Set startup command-line arguments to `--data-dir` followed by the full demo-folder path. Make a short trial recording to confirm readable text.
+Prepare Visual Studio, Test Explorer, the solution, samples and a text editor. Use an isolated demo data directory. Copy `samples/library.json` into it only if it does not contain live data. Options 2, 5 and 8 show row numbers. Use the displayed number to select a record; full player/game IDs remain accepted. Use the actual player ID for the ID-search demonstration. Set startup command-line arguments to `--data-dir` followed by the full demo-folder path. Make a short trial recording to confirm readable text.
 
 ## 0:00-0:30 Purpose and menu
 
@@ -18,13 +18,13 @@ Speech: “Player IDs remain fixed. Usernames are trimmed and must be unique wit
 
 ## 1:30-2:40 Sessions and correction
 
-Actions: option 7; paste the new player and game IDs; enter `1.25` and `100`. Repeat with `2.50` and `50`. Option 8 shows record IDs. Option 9 corrects the 100-point session to `0.50` hours and `10` points. Option 13 shows the selected game's ranking.
+Actions: option 7; enter the listed player and game numbers; enter `1.25` and `100`. Repeat with `2.50` and `50`. Option 8 shows gameplay record numbers. Option 9 corrects the 100-point session to `0.50` hours and `10` points. Option 13 shows the selected game's ranking.
 
 Speech: “Recording adds a separate session. The initial total is 3.75 hours with a best score of 100. After correcting the first session, total time is 3 hours and the best score becomes 50. Statistics are recomputed from current records, so correcting an earlier high score cannot leave an obsolete maximum.”
 
 ## 2:40-3:30 Search and validation
 
-Actions: option 10, search `DEMOPLAYER`; repeat with the player's full ID and then an unknown username. Start option 1 and enter `:cancel`. If time allows, demonstrate negative hours with option 7.
+Actions: option 10, search `DEMOPLAYER`; repeat with the player's full ID from option 2 and then an unknown username. Start option 1 and enter `:cancel`. If time allows, demonstrate negative hours with option 7.
 
 Speech: “Search is an explicit linear traversal, with O(n) time and constant extra space. Both ID and exact username search are available. Invalid values and cancelled input leave the saved data unchanged.”
 
@@ -36,7 +36,7 @@ Speech: “This is a manually implemented insertion sort on actual player summar
 
 ## 4:20-5:20 Reports and CSV
 
-Actions: option 12; option 13 with a game ID; option 14, choose 1; repeat option 14 with 2 and a game ID. Open one generated CSV.
+Actions: option 12; option 13 with the selected game number; option 14, choose 1; repeat option 14 with 2 and the selected game number. Open one generated CSV.
 
 Speech: “Most-active players are ranked by total hours. High scores are ranked within the selected game, avoiding comparisons between unrelated games. Screen and CSV output use the same report data. CSV values are quoted and formula-like text is protected.”
 

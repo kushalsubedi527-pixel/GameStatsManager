@@ -19,12 +19,12 @@ R17,At least one sequence diagram,M,Design,RecordGameplay sequence,Save/log succ
 R18,GitHub with regular commits,M,Design,Actual local Git history,Hosted commit list visible,E11-github-commits.png,Local commits complete; remote pending
 R19,README or Wiki,M,Design,README.md,Purpose/run/design documented,README.md; E12-github-readme.png,README complete; hosted screenshot pending
 R20,Agile board screenshots,M,Design,Backlog/local board; GitHub handoff,True progress visible in hosted board,E13/E14/E15 screenshots,Local board created; hosted evidence pending
-R21,At least five unit tests in separate project,M,Testing,GameStats.Tests,Nonzero suite executed successfully,results.trx; E16-tests.png,42 pass; Windows screenshot pending
+R21,At least five unit tests in separate project,M,Testing,GameStats.Tests,Nonzero suite executed successfully,results.trx; E16-tests.png,63 pass; Windows screenshot pending
 R22,Genuine debugging reflection,M,Testing,Malformed-JSON defect record,Reproduction/cause/fix/regression,debugging-reflection.md,CLI reflection complete; VS pending
 R23,Visual Studio debugging screenshots,M,Testing,Student Visual Studio,Breakpoint/Watch/Call Stack captured,E17/E18 screenshots,Pending user machine
 R24,Screencast at most 10 minutes,M,Screencast,9:20 script and actual recording,Required functions/tests/patterns visible,GameStats-Demonstration.mp4,Script complete; MP4 pending
 R25,Single design document with evidence,M,Design,Editable Word and PDF,All required evidence inserted,GameStats-Design-Document.docx/pdf,Draft; evidence pending
-R26,Full Visual Studio source ZIP,M,Submission,Solution/source/tests/data,Clean extraction restore/build/test/run,GameStats-Source.zip,Prepared; see package verification
+R26,Full Visual Studio source ZIP,M,Submission,Solution/source/tests/data,Clean extraction restore/build/test/run,GameStats-Improved.zip,Prepared; see package verification
 R27,Declaration and Canvas submission,M,Submission,User checklist,Truthful official form and upload,submission-checklist.md,Pending user
 R28,Minimal games and per-game scores,P,Correctness,GameHighScoresReport,No unrelated score comparison,results.trx,Verified on Linux
 R29,Safe saves/schema/concurrency,P,Persistence,Repository and OS file lock,Candidate commits; invalid schema rejected,results.trx; e2e-results.txt,Verified within documented limits

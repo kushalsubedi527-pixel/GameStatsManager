@@ -7,7 +7,8 @@ Environment: Debian 13 Linux x64; .NET SDK 10.0.405; runtime 10.0.16; MSBuild 18
 ## Observed results
 
 - Release solution build: PASS, zero warnings, zero errors.
-- MSTest: PASS, 42 executed, 42 passed, zero failed, zero skipped. The total includes parameterized cases.
+- MSTest: PASS, 63 executed, 63 passed, zero failed, zero skipped. The total includes parameterized cases.
+- Numbered selections, full-ID selection, cancellation, empty-list selection and whitespace/EOF exits: PASS. Unicode display truncation is checked without splitting text elements.
 - Actual console workflows: PASS. Creation, repeated gameplay, correction, ID/username searches, manual/built-in sort comparison, rankings, two CSV exports, reload, process restart, duplicate/negative/malformed input, cancellation and EOF were exercised.
 - Concurrent instance: PASS. The second process was refused while the first held the data-directory lock.
 - Malformed startup file: PASS after a confirmed defect was fixed. Exit code 1, explanatory message, original file unchanged.

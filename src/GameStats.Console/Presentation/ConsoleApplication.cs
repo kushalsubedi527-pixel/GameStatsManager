@@ -1,4 +1,3 @@
-using System.Globalization;
 using GameStats.Application;
 using GameStats.Algorithms;
 using GameStats.Reports;
@@ -9,105 +8,169 @@ public sealed class ConsoleApplication(LibraryService service, string dataDirect
     public void Run()
     {
         Console.WriteLine("GameStats Manager | Data: " + dataDirectory);
+        Console.WriteLine("Changes save automatically. Choose listed record numbers or use full IDs.");
         while (true)
         {
-            Console.WriteLine("\n1 Add player  2 List players  3 Rename player  4 Add game  5 List games  6 Rename game");
-            Console.WriteLine("7 Record gameplay  8 List gameplay  9 Correct gameplay  10 Search players");
-            Console.WriteLine("11 Sort players  12 Most active  13 Game high scores  14 Export CSV  15 Reload  0 Exit");
-            Console.Write("Choice: ");
+            Menu();
             string? choice = Console.ReadLine();
-            if (choice is null or "0") return;
-            try
-            {
-                switch (choice.Trim())
-                {
-                    case "1": ShowResult(service.AddPlayer(Read("Username"))); break;
-                    case "2": Players(); break;
-                    case "3": Players(); ShowResult(service.RenamePlayer(Id("Player ID"), Read("New username"))); break;
-                    case "4": ShowResult(service.AddGame(Read("Game title"))); break;
-                    case "5": Games(); break;
-                    case "6": Games(); ShowResult(service.RenameGame(Id("Game ID"), Read("New title"))); break;
-                    case "7":
-                        Players(); var player = Id("Player ID"); Games(); var game = Id("Game ID");
-                        ShowResult(service.RecordGameplay(player, game, Hours(), Score())); break;
-                    case "8": Records(); break;
-                    case "9": Records(); ShowResult(service.CorrectGameplay(Id("Record ID"), Hours(), Score())); break;
-                    case "10": Search(); break;
-                    case "11": Sort(); break;
-                    case "12": Show(new MostActiveReport(service).Generate()); break;
-                    case "13": Games(); Show(new GameHighScoresReport(service, Id("Game ID")).Generate()); break;
-                    case "14": Export(); break;
-                    case "15": service.Reload(); Console.WriteLine("Saved data reloaded."); break;
-                    default: Console.WriteLine("Choose one of the listed menu numbers."); break;
-                }
-            }
-            catch (OperationCanceledException) { Console.WriteLine("Cancelled. No change made."); }
+            if (choice is null || choice.Trim() == "0")
+            { ConsoleView.Success("Session ended. Saved data is available next time."); return; }
+            try { Execute(choice.Trim()); }
+            catch (OperationCanceledException) { ConsoleView.Warning("Cancelled. No change made."); }
             catch (Exception ex) when (ex is ArgumentException or FormatException or OverflowException or InvalidDataException or IOException or UnauthorizedAccessException)
-            { Console.WriteLine("Operation failed: " + ex.Message); }
+            { ConsoleView.Error("Operation failed: " + ex.Message); }
         }
     }
-    private static string Read(string label)
+
+    private void Menu()
     {
-        Console.Write(label + " (:cancel to return): ");
-        var text = Console.ReadLine();
-        if (text is null || text.Trim().Equals(":cancel", StringComparison.OrdinalIgnoreCase)) throw new OperationCanceledException();
-        return text;
+        ConsoleView.Heading("GameStats Manager");
+        Console.WriteLine($"{service.State.Players.Count} players   {service.State.Games.Count} games   {service.State.Records.Count} gameplay records");
+        Console.WriteLine();
+        Console.WriteLine("PLAYERS                     GAMES");
+        Console.WriteLine(" 1  Add player               4  Add game");
+        Console.WriteLine(" 2  List players             5  List games");
+        Console.WriteLine(" 3  Rename player            6  Rename game");
+        Console.WriteLine();
+        Console.WriteLine("GAMEPLAY                    FIND AND REPORT");
+        Console.WriteLine(" 7  Record gameplay         10  Search players");
+        Console.WriteLine(" 8  List gameplay           11  Sort players");
+        Console.WriteLine(" 9  Correct gameplay        12  Most-active ranking");
+        Console.WriteLine("                            13  Game high scores");
+        Console.WriteLine("                            14  Export CSV report");
+        Console.WriteLine();
+        Console.WriteLine("15  Reload saved data        0  Exit");
+        Console.Write("Choice: ");
     }
-    private static Guid Id(string label) => Guid.TryParse(Read(label), out var id) && id != Guid.Empty ? id : throw new ArgumentException("Enter a valid nonempty GUID.");
-    private static decimal Hours() => decimal.TryParse(Read("Hours, use decimal point"), NumberStyles.AllowDecimalPoint | NumberStyles.AllowLeadingSign, CultureInfo.InvariantCulture, out var hours) ? hours : throw new ArgumentException("Enter a numeric hours value.");
-    private static long Score() => long.TryParse(Read("Score"), NumberStyles.Integer, CultureInfo.InvariantCulture, out var score) ? score : throw new ArgumentException("Enter a whole-number score.");
+
+    private void Execute(string choice)
+    {
+        switch (choice)
+        {
+            case "1": ConsoleView.Heading("Add player"); ShowResult(service.AddPlayer(ConsoleInput.Read("Username"))); break;
+            case "2": Players(); break;
+            case "3": ShowResult(service.RenamePlayer(SelectPlayer(), ConsoleInput.Read("New username"))); break;
+            case "4": ConsoleView.Heading("Add game"); ShowResult(service.AddGame(ConsoleInput.Read("Game title"))); break;
+            case "5": Games(); break;
+            case "6": ShowResult(service.RenameGame(SelectGame(), ConsoleInput.Read("New title"))); break;
+            case "7":
+                ConsoleView.Heading("Record gameplay");
+                var player = SelectPlayer(); var game = SelectGame();
+                ShowResult(service.RecordGameplay(player, game, ConsoleInput.Hours(), ConsoleInput.Score())); break;
+            case "8": Records(); break;
+            case "9":
+                Records();
+                var record = ConsoleInput.Select("Gameplay record", service.State.Records.Select(x => x.Id).ToArray());
+                ShowResult(service.CorrectGameplay(record, ConsoleInput.Hours(), ConsoleInput.Score())); break;
+            case "10": Search(); break;
+            case "11": Sort(); break;
+            case "12": Show(new MostActiveReport(service).Generate()); break;
+            case "13": Show(new GameHighScoresReport(service, SelectGame()).Generate()); break;
+            case "14": Export(); break;
+            case "15": service.Reload(); ConsoleView.Success("Saved data reloaded."); break;
+            default: ConsoleView.Warning("Choose one of the listed menu numbers."); break;
+        }
+    }
+
+    private Guid SelectPlayer()
+    {
+        Players();
+        var id = ConsoleInput.Select("Player", service.State.Players.Select(x => x.Id).ToArray());
+        Console.WriteLine("Selected player: " + service.RequirePlayer(id).Username);
+        return id;
+    }
+
+    private Guid SelectGame()
+    {
+        Games();
+        var id = ConsoleInput.Select("Game", service.State.Games.Select(x => x.Id).ToArray());
+        Console.WriteLine("Selected game: " + service.RequireGame(id).Title);
+        return id;
+    }
+
     private static void ShowResult(OperationResult result)
-    { Console.WriteLine("Saved. ID: " + result.Id); if (result.Warning is not null) Console.WriteLine("Warning: " + result.Warning); }
+    {
+        ConsoleView.Success("Saved. ID: " + result.Id);
+        if (result.Warning is not null) ConsoleView.Warning("Warning: " + result.Warning);
+    }
+
     private void Players()
     {
-        Console.WriteLine("Players:"); foreach (var p in service.State.Players) Console.WriteLine($"{p.Id} | {p.Username}");
-        if (service.State.Players.Count == 0) Console.WriteLine("No players yet.");
+        ConsoleView.Heading("Players");
+        var totals = service.Summaries().ToDictionary(x => x.Id);
+        ConsoleView.Table(["No.", "Username", "Hours", "Player ID"],
+            service.State.Players.Select((p, i) => (IReadOnlyList<string>)[(i + 1).ToString(), p.Username, ConsoleView.Hours(totals[p.Id].TotalHours), p.Id.ToString()]),
+            [4, 24, 8, 36]);
     }
+
     private void Games()
     {
-        Console.WriteLine("Games:"); foreach (var g in service.State.Games) Console.WriteLine($"{g.Id} | {g.Title}");
-        if (service.State.Games.Count == 0) Console.WriteLine("No games yet.");
+        ConsoleView.Heading("Games");
+        ConsoleView.Table(["No.", "Game", "Game ID"],
+            service.State.Games.Select((g, i) => (IReadOnlyList<string>)[(i + 1).ToString(), g.Title, g.Id.ToString()]),
+            [4, 30, 36]);
+        Console.WriteLine("Long titles are shortened for display; selection shows the complete title.");
     }
+
     private void Records()
     {
-        Console.WriteLine("Gameplay records:");
-        foreach (var r in service.State.Records)
-            Console.WriteLine($"{r.Id} | {service.RequirePlayer(r.PlayerId).Username} | {service.RequireGame(r.GameId).Title} | {r.Hours.ToString("0.00", CultureInfo.InvariantCulture)} hours | score {r.Score}");
-        if (service.State.Records.Count == 0) Console.WriteLine("No gameplay yet.");
+        ConsoleView.Heading("Gameplay records");
+        ConsoleView.Table(["No.", "Player", "Game", "Hours", "Score"],
+            service.State.Records.Select((r, i) => (IReadOnlyList<string>)[(i + 1).ToString(), service.RequirePlayer(r.PlayerId).Username,
+                service.RequireGame(r.GameId).Title, ConsoleView.Hours(r.Hours), r.Score.ToString(System.Globalization.CultureInfo.InvariantCulture)]),
+            [4, 18, 22, 7, 19]);
+        Console.WriteLine("Use the listed number in Correct gameplay. Record IDs remain unchanged.");
     }
+
     private void Search()
     {
-        var query = Read("Exact username or player ID").Trim();
-        var p = Guid.TryParse(query, out var id) ? PlayerSearch.FindById(service.State.Players, id) : PlayerSearch.FindByUsername(service.State.Players, query);
-        Console.WriteLine(p is null ? "Player not found." : $"{p.Id} | {p.Username}");
+        ConsoleView.Heading("Search players");
+        var query = ConsoleInput.Read("Exact username or player ID");
+        var player = Guid.TryParse(query, out var id) ? PlayerSearch.FindById(service.State.Players, id) : PlayerSearch.FindByUsername(service.State.Players, query);
+        if (player is null) { ConsoleView.Warning("Player not found."); return; }
+        var total = service.Summaries().Single(x => x.Id == player.Id);
+        Console.WriteLine($"Username: {player.Username}\nPlayer ID: {player.Id}\nTotal hours: {ConsoleView.Hours(total.TotalHours)}");
+        Console.WriteLine("Choose Game high scores for results within a particular game.");
     }
+
     private void Sort()
     {
-        var mode = Read("Sort by 1 total hours or 2 username").Trim();
+        ConsoleView.Heading("Sort players");
+        var mode = ConsoleInput.Read("Sort by 1 total hours or 2 username");
         Comparison<PlayerSummary> compare = mode switch { "1" => PlayerSorter.CompareHours, "2" => PlayerSorter.CompareNames, _ => throw new ArgumentException("Choose 1 or 2.") };
         var source = service.Summaries();
         var manual = PlayerSorter.InsertionSort(source, compare);
         var reference = source.OrderBy(x => x, Comparer<PlayerSummary>.Create(compare)).ToList();
-        foreach (var row in manual) Console.WriteLine($"{row.Username} | {row.TotalHours.ToString("0.00", CultureInfo.InvariantCulture)} hours");
-        if (manual.Count == 0) Console.WriteLine("No players yet.");
-        Console.WriteLine("Manual insertion sort agrees with built-in ordering: " + manual.SequenceEqual(reference));
+        ConsoleView.Table(["Rank", "Username", "Hours"],
+            manual.Select((row, i) => (IReadOnlyList<string>)[(i + 1).ToString(), row.Username, ConsoleView.Hours(row.TotalHours)]), [5, 30, 12]);
+        ConsoleView.Success("Manual insertion sort agrees with built-in ordering: " + manual.SequenceEqual(reference));
     }
+
     private static void Show(ReportData report)
     {
-        Console.WriteLine(report.Title); Console.WriteLine(string.Join(" | ", report.Headers));
-        foreach (var row in report.Rows) Console.WriteLine(string.Join(" | ", row));
-        if (report.Rows.Count == 0) Console.WriteLine("No results.");
+        ConsoleView.Heading(report.Title);
+        int idColumn = report.Headers.ToList().IndexOf("Player ID");
+        var visible = Enumerable.Range(0, report.Headers.Count).Where(i => i != idColumn).ToArray();
+        var headers = new[] { "Rank" }.Concat(visible.Select(i => report.Headers[i])).ToArray();
+        var widths = headers.Select(h => h switch { "Rank" => 5, "Username" => 30, "Best score" => 19, _ => 12 }).ToArray();
+        var rows = report.Rows.Select((row, rank) => (IReadOnlyList<string>)new[] { (rank + 1).ToString() }.Concat(visible.Select(i => row[i])).ToArray());
+        ConsoleView.Table(headers, rows, widths);
+        Console.WriteLine("Full player IDs are included in exported CSV reports.");
     }
+
     private void Export()
     {
-        var type = Read("Report: 1 most active or 2 per-game scores").Trim();
-        ReportBase<PlayerSummary> report;
-        if (type == "1") report = new MostActiveReport(service);
-        else if (type == "2") { Games(); report = new GameHighScoresReport(service, Id("Game ID")); }
-        else throw new ArgumentException("Choose 1 or 2.");
+        ConsoleView.Heading("Export CSV");
+        var type = ConsoleInput.Read("Report: 1 most active or 2 per-game scores");
+        ReportBase<PlayerSummary> report = type switch
+        {
+            "1" => new MostActiveReport(service),
+            "2" => new GameHighScoresReport(service, SelectGame()),
+            _ => throw new ArgumentException("Choose 1 or 2.")
+        };
         var data = report.Generate(); Show(data);
         var directory = Path.Combine(dataDirectory, "reports"); Directory.CreateDirectory(directory);
         var path = Path.Combine(directory, $"report-{DateTime.UtcNow:yyyyMMdd-HHmmss}-{Guid.NewGuid():N}.csv");
-        CsvReportWriter.Write(data, path); Console.WriteLine("Exported: " + path);
+        CsvReportWriter.Write(data, path); ConsoleView.Success("Exported: " + path);
     }
 }
