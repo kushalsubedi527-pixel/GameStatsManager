@@ -1,0 +1,8 @@
+  GameStats.Console -> /workspace/scratch/9fd225125dab/GameStatsManager/src/GameStats.Console/bin/Release/net10.0/GameStats.Console.dll
+  GameStats.Tests -> /workspace/scratch/9fd225125dab/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:17.32

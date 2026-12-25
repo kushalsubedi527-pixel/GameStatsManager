@@ -1,10 +1,13 @@
 Author,Title,Publication_or_update,URL,Decision_supported,Access_date
 Microsoft,The official .NET support policy,2026-12-08,https://dotnet.microsoft.com/en-us/platform/support/policy,Supported .NET 10 LTS,2026-12-25
-Microsoft,Get started with MSTest,n.d.,https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-mstest-getting-started,Test framework and alternative SDK/adapter configuration,2026-12-25
-Microsoft,JSON serialization and deserialization in .NET - overview,n.d.,https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/overview,System.Text.Json,2026-12-25
-Microsoft,".NET SDK, MSBuild, and Visual Studio versioning",n.d.,https://learn.microsoft.com/en-us/dotnet/core/porting/versioning-sdk-msbuild-vs,net10.0/Visual Studio compatibility,2026-12-25
+Microsoft,Get started with MSTest,2026-10-01,https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-mstest-getting-started,Test framework and alternative SDK/adapter configuration,2026-12-25
+Microsoft,JSON serialization and deserialization in .NET - overview,2026-12-02,https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/overview,System.Text.Json,2026-12-25
+Microsoft,".NET SDK, MSBuild, and Visual Studio versioning",2026-11-19,https://learn.microsoft.com/en-us/dotnet/core/porting/versioning-sdk-msbuild-vs,net10.0/Visual Studio compatibility,2026-12-25
 GitHub,Creating a project,n.d.,https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project,Hosted Agile board,2026-12-25
 GitHub,Commits,n.d.,https://docs.github.com/en/pull-requests/reference/commits,Truthful version history,2026-12-25
 Object Management Group,"Unified Modeling Language specification, version 2.5.1",2017-12,https://www.omg.org/spec/UML/2.5.1,UML relationships and notation baseline,2026-12-25
 "Hieatt, E. and Mee, R.",Repository,2003-03-05,https://martinfowler.com/eaaCatalog/repository.html,Repository boundary,2026-12-25
 Refactoring.Guru,Template Method,n.d.,https://refactoring.guru/design-patterns/template-method,Shared report workflow,2026-12-25
+Microsoft,JsonSerializerOptions.AllowDuplicateProperties,n.d.,https://learn.microsoft.com/en-us/dotnet/api/system.text.json.jsonserializeroptions.allowduplicateproperties?view=net-10.0,Reject duplicate JSON property names,2026-12-25
+Microsoft,Handle unmapped members during deserialization,2025-01-31,https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/missing-members,Reject unknown JSON properties,2026-12-25
+Microsoft,Use code coverage for unit testing,2026-11-06,https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-code-coverage,Measured Cobertura coverage with Coverlet,2026-12-25

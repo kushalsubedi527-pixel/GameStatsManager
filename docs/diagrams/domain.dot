@@ -5,10 +5,10 @@ digraph Domain {
  state [label="{LibraryState|+ Players : IReadOnlyList\<Player\>\l+ Games : IReadOnlyList\<Game\>\l+ Records : IReadOnlyList\<GameplayRecord\>\l|- Validate()\l}"];
  player [label="{Player|+ Id : Guid [read only]\l+ Username : string [read only]\l|+ Player(id, username)\l}"];
  game [label="{Game|+ Id : Guid [read only]\l+ Title : string [read only]\l|+ Game(id, title)\l}"];
- record [label="{GameplayRecord|+ Id : Guid [read only]\l+ PlayerId : Guid\l+ GameId : Guid\l+ Hours : decimal\l+ Score : long\l|+ GameplayRecord(...)\l}"];
- state -> player [arrowhead=none,taillabel="1",headlabel="0..*",label="contains"];
- state -> game [arrowhead=none,taillabel="1",headlabel="0..*",label="contains"];
- state -> record [arrowhead=none,taillabel="1",headlabel="0..*",label="contains"];
+ record [label="{GameplayRecord|+ Id : Guid [read only]\l+ PlayerId : Guid [read only]\l+ GameId : Guid [read only]\l+ Hours : decimal [read only]\l+ Score : long [read only]\l|+ GameplayRecord(...)\l}"];
+ state -> player [arrowhead=none,taillabel="1",headlabel="0..*",label="active snapshot"];
+ state -> game [arrowhead=none,taillabel="1",headlabel="0..*",label="active snapshot"];
+ state -> record [arrowhead=none,taillabel="1",headlabel="0..*",label="active snapshot"];
  player -> record [arrowhead=none,taillabel="1",headlabel="0..*",label="PlayerId"];
  game -> record [arrowhead=none,taillabel="1",headlabel="0..*",label="GameId"];
 }

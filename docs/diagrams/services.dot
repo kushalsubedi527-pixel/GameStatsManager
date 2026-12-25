@@ -2,8 +2,8 @@ digraph Services {
  graph [rankdir=TB,bgcolor="white",pad="0.15",ranksep="0.65",nodesep="0.4"];
  node [shape=record,fontname="Arial",fontsize=11,color="#34495e",style=filled,fillcolor="#f5f8fa"];
  edge [fontname="Arial",fontsize=10,color="#34495e"];
- ui [label="{ConsoleApplication|+ Run()\l}"];
- service [label="{LibraryService|+ State : LibraryState\l|+ AddPlayer(username)\l+ RenamePlayer(id, username)\l+ AddGame(title)\l+ RenameGame(id, title)\l+ RecordGameplay(...)\l+ CorrectGameplay(...)\l+ Reload()\l+ Summaries(gameId?)\l- Commit(candidate, action, id)\l}"];
+ ui [label="{ConsoleApplication|+ Run() : void\l- Menu() : void\l- Execute(choice) : void\l- ConfirmDeletion() : void [static]\l}"];
+ service [label="{LibraryService|+ State : LibraryState\l|+ AddPlayer(username)\l+ RenamePlayer(id, username)\l+ AddGame(title)\l+ RenameGame(id, title)\l+ RecordGameplay(...)\l+ CorrectGameplay(...)\l+ DeletePlayer(id) : OperationResult\l+ DeleteGame(id) : OperationResult\l+ DeleteGameplay(recordId) : OperationResult\l+ Reload()\l+ Summaries(gameId?) : List\<PlayerSummary\>\l+ RequirePlayer(id) : Player\l+ RequireGame(id) : Game\l- Commit(candidate, action, id, details) : OperationResult\l}"];
  repo [label="{«interface» ILibraryRepository|+ Load() : LibraryState\l+ Save(state) : void\l}"];
  json [label="{JsonLibraryRepository|+ Load() : LibraryState\l+ Save(state) : void\l}"];
  log [label="{«interface» IActivityLogger|+ Write(action, details) : void\l}"];

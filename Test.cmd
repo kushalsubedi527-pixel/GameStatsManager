@@ -7,7 +7,7 @@ if errorlevel 1 (
  pause
  exit /b 1
 )
-dotnet test "tests\GameStats.Tests\GameStats.Tests.csproj" -m:1 --configuration Release --logger "trx;LogFileName=windows-results.trx" --results-directory "evidence\windows-tests"
+dotnet test "tests\GameStats.Tests\GameStats.Tests.csproj" -m:1 --configuration Release --collect:"XPlat Code Coverage" --logger "trx;LogFileName=windows-results.trx" --results-directory "evidence\windows-tests"
 set "GAMESTATS_EXIT=%ERRORLEVEL%"
 pause
 exit /b %GAMESTATS_EXIT%

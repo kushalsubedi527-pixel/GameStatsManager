@@ -1,4 +1,4 @@
-GameStats Manager | Data: /tmp/gamestats-e2e-o9mwktlt
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
 Changes save automatically. Choose listed record numbers or use full IDs.
 
 GAMESTATS MANAGER
@@ -16,10 +16,84 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Choose one of the listed menu numbers.
+
+GAMESTATS MANAGER
+0 players   0 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.
+
+
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+0 players   0 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.
+
+
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+0 players   0 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 ADD PLAYER
-Username (:cancel to return): Saved. ID: 3fc34694-067d-439d-bfd6-f2e5d8877237
+Username (:cancel to return): Saved. ID: 0fec67b1-f4b8-426b-b814-0acb2a74292e
 
 GAMESTATS MANAGER
 1 players   0 games   0 gameplay records
@@ -36,10 +110,13 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 ADD PLAYER
-Username (:cancel to return): Saved. ID: 31c1bfe7-9525-48bc-a483-3d4fbdec05ad
+Username (:cancel to return): Saved. ID: 15a0948d-480f-41ba-be32-e8cd26c188b0
 
 GAMESTATS MANAGER
 2 players   0 games   0 gameplay records
@@ -56,10 +133,13 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 ADD GAME
-Game title (:cancel to return): Saved. ID: e2b080eb-d243-4e40-b099-de42407887bf
+Game title (:cancel to return): Saved. ID: 1c4e39ba-f1ff-4977-aab5-86f9559a2343
 
 GAMESTATS MANAGER
 2 players   1 games   0 gameplay records
@@ -76,10 +156,13 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 ADD GAME
-Game title (:cancel to return): Saved. ID: ec4eb116-e9da-4d1a-9c50-882a4785131e
+Game title (:cancel to return): Saved. ID: c7567721-e1ed-4ca5-ab6b-75dbb5302058
 
 GAMESTATS MANAGER
 2 players   2 games   0 gameplay records
@@ -96,11 +179,14 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: Session ended. Saved data is available next time.
 
 
-GameStats Manager | Data: /tmp/gamestats-e2e-o9mwktlt
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
 Changes save automatically. Choose listed record numbers or use full IDs.
 
 GAMESTATS MANAGER
@@ -118,25 +204,167 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Alice                     0.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     0.00      15a0948d-480f-41ba-be32-e8cd26c188b0
+2 record(s)
+Player number or full ID (:cancel to return): Selected player: Alice
+New username (:cancel to return): Saved. ID: 0fec67b1-f4b8-426b-b814-0acb2a74292e
+
+GAMESTATS MANAGER
+2 players   2 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Alicia                    0.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     0.00      15a0948d-480f-41ba-be32-e8cd26c188b0
+2 record(s)
+Player number or full ID (:cancel to return): Selected player: Alicia
+New username (:cancel to return): Saved. ID: 0fec67b1-f4b8-426b-b814-0acb2a74292e
+
+GAMESTATS MANAGER
+2 players   2 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
+2 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Space Race
+New title (:cancel to return): Saved. ID: 1c4e39ba-f1ff-4977-aab5-86f9559a2343
+
+GAMESTATS MANAGER
+2 players   2 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMES
+No.   Game                            Game ID                             
+1     Race                            1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
+2 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Race
+New title (:cancel to return): Saved. ID: 1c4e39ba-f1ff-4977-aab5-86f9559a2343
+
+GAMESTATS MANAGER
+2 players   2 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.
+
+
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+2 players   2 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 RECORD GAMEPLAY
 
 PLAYERS
 No.   Username                  Hours     Player ID                           
-1     Alice                     0.00      3fc34694-067d-439d-bfd6-f2e5d8877237
-2     Bobby                     0.00      31c1bfe7-9525-48bc-a483-3d4fbdec05ad
+1     Alice                     0.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     0.00      15a0948d-480f-41ba-be32-e8cd26c188b0
 2 record(s)
 Player number or full ID (:cancel to return): Selected player: Alice
 
 GAMES
 No.   Game                            Game ID                             
-1     Space Race                      e2b080eb-d243-4e40-b099-de42407887bf
-2     Puzzle Quest                    ec4eb116-e9da-4d1a-9c50-882a4785131e
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
 2 record(s)
 Long titles are shortened for display; selection shows the complete title.
 Game number or full ID (:cancel to return): Selected game: Space Race
-Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: 10b59bdb-180f-4cb0-96f3-31dddae41c3b
+Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: 82299356-a0a5-4029-b886-022d9b42fd65
 
 GAMESTATS MANAGER
 2 players   2 games   1 gameplay records
@@ -153,25 +381,28 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 RECORD GAMEPLAY
 
 PLAYERS
 No.   Username                  Hours     Player ID                           
-1     Alice                     1.25      3fc34694-067d-439d-bfd6-f2e5d8877237
-2     Bobby                     0.00      31c1bfe7-9525-48bc-a483-3d4fbdec05ad
+1     Alice                     1.25      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     0.00      15a0948d-480f-41ba-be32-e8cd26c188b0
 2 record(s)
 Player number or full ID (:cancel to return): Selected player: Alice
 
 GAMES
 No.   Game                            Game ID                             
-1     Space Race                      e2b080eb-d243-4e40-b099-de42407887bf
-2     Puzzle Quest                    ec4eb116-e9da-4d1a-9c50-882a4785131e
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
 2 record(s)
 Long titles are shortened for display; selection shows the complete title.
 Game number or full ID (:cancel to return): Selected game: Space Race
-Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: 91118750-7cfc-4e11-ac39-2d82d4e17ebb
+Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: 380d1396-2258-4bb4-a1cf-3b38132e1e17
 
 GAMESTATS MANAGER
 2 players   2 games   2 gameplay records
@@ -188,25 +419,28 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 RECORD GAMEPLAY
 
 PLAYERS
 No.   Username                  Hours     Player ID                           
-1     Alice                     3.75      3fc34694-067d-439d-bfd6-f2e5d8877237
-2     Bobby                     0.00      31c1bfe7-9525-48bc-a483-3d4fbdec05ad
+1     Alice                     3.75      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     0.00      15a0948d-480f-41ba-be32-e8cd26c188b0
 2 record(s)
 Player number or full ID (:cancel to return): Selected player: Bobby
 
 GAMES
 No.   Game                            Game ID                             
-1     Space Race                      e2b080eb-d243-4e40-b099-de42407887bf
-2     Puzzle Quest                    ec4eb116-e9da-4d1a-9c50-882a4785131e
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
 2 record(s)
 Long titles are shortened for display; selection shows the complete title.
 Game number or full ID (:cancel to return): Selected game: Space Race
-Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: bfcff716-66e1-4fb2-b01f-f031c0fe2f2e
+Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: 8a187a59-148a-4f44-870d-67eee0ed51fc
 
 GAMESTATS MANAGER
 2 players   2 games   3 gameplay records
@@ -223,25 +457,28 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 RECORD GAMEPLAY
 
 PLAYERS
 No.   Username                  Hours     Player ID                           
-1     Alice                     3.75      3fc34694-067d-439d-bfd6-f2e5d8877237
-2     Bobby                     3.75      31c1bfe7-9525-48bc-a483-3d4fbdec05ad
+1     Alice                     3.75      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     3.75      15a0948d-480f-41ba-be32-e8cd26c188b0
 2 record(s)
 Player number or full ID (:cancel to return): Selected player: Alice
 
 GAMES
 No.   Game                            Game ID                             
-1     Space Race                      e2b080eb-d243-4e40-b099-de42407887bf
-2     Puzzle Quest                    ec4eb116-e9da-4d1a-9c50-882a4785131e
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
 2 record(s)
 Long titles are shortened for display; selection shows the complete title.
 Game number or full ID (:cancel to return): Selected game: Puzzle Quest
-Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: bee9d674-c0b1-40c3-9a71-a72bbd9a4886
+Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: 7c4e15fc-04cc-431d-8651-833abbeec6e6
 
 GAMESTATS MANAGER
 2 players   2 games   4 gameplay records
@@ -258,11 +495,14 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: Session ended. Saved data is available next time.
 
 
-GameStats Manager | Data: /tmp/gamestats-e2e-o9mwktlt
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
 Changes save automatically. Choose listed record numbers or use full IDs.
 
 GAMESTATS MANAGER
@@ -280,6 +520,9 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 GAMEPLAY RECORDS
@@ -289,8 +532,8 @@ No.   Player              Game                    Hours    Score
 3     Bobby               Space Race              3.75     100                
 4     Alice               Puzzle Quest            1.00     999                
 4 record(s)
-Use the listed number in Correct gameplay. Record IDs remain unchanged.
-Gameplay record number or full ID (:cancel to return): Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: 10b59bdb-180f-4cb0-96f3-31dddae41c3b
+Use the listed number to correct or delete gameplay. Record IDs remain unchanged.
+Gameplay record number or full ID (:cancel to return): Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Saved. ID: 82299356-a0a5-4029-b886-022d9b42fd65
 
 GAMESTATS MANAGER
 2 players   2 games   4 gameplay records
@@ -307,11 +550,39 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.
+
+
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 SEARCH PLAYERS
 Exact username or player ID (:cancel to return): Username: Alice
-Player ID: 3fc34694-067d-439d-bfd6-f2e5d8877237
+Player ID: 0fec67b1-f4b8-426b-b814-0acb2a74292e
 Total hours: 4.00
 Choose Game high scores for results within a particular game.
 
@@ -330,11 +601,14 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 SEARCH PLAYERS
 Exact username or player ID (:cancel to return): Username: Alice
-Player ID: 3fc34694-067d-439d-bfd6-f2e5d8877237
+Player ID: 0fec67b1-f4b8-426b-b814-0acb2a74292e
 Total hours: 4.00
 Choose Game high scores for results within a particular game.
 
@@ -353,6 +627,32 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+SEARCH PLAYERS
+Exact username or player ID (:cancel to return): Player not found.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 SORT PLAYERS
@@ -377,6 +677,36 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+SORT PLAYERS
+Sort by 1 total hours or 2 username (:cancel to return): Rank   Username                        Hours       
+1      Alice                           4.00        
+2      Bobby                           3.75        
+2 record(s)
+Manual insertion sort agrees with built-in ordering: True
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 MOST ACTIVE PLAYERS
@@ -401,12 +731,15 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 GAMES
 No.   Game                            Game ID                             
-1     Space Race                      e2b080eb-d243-4e40-b099-de42407887bf
-2     Puzzle Quest                    ec4eb116-e9da-4d1a-9c50-882a4785131e
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
 2 record(s)
 Long titles are shortened for display; selection shows the complete title.
 Game number or full ID (:cancel to return): Selected game: Space Race
@@ -433,6 +766,9 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 EXPORT CSV
@@ -443,7 +779,7 @@ Rank   Username                        Total hours
 2      Bobby                           3.75        
 2 record(s)
 Full player IDs are included in exported CSV reports.
-Exported: /tmp/gamestats-e2e-o9mwktlt/reports/report-20261224-201049-59bce26c680740298758f9abc3cc5ce3.csv
+Exported: /tmp/gamestats-system-p0vbjwbj/primary/reports/report-20261225-075736-5351f3a425bf478f9e109513058e06f5.csv
 
 GAMESTATS MANAGER
 2 players   2 games   4 gameplay records
@@ -460,14 +796,17 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 EXPORT CSV
 Report: 1 most active or 2 per-game scores (:cancel to return): 
 GAMES
 No.   Game                            Game ID                             
-1     Space Race                      e2b080eb-d243-4e40-b099-de42407887bf
-2     Puzzle Quest                    ec4eb116-e9da-4d1a-9c50-882a4785131e
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
 2 record(s)
 Long titles are shortened for display; selection shows the complete title.
 Game number or full ID (:cancel to return): Selected game: Space Race
@@ -478,7 +817,7 @@ Rank   Username                        Best score           Game hours
 2      Alice                           50                   3.00        
 2 record(s)
 Full player IDs are included in exported CSV reports.
-Exported: /tmp/gamestats-e2e-o9mwktlt/reports/report-20261224-201049-aaf11db7aac649fa8222ac5ac1f1695a.csv
+Exported: /tmp/gamestats-system-p0vbjwbj/primary/reports/report-20261225-075736-c7ac4db9a5434d7fa4fa1109691f7296.csv
 
 GAMESTATS MANAGER
 2 players   2 games   4 gameplay records
@@ -495,6 +834,9 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: Saved data reloaded.
 
@@ -513,6 +855,9 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 GAMEPLAY RECORDS
@@ -522,7 +867,7 @@ No.   Player              Game                    Hours    Score
 3     Bobby               Space Race              3.75     100                
 4     Alice               Puzzle Quest            1.00     999                
 4 record(s)
-Use the listed number in Correct gameplay. Record IDs remain unchanged.
+Use the listed number to correct or delete gameplay. Record IDs remain unchanged.
 
 GAMESTATS MANAGER
 2 players   2 games   4 gameplay records
@@ -539,11 +884,14 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: Session ended. Saved data is available next time.
 
 
-GameStats Manager | Data: /tmp/gamestats-e2e-o9mwktlt
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
 Changes save automatically. Choose listed record numbers or use full IDs.
 
 GAMESTATS MANAGER
@@ -561,6 +909,9 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 ADD PLAYER
@@ -581,6 +932,32 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+ADD GAME
+Game title (:cancel to return): Operation failed: Duplicate game titles in library.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 ADD PLAYER
@@ -601,21 +978,61 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 RECORD GAMEPLAY
 
 PLAYERS
 No.   Username                  Hours     Player ID                           
-1     Alice                     4.00      3fc34694-067d-439d-bfd6-f2e5d8877237
-2     Bobby                     3.75      31c1bfe7-9525-48bc-a483-3d4fbdec05ad
+1     Alice                     4.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     3.75      15a0948d-480f-41ba-be32-e8cd26c188b0
 2 record(s)
 Player number or full ID (:cancel to return): Selected player: Alice
 
 GAMES
 No.   Game                            Game ID                             
-1     Space Race                      e2b080eb-d243-4e40-b099-de42407887bf
-2     Puzzle Quest                    ec4eb116-e9da-4d1a-9c50-882a4785131e
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
+2 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Cancelled. No change made.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+RECORD GAMEPLAY
+
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Alice                     4.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     3.75      15a0948d-480f-41ba-be32-e8cd26c188b0
+2 record(s)
+Player number or full ID (:cancel to return): Selected player: Alice
+
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
 2 record(s)
 Long titles are shortened for display; selection shows the complete title.
 Game number or full ID (:cancel to return): Selected game: Space Race
@@ -636,21 +1053,62 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
 RECORD GAMEPLAY
 
 PLAYERS
 No.   Username                  Hours     Player ID                           
-1     Alice                     4.00      3fc34694-067d-439d-bfd6-f2e5d8877237
-2     Bobby                     3.75      31c1bfe7-9525-48bc-a483-3d4fbdec05ad
+1     Alice                     4.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     3.75      15a0948d-480f-41ba-be32-e8cd26c188b0
 2 record(s)
 Player number or full ID (:cancel to return): Selected player: Alice
 
 GAMES
 No.   Game                            Game ID                             
-1     Space Race                      e2b080eb-d243-4e40-b099-de42407887bf
-2     Puzzle Quest                    ec4eb116-e9da-4d1a-9c50-882a4785131e
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
+2 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Space Race
+Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Operation failed: Score cannot be negative.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+RECORD GAMEPLAY
+
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Alice                     4.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     3.75      15a0948d-480f-41ba-be32-e8cd26c188b0
+2 record(s)
+Player number or full ID (:cancel to return): Selected player: Alice
+
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
 2 record(s)
 Long titles are shortened for display; selection shows the complete title.
 Game number or full ID (:cancel to return): Selected game: Space Race
@@ -671,28 +1129,28 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
-15  Reload saved data        0  Exit
-Choice: Choose one of the listed menu numbers.
-
-GAMESTATS MANAGER
-2 players   2 games   4 gameplay records
-
-PLAYERS                     GAMES
- 1  Add player               4  Add game
- 2  List players             5  List games
- 3  Rename player            6  Rename game
-
-GAMEPLAY                    FIND AND REPORT
- 7  Record gameplay         10  Search players
- 8  List gameplay           11  Sort players
- 9  Correct gameplay        12  Most-active ranking
-                            13  Game high scores
-                            14  Export CSV report
-
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: 
-SEARCH PLAYERS
-Exact username or player ID (:cancel to return): Player not found.
+RECORD GAMEPLAY
+
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Alice                     4.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     3.75      15a0948d-480f-41ba-be32-e8cd26c188b0
+2 record(s)
+Player number or full ID (:cancel to return): Selected player: Alice
+
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
+2 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Space Race
+Hours (0-24, up to 2 decimal places) (:cancel to return): Score (whole number, zero or higher) (:cancel to return): Operation failed: Enter a whole-number score.
 
 GAMESTATS MANAGER
 2 players   2 games   4 gameplay records
@@ -709,13 +1167,602 @@ GAMEPLAY                    FIND AND REPORT
                             13  Game high scores
                             14  Export CSV report
 
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
 15  Reload saved data        0  Exit
 Choice: Session ended. Saved data is available next time.
 
 
-Startup failed: The process cannot access the file '/tmp/gamestats-e2e-o9mwktlt/session.lock' because it is being used by another process.
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Alice                     4.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     3.75      15a0948d-480f-41ba-be32-e8cd26c188b0
+2 record(s)
+Player number or full ID (:cancel to return): Selected player: Alice
+Type DELETE to permanently remove the selected record (:cancel to return): Operation failed: Player has gameplay records. Delete those records first; no cascading deletion is performed.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
+2 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Space Race
+Type DELETE to permanently remove the selected record (:cancel to return): Operation failed: Game has gameplay records. Delete those records first; no cascading deletion is performed.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMEPLAY RECORDS
+No.   Player              Game                    Hours    Score              
+1     Alice               Space Race              0.50     10                 
+2     Alice               Space Race              2.50     50                 
+3     Bobby               Space Race              3.75     100                
+4     Alice               Puzzle Quest            1.00     999                
+4 record(s)
+Use the listed number to correct or delete gameplay. Record IDs remain unchanged.
+Gameplay record number or full ID (:cancel to return): Type DELETE to permanently remove the selected record (:cancel to return): Cancelled. No change made.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.
+
+
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/deletion
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMEPLAY RECORDS
+No.   Player              Game                    Hours    Score              
+1     Alice               Space Race              0.50     10                 
+2     Alice               Space Race              2.50     50                 
+3     Bobby               Space Race              3.75     100                
+4     Alice               Puzzle Quest            1.00     999                
+4 record(s)
+Use the listed number to correct or delete gameplay. Record IDs remain unchanged.
+Gameplay record number or full ID (:cancel to return): Type DELETE to permanently remove the selected record (:cancel to return): Saved. ID: 380d1396-2258-4bb4-a1cf-3b38132e1e17
+
+GAMESTATS MANAGER
+2 players   2 games   3 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
+2 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Space Race
+
+HIGH SCORES: SPACE RACE
+Rank   Username                        Best score           Game hours  
+1      Bobby                           100                  3.75        
+2      Alice                           10                   0.50        
+2 record(s)
+Full player IDs are included in exported CSV reports.
+
+GAMESTATS MANAGER
+2 players   2 games   3 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+EXPORT CSV
+Report: 1 most active or 2 per-game scores (:cancel to return): 
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
+2 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Space Race
+
+HIGH SCORES: SPACE RACE
+Rank   Username                        Best score           Game hours  
+1      Bobby                           100                  3.75        
+2      Alice                           10                   0.50        
+2 record(s)
+Full player IDs are included in exported CSV reports.
+Exported: /tmp/gamestats-system-p0vbjwbj/deletion/reports/report-20261225-075737-ae103778e34241f0b2dc17325739c419.csv
+
+GAMESTATS MANAGER
+2 players   2 games   3 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.
+
+
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/deletion
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+2 players   2 games   3 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMEPLAY RECORDS
+No.   Player              Game                    Hours    Score              
+1     Alice               Space Race              0.50     10                 
+2     Bobby               Space Race              3.75     100                
+3     Alice               Puzzle Quest            1.00     999                
+3 record(s)
+Use the listed number to correct or delete gameplay. Record IDs remain unchanged.
+Gameplay record number or full ID (:cancel to return): Type DELETE to permanently remove the selected record (:cancel to return): Saved. ID: 82299356-a0a5-4029-b886-022d9b42fd65
+
+GAMESTATS MANAGER
+2 players   2 games   2 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMEPLAY RECORDS
+No.   Player              Game                    Hours    Score              
+1     Bobby               Space Race              3.75     100                
+2     Alice               Puzzle Quest            1.00     999                
+2 record(s)
+Use the listed number to correct or delete gameplay. Record IDs remain unchanged.
+Gameplay record number or full ID (:cancel to return): Type DELETE to permanently remove the selected record (:cancel to return): Saved. ID: 8a187a59-148a-4f44-870d-67eee0ed51fc
+
+GAMESTATS MANAGER
+2 players   2 games   1 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMEPLAY RECORDS
+No.   Player              Game                    Hours    Score              
+1     Alice               Puzzle Quest            1.00     999                
+1 record(s)
+Use the listed number to correct or delete gameplay. Record IDs remain unchanged.
+Gameplay record number or full ID (:cancel to return): Type DELETE to permanently remove the selected record (:cancel to return): Saved. ID: 7c4e15fc-04cc-431d-8651-833abbeec6e6
+
+GAMESTATS MANAGER
+2 players   2 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Alice                     0.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     0.00      15a0948d-480f-41ba-be32-e8cd26c188b0
+2 record(s)
+Player number or full ID (:cancel to return): Selected player: Alice
+Type DELETE to permanently remove the selected record (:cancel to return): Saved. ID: 0fec67b1-f4b8-426b-b814-0acb2a74292e
+
+GAMESTATS MANAGER
+1 players   2 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+GAMES
+No.   Game                            Game ID                             
+1     Space Race                      1c4e39ba-f1ff-4977-aab5-86f9559a2343
+2     Puzzle Quest                    c7567721-e1ed-4ca5-ab6b-75dbb5302058
+2 record(s)
+Long titles are shortened for display; selection shows the complete title.
+Game number or full ID (:cancel to return): Selected game: Space Race
+Type DELETE to permanently remove the selected record (:cancel to return): Saved. ID: 1c4e39ba-f1ff-4977-aab5-86f9559a2343
+
+GAMESTATS MANAGER
+1 players   1 games   0 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.
+
+
+Startup failed: The process cannot access the file '/tmp/gamestats-system-p0vbjwbj/primary/session.lock' because it is being used by another process.
 Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.
 
 
 Startup failed: Saved data is invalid. Original file was preserved. 'b' is an invalid start of a property name. Expected a '"'. Path: $ | LineNumber: 0 | BytePositionInLine: 1.
+Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.
+
+
+Startup failed: JSON document is null.
+Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.
+
+
+Startup failed: Unsupported JSON schema version.
+Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.
+
+
+Startup failed: Saved data is invalid. Original file was preserved. Duplicate property 'SchemaVersion' encountered during deserialization of type 'GameStats.Infrastructure.JsonLibraryRepository+LibraryDocument'.
+Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.
+
+
+Startup failed: JSON collections cannot contain null records.
+Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.
+
+
+Startup failed: Saved data is invalid. Original file was preserved. The JSON property 'Unknown' could not be mapped to any .NET member contained in type 'GameStats.Infrastructure.JsonLibraryRepository+LibraryDocument'.
+Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.
+
+
+Usage: GameStats.Console [--data-dir DIRECTORY]
+
+
+Startup failed: The value cannot be an empty string. (Parameter 'path')
+Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.
+
+
+Usage: GameStats.Console [--data-dir DIRECTORY]
+
+
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/failed-save
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+ADD PLAYER
+Username (:cancel to return): Operation failed: Is a directory : '/tmp/gamestats-system-p0vbjwbj/failed-save/library.json.bak'
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Alice                     4.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     3.75      15a0948d-480f-41ba-be32-e8cd26c188b0
+2 record(s)
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.
+
+
+GameStats Manager | Data: /tmp/gamestats-system-p0vbjwbj/primary
+Changes save automatically. Choose listed record numbers or use full IDs.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Operation failed: Saved data is invalid. Original file was preserved. 'b' is an invalid start of a property name. Expected a '"'. Path: $ | LineNumber: 0 | BytePositionInLine: 1.
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: 
+PLAYERS
+No.   Username                  Hours     Player ID                           
+1     Alice                     4.00      0fec67b1-f4b8-426b-b814-0acb2a74292e
+2     Bobby                     3.75      15a0948d-480f-41ba-be32-e8cd26c188b0
+2 record(s)
+
+GAMESTATS MANAGER
+2 players   2 games   4 gameplay records
+
+PLAYERS                     GAMES
+ 1  Add player               4  Add game
+ 2  List players             5  List games
+ 3  Rename player            6  Rename game
+
+GAMEPLAY                    FIND AND REPORT
+ 7  Record gameplay         10  Search players
+ 8  List gameplay           11  Sort players
+ 9  Correct gameplay        12  Most-active ranking
+                            13  Game high scores
+                            14  Export CSV report
+
+DELETE (confirmation required)
+16  Delete player           17  Delete game
+18  Delete gameplay
+15  Reload saved data        0  Exit
+Choice: Session ended. Saved data is available next time.
+
+
+Startup failed: Access to the path '/tmp/gamestats-system-p0vbjwbj/denied/session.lock' is denied.
 Check folder permissions, saved data and whether another instance is using this data directory. Existing files were not reset.

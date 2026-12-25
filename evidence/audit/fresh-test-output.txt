@@ -1,0 +1,6 @@
+Test run for /tmp/gamestats-final-a3s0zobt/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+Results File: /workspace/scratch/9fd225125dab/GameStatsManager/evidence/audit/fresh-test-results/final-extraction.trx
+
+Passed!  - Failed:     0, Passed:    97, Skipped:     0, Total:    97, Duration: 291 ms - GameStats.Tests.dll (net10.0)
+VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project.

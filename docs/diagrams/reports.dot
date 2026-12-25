@@ -2,9 +2,9 @@ digraph Reports {
  graph [rankdir=TB,bgcolor="white",pad="0.15",ranksep="0.65"];
  node [shape=record,fontname="Arial",fontsize=11,color="#34495e",style=filled,fillcolor="#f5f8fa"];
  edge [fontname="Arial",fontsize=10,color="#34495e"];
- base [label="{«abstract» ReportBase\<T\>|+ Generate() : ReportData\l# Title : string [abstract]\l# Headers [abstract]\l# SelectAndOrder() [abstract]\l# FormatRow(row) [abstract]\l}"];
- active [label="{MostActiveReport|# SelectAndOrder()\l# FormatRow(row)\l}"];
- scores [label="{GameHighScoresReport|# SelectAndOrder()\l# FormatRow(row)\l}"];
+ base [label="{«abstract» ReportBase\<T\>|+ Generate() : ReportData\l# Title : string [abstract]\l# Headers [abstract]\l# SelectAndOrder() : IReadOnlyList\<T\> [abstract]\l# FormatRow(row) : string[] [abstract]\l}"];
+ active [label="{MostActiveReport|# SelectAndOrder() : IReadOnlyList\<PlayerSummary\>\l# FormatRow(row) : string[]\l}"];
+ scores [label="{GameHighScoresReport|# SelectAndOrder() : IReadOnlyList\<PlayerSummary\>\l# FormatRow(row) : string[]\l}"];
  active -> base [arrowhead=empty,label="T = PlayerSummary"];
  scores -> base [arrowhead=empty,label="T = PlayerSummary"];
 }

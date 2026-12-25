@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "parameters": "--vulnerable --include-transitive",
+  "sources": [
+    "https://api.nuget.org/v3/index.json"
+  ],
+  "projects": [
+    {
+      "path": "/workspace/scratch/9fd225125dab/GameStatsManager/src/GameStats.Console/GameStats.Console.csproj"
+    },
+    {
+      "path": "/workspace/scratch/9fd225125dab/GameStatsManager/tests/GameStats.Tests/GameStats.Tests.csproj"
+    }
+  ]
+}

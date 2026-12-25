@@ -1,0 +1,835 @@
+[
+  {
+    "file": ".gitignore",
+    "bytes": 78,
+    "sha256": "43eace160b90f83cf07f2acd14daa4573e2598b825ed8149d3b955d3d6a4cd23",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "CHANGELOG.md",
+    "bytes": 2162,
+    "sha256": "345313bc8bd13991bd2c563252a1d2977b79d4d28e49e5d280967310fac21e05",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "GameStatsManager.sln",
+    "bytes": 3327,
+    "sha256": "3e14d22631bde043205e8b63cd91fe3aa6825de56ca6fc8ab17c582ae9d80a35",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "OPEN-FIRST.txt",
+    "bytes": 1110,
+    "sha256": "37fb9edb73ea3a8ceba0118fead79c9c46bd48d2c52b7ca198dbec153dc64f9d",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "README.md",
+    "bytes": 9823,
+    "sha256": "bbefd57c77bfdb8a9e1857c2ce683a968e924df7752a71943536c8bdb4ac5063",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "Run-Demo.cmd",
+    "bytes": 599,
+    "sha256": "7cfb643b21ba05601981625e598b66b6b095faebfa3e6c20fb57c28bf3f2195d",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "Run.cmd",
+    "bytes": 346,
+    "sha256": "67dfa53a79e52f34426dcbbe9e61afd0bd758398266f9eed60864d574dfaacc7",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "Test.cmd",
+    "bytes": 464,
+    "sha256": "c29ffb55ba7bcda9e0fc30c248d01432a4d6951d197dee95faca34a3c2d3e131",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/AUDIT-REPORT.md",
+    "bytes": 8926,
+    "sha256": "8593abed116f466a125fb854c26b916b95352511a398f7bdcb82e8c01f6ead80",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/GameStats-Design-Document.docx",
+    "bytes": 987655,
+    "sha256": "f6a91dc14504be5a08d7d6c129f0ca47aba86b97e9e8ee2133ae55288b597c98",
+    "status": "PASS",
+    "inspection": "DOCX paragraphs/tables parsed"
+  },
+  {
+    "file": "docs/GameStats-Design-Document.pdf",
+    "bytes": 963167,
+    "sha256": "5e0ff5f388648bde83449d98ea69d53385c0079a3ee186b9689d6137e1b3b058",
+    "status": "PASS",
+    "inspection": "19 PDF pages parsed and visually reviewed"
+  },
+  {
+    "file": "docs/agile-board.html",
+    "bytes": 3223,
+    "sha256": "bee490b711ea7488273edaf870dd38dcdea858855772108df6cf435251832bee",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/backlog.csv",
+    "bytes": 1554,
+    "sha256": "9663ed3db5bf2ebd3199a82e04ad24881372f8ffb3eec5296a8b8e4615b05576",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "docs/debugging-reflection.md",
+    "bytes": 2310,
+    "sha256": "70c5ed0dbf0dfe13918d4cc3dbd7a3792e0dbd97dd744f9b664a15ffe6c05b6d",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/diagrams/activity.dot",
+    "bytes": 1431,
+    "sha256": "7688a34548d8abbbdb31ca9f0b6e5f52afd37defeafb6217b7635cdccb3fef93",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/diagrams/activity.png",
+    "bytes": 143595,
+    "sha256": "e1409902f1108646420712b2a498f04cdfcd4ea0c924f97c925ba784af3b40b6",
+    "status": "PASS",
+    "inspection": "Image decoded"
+  },
+  {
+    "file": "docs/diagrams/activity.svg",
+    "bytes": 11105,
+    "sha256": "beb675a1ab70781811fbb965d0baffebcb74bb2464359b14a7c143800adbc490",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "docs/diagrams/domain.dot",
+    "bytes": 1275,
+    "sha256": "37681b187f4f906ca9c4a6a3ab2995c399ae8d3e74778b0bd4ec243dca31d471",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/diagrams/domain.png",
+    "bytes": 129355,
+    "sha256": "bd58ab6f4213ef788cb2f2635c498171f916b51948f1f456a0e40e196cb160ac",
+    "status": "PASS",
+    "inspection": "Image decoded"
+  },
+  {
+    "file": "docs/diagrams/domain.svg",
+    "bytes": 6774,
+    "sha256": "2209137cc9d24f666351def1d4813870e7a202006856935efa3b84dfa814fc4d",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "docs/diagrams/presentation.dot",
+    "bytes": 1183,
+    "sha256": "5259af9547717364c87837656458445fc98955399c37052c074af2e116fb209f",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/diagrams/presentation.png",
+    "bytes": 155591,
+    "sha256": "bc8944ce1a2e7ee83d74aa351d0a82d21e5995bf82327bbce3f833ba99860860",
+    "status": "PASS",
+    "inspection": "Image decoded"
+  },
+  {
+    "file": "docs/diagrams/presentation.svg",
+    "bytes": 5884,
+    "sha256": "399d3a420356b1436917460a66254c31c5d0ff06c4ef62a6b9835fdaeced6b3e",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "docs/diagrams/record-gameplay-sequence.png",
+    "bytes": 28948,
+    "sha256": "c25dc13c8fdb4bf88d22bfaf14cdc95f7ce5b55d4fc8516e080be9c8c105e1b3",
+    "status": "PASS",
+    "inspection": "Image decoded"
+  },
+  {
+    "file": "docs/diagrams/record-gameplay-sequence.svg",
+    "bytes": 16315,
+    "sha256": "e5cd29f34d05d6f695f84a8d6ba168b77ec6248085a917313f9ce1e2bb560a6c",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "docs/diagrams/record-gameplay.puml",
+    "bytes": 1018,
+    "sha256": "45a165783ad9a6517fe3cbd5df147a0e8b8531b491789699f0d7fba140affb67",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/diagrams/reports.dot",
+    "bytes": 824,
+    "sha256": "5d18831454f34fe3e28638384938c206e1b8ba29ca6fc68e95491862ce7ffb81",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/diagrams/reports.png",
+    "bytes": 100437,
+    "sha256": "56af87935f0cfcb8ce4d405fa255f8af57eeff0271a992e15526a9f6c8d20943",
+    "status": "PASS",
+    "inspection": "Image decoded"
+  },
+  {
+    "file": "docs/diagrams/reports.svg",
+    "bytes": 3656,
+    "sha256": "dc41fe19e41a0bdfc4e91330be2f86dcc12c3dfff507e761bb5443867bfa35ba",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "docs/diagrams/services.dot",
+    "bytes": 1501,
+    "sha256": "94ff5d6d859009d5f5e16e4e43e1ebc0f75ec89be557d48426e9bd347a0a4bcd",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/diagrams/services.png",
+    "bytes": 193681,
+    "sha256": "03c26ecfe06796693bb266e4cf43966305b4912ef70c6da0dfa5227effd7853f",
+    "status": "PASS",
+    "inspection": "Image decoded"
+  },
+  {
+    "file": "docs/diagrams/services.svg",
+    "bytes": 8161,
+    "sha256": "ccc41a66f3d1ef9ac2d2361667bc60f811a4da3c3635dd68b233231e93bb0b48",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "docs/diagrams/use-case.dot",
+    "bytes": 2064,
+    "sha256": "35d29688376241516f1efc226549ab963ea1712d8787eb94c286bbda96dfa8a4",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/diagrams/use-case.png",
+    "bytes": 223134,
+    "sha256": "b862807fe30be7334106f752d2ea47312980326e18c1234f83f25b671b7479d1",
+    "status": "PASS",
+    "inspection": "Image decoded"
+  },
+  {
+    "file": "docs/diagrams/use-case.svg",
+    "bytes": 10285,
+    "sha256": "e51f4927f541956959d6e4998cf3c03287594161846343b6958d1e15cd02a720",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "docs/evidence-checklist.md",
+    "bytes": 2457,
+    "sha256": "45ad70a21aac54a4ed422c575d56520d0fda960a4a6028a2506d246174dcc957",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/github-and-agile.md",
+    "bytes": 2399,
+    "sha256": "8424a83ef500c5a31f170690a0c67b6602feabaf4237268d6964816662155db7",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/package-verification.md",
+    "bytes": 1527,
+    "sha256": "04f2b4f1b9b24b214bc5ce8e91a2cfa523c8c013d120a2fdf59e34b96884c0ee",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/requirements.csv",
+    "bytes": 20206,
+    "sha256": "12ca48a5ed44bf9a336660f04b8d8e9bb0bb56a2dec623ca917043c38b506c8f",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "docs/risk-register.csv",
+    "bytes": 1762,
+    "sha256": "1cfd921e884b4a56a1354b5a05c625d93537e634ffc09f59c8392908c5821b53",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "docs/roadmap.csv",
+    "bytes": 1400,
+    "sha256": "997ce66b0dbe588b09bf29330ccf963dd23c4901c96039b49794a3656317d0f1",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "docs/screencast-script.md",
+    "bytes": 6540,
+    "sha256": "2e4d647bf16cd2f9da0ed764ca322b73983c95914a07c3b57aaa06d4c61bc5cb",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/source-register.csv",
+    "bytes": 2174,
+    "sha256": "07af6257b6b8d23aa40c48fd79f170d827718af78042f0f588f3ab24ed8bc0cc",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "docs/submission-checklist.md",
+    "bytes": 863,
+    "sha256": "76ff430a289744afdd2ccee9d60d10c7d7ae5899e46411df5b94e74b1ef9bb8a",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "docs/verification-results.md",
+    "bytes": 2069,
+    "sha256": "618311a644cfa534783b18bb262a9929398baa0bff741c59c5fbfcc15f141fde",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/audit-summary.json",
+    "bytes": 703,
+    "sha256": "ccdbbc6a606c57a1faeac498a087e99f25b8cce9ba97aa52414203ddb2c7d4c3",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/baseline-artifact-checks.json",
+    "bytes": 993,
+    "sha256": "002de31cc182476017a07d67b52b66e7c57179026c01769e7d8830c919f8e00a",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/baseline-build.txt",
+    "bytes": 344,
+    "sha256": "d42000ea3b6007488e49489e97df853bb13d4ea3934cda8a51c2ebe73b8dd725",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/baseline-restore.txt",
+    "bytes": 278,
+    "sha256": "bc43e203cc5b228f25169d90f11b7783653b087779eb59e713d56573b2d6030c",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/before-fix-reproductions.json",
+    "bytes": 1317,
+    "sha256": "2afc670714a049160cc5902e86540ce53318df63a1a8a7ef2eb741271e53982e",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/board-progress.json",
+    "bytes": 3524,
+    "sha256": "45f0f025b5657bb7f84a595a46a8875a66ee35bbfe0417b1d37604c527adb654",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/build-output.txt",
+    "bytes": 344,
+    "sha256": "189715538e6500feb35830cf61e446e74cdf75a9249d702c95931a38c5d9c18f",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/clean-output.txt",
+    "bytes": 34068,
+    "sha256": "a93c84107081786ba11099556f3d3489b1f8a724b6f0c3c606c423a2849e6eb9",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/coverage-summary.json",
+    "bytes": 385,
+    "sha256": "bf93d38c43097cee236d7fce1c0b5b1de4fcbf91d94ae819fde4b1ee2925c381",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/coverage.cobertura.xml",
+    "bytes": 114234,
+    "sha256": "e4bc0c85d96b3ba785ba35c364e8d87a5170463a0464aeea8f681b34e166b45a",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "evidence/audit/dependency-audit.json",
+    "bytes": 402,
+    "sha256": "3dae2fce5b33db2cd935819c2486a55235d9de22305ea12506a91e48a2c07c9c",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/fresh-build-output.txt",
+    "bytes": 340,
+    "sha256": "1c0a8b72182dc3185da9ad4f95f165e308d9e09d87f01b5d0501c57361add313",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/fresh-extraction.json",
+    "bytes": 223,
+    "sha256": "4761d7f775674a482236586dc72e05f0f06451a66828db4e2a8f6362303d24ea",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/fresh-restore-output.txt",
+    "bytes": 270,
+    "sha256": "cf5019e6e88059878563fa3141aa23f436f7b881418060ec7f14d4b47064c6f4",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/fresh-system-output.txt",
+    "bytes": 571,
+    "sha256": "64925a9a680a8b1119343bdab8fa36dbe59836fd090b9926157f1fc072fc9fd7",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/fresh-test-output.txt",
+    "bytes": 663,
+    "sha256": "20bfb323c2e8f704a7da57f029e27793f5cb5c2463c48911f02f8313a3e592cd",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/fresh-test-results/final-extraction.trx",
+    "bytes": 120848,
+    "sha256": "1a5f71af63a5953deeb5f3d4f04922af22e50f883ff9a45d9ce833fc035d744d",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "evidence/audit/inventory-before.csv",
+    "bytes": 9435,
+    "sha256": "65c3be0bbe5ad600a01fdd7071dd5179ff88b96444fda6c6a4176914dbac76df",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "evidence/audit/provided-visual-studio-start.webp",
+    "bytes": 46814,
+    "sha256": "2e573ec5a1ef59667dc85748f0194ddd667b3adc9b160f5090d96fb0e03b7d65",
+    "status": "PASS",
+    "inspection": "Image decoded"
+  },
+  {
+    "file": "evidence/audit/reference-link-checks.json",
+    "bytes": 2711,
+    "sha256": "43161af572fd48db1b828e04e45d10011e4e097dffedf35f6f4a26cf61bbd906",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/restore-output.txt",
+    "bytes": 276,
+    "sha256": "1fe99242c60d019a6022355a213a4bfc87054672bf575c4f8cd8aa8cedcecef7",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/source-inventory-summary.json",
+    "bytes": 177,
+    "sha256": "7963ff31bee4f13d27f0534ed11bff25177ae30b44df1845c64a9b21e463d727",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/source-members.csv",
+    "bytes": 42934,
+    "sha256": "6b443ad02222d369e529537c036262a81799c8a6b2690cb627aac53a83a80605",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "evidence/audit/system-output.txt",
+    "bytes": 571,
+    "sha256": "64925a9a680a8b1119343bdab8fa36dbe59836fd090b9926157f1fc072fc9fd7",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/system-results.json",
+    "bytes": 1978,
+    "sha256": "042b5ff79de2235b36049bdfba38de7400c9fa14773f5cc9822c170fe46dbcbb",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/audit/test-output.txt",
+    "bytes": 680,
+    "sha256": "5654654badd0d17456238da0f351926bf859a169e05e5da11f170410e156cddd",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/audit/test-results/9edbe59d-59f3-403f-9235-9639c798e0a5/coverage.cobertura.xml",
+    "bytes": 114234,
+    "sha256": "e4bc0c85d96b3ba785ba35c364e8d87a5170463a0464aeea8f681b34e166b45a",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "evidence/audit/test-results/_08f8c1e13f30_2026-12-25_13_33_10/In/08f8c1e13f30/coverage.cobertura.xml",
+    "bytes": 113683,
+    "sha256": "c384879880059c867e3775cb5946fa1e31254acf3f7ac674a99df4724401d59e",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "evidence/audit/test-results/_08f8c1e13f30_2026-12-25_13_39_20/In/08f8c1e13f30/coverage.cobertura.xml",
+    "bytes": 114234,
+    "sha256": "e4bc0c85d96b3ba785ba35c364e8d87a5170463a0464aeea8f681b34e166b45a",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "evidence/audit/test-results/audit-results.trx",
+    "bytes": 121620,
+    "sha256": "4a2b81a1c5840a38a701c50beb9f10a62be2d6269490053678156b58ec35cfbe",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "evidence/audit/test-results/ca4348ac-a0c7-4073-946f-1d9dad144680/coverage.cobertura.xml",
+    "bytes": 113683,
+    "sha256": "c384879880059c867e3775cb5946fa1e31254acf3f7ac674a99df4724401d59e",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "evidence/build-output.txt",
+    "bytes": 344,
+    "sha256": "c1b16fb747f24d365400241e1c9483a95a4612dd8f2721652379cfab81ca5569",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/clean-build-output.txt",
+    "bytes": 346,
+    "sha256": "44549c6fe7305eef245cbdc7821b55d7a1c54c928d04913815c0afc0e7bc439c",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/clean-console-output.txt",
+    "bytes": 65,
+    "sha256": "bcc23e5ae1e77c9746a9efd49893caecbeb16c8225afb6a8fbedc956cc1e4f1b",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/clean-restore-output.txt",
+    "bytes": 277,
+    "sha256": "93bd443626c78df371eb614eaf38e074903f373796ebf28e418a6374cd16eb64",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/clean-test-output.txt",
+    "bytes": 777,
+    "sha256": "a394c18236023ee9c1665f6e6eeeb78e4058bdc04c9f35ab3ea9be9b97c1565e",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/commit-history.txt",
+    "bytes": 330,
+    "sha256": "93f70db996a6013842a3297440a8c21f9311cf910510ac392ddcc95a62005c27",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/console-transcript.txt",
+    "bytes": 66938,
+    "sha256": "9124c2140d0462e5dd7832b5a38eaeae313ffcf316568c30a18f59cf5e7b4280",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/e2e-output/activity.txt",
+    "bytes": 2478,
+    "sha256": "19cf48c1ee98c4f2de985ceb62c4eb2a13459f9328a4d66f51c99a5d60e74cfc",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/e2e-output/library.json",
+    "bytes": 1318,
+    "sha256": "c7e690ba519f553d38440bb618f6cec3a03dd692cc090e42e551be060f5784fc",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "evidence/e2e-output/report-1.csv",
+    "bytes": 145,
+    "sha256": "bf40ccf97948494f130878feb44f60dd43c24574b1da500692e8b916b223afc7",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "evidence/e2e-output/report-2.csv",
+    "bytes": 168,
+    "sha256": "c939965e247f155d80546b4ed2fe1f7cd0dc2afabc578168e452af2268fce1a9",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "evidence/e2e-results.txt",
+    "bytes": 1978,
+    "sha256": "042b5ff79de2235b36049bdfba38de7400c9fa14773f5cc9822c170fe46dbcbb",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/environment.txt",
+    "bytes": 1066,
+    "sha256": "7e657e2e734b8bb32f97d8034b19e06a9588aa3bf66ebfc25b1f0158c058b1b8",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/numbered-selection-transcript.txt",
+    "bytes": 5193,
+    "sha256": "e162d234c86904762e8db893c499d9f5a98452e7170f2a9708cebcc19e9d72ef",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/test-output.txt",
+    "bytes": 1030,
+    "sha256": "185a9d3b0017dcb38aa1261f29ba223b1c8af66240fc33d97277358ef9f26962",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "evidence/test-results/clean-results.trx",
+    "bytes": 77665,
+    "sha256": "422e306cbfe0bffc2368249a1feb0cc140c73ca1acbd73859bfa8e7de913c963",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "evidence/test-results/results.trx",
+    "bytes": 77539,
+    "sha256": "fce24de1acf22495404709cbc7015b474b6f606fa570464a5a8b9ebcd159392a",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "global.json",
+    "bytes": 111,
+    "sha256": "20c93ca7812d0a9825eef71217156f95ab2f4fe5aadfeb22ebc1c24b630018d3",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "samples/activity.txt",
+    "bytes": 1083,
+    "sha256": "4c9c944c2590ae1a83e2af7264e0c4781fd96c81a0f61594e8d5ec90357f8d1a",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "samples/library.json",
+    "bytes": 1318,
+    "sha256": "f6046e6c4acd8b1771a68268b4bc53119bb619866bf49264d8e1400490db037f",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "samples/report-1.csv",
+    "bytes": 168,
+    "sha256": "7eff77762043447870dc8f5b260ef97d57006792b9048af07099951fb67b67ec",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "samples/report-2.csv",
+    "bytes": 145,
+    "sha256": "d9dde0a38aeb0b6cd561b7ebda7b721b4c7e248f6972ba78f831bf0449d64367",
+    "status": "PASS",
+    "inspection": "CSV parsed"
+  },
+  {
+    "file": "src/GameStats.Console/Algorithms/PlayerAlgorithms.cs",
+    "bytes": 1747,
+    "sha256": "cf258550871579a9c9e07525654a7d4ba13ba6ecd7ac9bc97a48631f56d84f7f",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/Application/Contracts.cs",
+    "bytes": 401,
+    "sha256": "1b86133596e6f7803fc9995844cef0ffc7abcf0f6c7a415fa892f96d3145166e",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/Application/LibraryService.cs",
+    "bytes": 6046,
+    "sha256": "dcad03167c03beae5af796b151b31fca083aa5ede9e65f80721aab58c3102cc1",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/Domain/Models.cs",
+    "bytes": 3780,
+    "sha256": "40fb3303fab80efed630c845ab73cab2cd537cf3c2073a9828b4b03ddc11689a",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/GameStats.Console.csproj",
+    "bytes": 284,
+    "sha256": "d9f94121f34faf1c40cdff6fecef322f7e558ed48b13010d0674371088859d86",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs",
+    "bytes": 4324,
+    "sha256": "3cd1d36c7872a4053e2b439b055d92edd0992632acd9db3c925dcff335ab30e2",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/Infrastructure/TextActivityLogger.cs",
+    "bytes": 777,
+    "sha256": "7318b300061e1a3527f7d962a3d2a6325c661859775e8734a6625ee8c2020942",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/Presentation/ConsoleApplication.cs",
+    "bytes": 10332,
+    "sha256": "a8ac168c40d750aa9734d94c51ce3a7272720e9637252b3a9812d872425cc2cc",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/Presentation/ConsoleInput.cs",
+    "bytes": 1866,
+    "sha256": "c9913031f0f68483051484edd764c59b481c13eda6a7671ffd36c54218f5460c",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/Presentation/ConsoleView.cs",
+    "bytes": 2187,
+    "sha256": "0584948099c65d7ea0c248a47a57b3e12325a612c435fa5916a4ef4ca4bfe895",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/Program.cs",
+    "bytes": 1497,
+    "sha256": "843b5f430491db7ac1209058fdc7bb0d57e7441ac665d5e989042b81336096ae",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/Reports/Reports.cs",
+    "bytes": 3978,
+    "sha256": "18a678cccad98e49d06adf12f46a15c04b51881363cf3799908be54219000d6c",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "src/GameStats.Console/packages.lock.json",
+    "bytes": 61,
+    "sha256": "a29c6aa8cfb81874ff8bb78dc369d7416f28c9b8cc47e99592bfc019b20c41eb",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "tests/GameStats.Tests/AuditRegressionTests.cs",
+    "bytes": 13524,
+    "sha256": "701f932e9233e3d251ffac09d980f92d7b70e385d3b3eb393bdcd5e31d9655c0",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "tests/GameStats.Tests/GameStats.Tests.csproj",
+    "bytes": 689,
+    "sha256": "57d9808805d0c4677638c2490bea957571372dd3b975ccc79768c3d587a9c531",
+    "status": "PASS",
+    "inspection": "XML parsed"
+  },
+  {
+    "file": "tests/GameStats.Tests/LibraryTests.cs",
+    "bytes": 11536,
+    "sha256": "27a9f72aae112a9e8280279d90379ccfd8c698e5f95bdc53f5369acece9c41e5",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "tests/GameStats.Tests/PresentationTests.cs",
+    "bytes": 4746,
+    "sha256": "03dd907e3ab753de0ba69289b17f3cdb05107b8278a69e22dedb13930b743f20",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "tests/GameStats.Tests/packages.lock.json",
+    "bytes": 4736,
+    "sha256": "54720cab859630969f65d6d64a882451682e41631bd8981935f31e71c3e00cd9",
+    "status": "PASS",
+    "inspection": "JSON parsed"
+  },
+  {
+    "file": "tools/README.md",
+    "bytes": 1151,
+    "sha256": "5066f08bafba2cfd61c891828e6229dddddc057cc70b695886d20b196700734f",
+    "status": "PASS",
+    "inspection": "Full file read"
+  },
+  {
+    "file": "tools/rebuild_documentation.py",
+    "bytes": 30419,
+    "sha256": "a591c0738e298de7101faedd66837098b52c5cb59722c19cbc9e1306d032e480",
+    "status": "PASS",
+    "inspection": "Python syntax parsed"
+  },
+  {
+    "file": "tools/verify_console.py",
+    "bytes": 9624,
+    "sha256": "2193aa790e0bd7953428f8ae377d11db916412fc77fe147b23b324d93432ebda",
+    "status": "PASS",
+    "inspection": "Python syntax parsed"
+  }
+]

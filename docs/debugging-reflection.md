@@ -1,25 +1,23 @@
-# Debugging record: malformed JSON escaped the startup handler
+# Genuine debugging reflection records
 
-Status: genuine defect reproduced and corrected during command-line verification on 25 December 2026. Visual Studio debugger evidence is still required. This record does not claim that Visual Studio was used.
+The following defects were observed during actual command-line verification. Visual Studio debugging is still required by the assignment and has not been claimed.
 
-## Reproduction
+## Defect 1: empty data-directory argument
 
-1. Create an isolated data directory.
-2. Write `{broken` to `library.json`.
-3. Launch the application with `--data-dir` pointing to that directory.
+Reproduction: launch the original application with --data-dir followed by an empty string. Expected: a controlled input error. Actual before the fix: an unhandled ArgumentException from Path.GetFullPath with Linux exit code -6. The path was resolved before the try block.
 
-Expected: a concise startup error, nonzero exit code and unchanged original JSON.
+Fix: resolve arguments and paths inside the existing exception boundary; add normal help handling. Actual regression: empty path returns a controlled error with exit 1, invalid argument shapes return usage with exit 2, and --help returns 0. The before-fix output is preserved in evidence/audit/before-fix-reproductions.json; subsequent checks are in system-results.json.
 
-Observed before the fix: an unhandled `System.IO.InvalidDataException`, a stack trace and process exit code -6 on Linux. `JsonLibraryRepository.Load()` correctly wrapped malformed JSON, but the top-level exception filter did not include that exception type.
+## Defect 2: ambiguous duplicate JSON keys
 
-## Cause and correction
+Reproduction: provide SchemaVersion twice, first 999 and then 1. Before the fix the application started with exit 0 because the default serializer accepted the last property value.
 
-The filter covered `IOException`, `UnauthorizedAccessException` and `ArgumentException`. It incorrectly relied on the IOException branch to cover InvalidDataException. The actual observed exception was not caught by that filter. Add InvalidDataException explicitly to startup and console-operation exception filters.
+Fix: disallow duplicate JSON properties and unmapped fields, explicitly reject null collections/items, and retain original malformed files. The real startup regression now returns exit 1 and leaves the original bytes unchanged. Unit tests cover each malformed variant.
 
-After rebuilding, the same reproduction returned exit code 1 with a controlled startup message. The original `{broken` file was preserved. The automated end-to-end script now asserts this behavior and is retained as a regression check. Repository-level malformed-file tests also remain in the MSTest project.
+## Earlier encountered defect: malformed JSON escaped startup filter
 
-## Visual Studio verification still to perform
+An earlier actual run exposed an unhandled InvalidDataException on malformed JSON. The startup and operation filters were corrected explicitly. Current regressions preserve malformed data and return a controlled error.
 
-Use an isolated test folder, never live data. Put a breakpoint on the `throw new InvalidDataException(...)` line in `JsonLibraryRepository.Load()`. Configure the console startup arguments as `--data-dir` followed by the isolated folder. Start debugging, inspect `ex.Message` in Watch or Locals, and inspect the Call Stack from repository load through the service constructor to Program. Capture one or two real screenshots. Step/continue to the startup handler and confirm the controlled exit and unchanged file. Record what was actually observed here.
+## Visual Studio work still required
 
-Evidence pending: `E17-debugger.png`, `E18-debugger-detail.png`. Do not submit this section as a completed Visual Studio reflection before that verification.
+Use a disposable corrupt-data folder. In JsonLibraryRepository.Load, break at the InvalidDataException wrapping statement. Set startup arguments to --data-dir and that folder. Inspect ex.Message in Watch/Locals and the Call Stack through LibraryService construction to Program. Continue to the handler and confirm the file remains unchanged. For the CLI-path defect, inspect the path argument and Path.GetFullPath call inside the corrected try block. Capture one or two real debugger screenshots and write the observations actually made. No personal Visual Studio experience is invented here.

@@ -13,3 +13,7 @@ B11,Hosted GitHub and Agile evidence,B01,Todo,Actual hosted commits/README/board
 B12,Screencast MP4,"B08,B10",Todo,Readable real recording below 10 minutes
 B13,Windows final verification,B08,Todo,Build/Test Explorer and workflows on target PC
 B14,Submission and declaration,B09-B13,Todo,Verified final files and truthful official form
+B15,Full source and evidence audit,B01-B09,Done,All files and members reviewed; final package verified
+B16,Safe deletion and robustness fixes,B15,Done,97 test cases and 19 process-level checks pass
+B17,Use case and activity diagrams,B15,Done,All four requested UML types match final code
+B18,Final audit report and traceability,B15-B17,Done,"Counts, evidence and remaining actions recorded"

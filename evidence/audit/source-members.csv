@@ -1,0 +1,361 @@
+File,Line,Kind,Declaring_type,Name,Signature
+src/GameStats.Console/Algorithms/PlayerAlgorithms.cs,5,class_declaration,,PlayerSearch,public static class PlayerSearch
+src/GameStats.Console/Algorithms/PlayerAlgorithms.cs,7,method_declaration,PlayerSearch,FindById,"public static Player? FindById(IReadOnlyList<Player> players, Guid id)"
+src/GameStats.Console/Algorithms/PlayerAlgorithms.cs,12,method_declaration,PlayerSearch,FindByUsername,"public static Player? FindByUsername(IReadOnlyList<Player> players, string username)"
+src/GameStats.Console/Algorithms/PlayerAlgorithms.cs,20,class_declaration,,PlayerSorter,public static class PlayerSorter
+src/GameStats.Console/Algorithms/PlayerAlgorithms.cs,22,method_declaration,PlayerSorter,CompareHours,"public static int CompareHours(PlayerSummary a, PlayerSummary b)"
+src/GameStats.Console/Algorithms/PlayerAlgorithms.cs,27,method_declaration,PlayerSorter,CompareNames,"public static int CompareNames(PlayerSummary a, PlayerSummary b)"
+src/GameStats.Console/Algorithms/PlayerAlgorithms.cs,32,method_declaration,PlayerSorter,CompareScores,"public static int CompareScores(PlayerSummary a, PlayerSummary b)"
+src/GameStats.Console/Algorithms/PlayerAlgorithms.cs,37,method_declaration,PlayerSorter,InsertionSort,"public static List<PlayerSummary> InsertionSort(IEnumerable<PlayerSummary> source, Comparison<PlayerSummary> compare)"
+src/GameStats.Console/Application/Contracts.cs,4,interface_declaration,,ILibraryRepository,public interface ILibraryRepository
+src/GameStats.Console/Application/Contracts.cs,6,method_declaration,ILibraryRepository,Load,LibraryState Load();
+src/GameStats.Console/Application/Contracts.cs,7,method_declaration,ILibraryRepository,Save,void Save(LibraryState state);
+src/GameStats.Console/Application/Contracts.cs,9,interface_declaration,,IActivityLogger,public interface IActivityLogger
+src/GameStats.Console/Application/Contracts.cs,9,method_declaration,IActivityLogger,Write,"void Write(string action, string details);"
+src/GameStats.Console/Application/Contracts.cs,10,record_declaration,,OperationResult,"public sealed record OperationResult(Guid Id, string? Warning);"
+src/GameStats.Console/Application/Contracts.cs,10,primary_constructor,OperationResult,OperationResult,"(Guid Id, string? Warning)"
+src/GameStats.Console/Application/Contracts.cs,10,positional_record_property,OperationResult,Id,Guid Id
+src/GameStats.Console/Application/Contracts.cs,10,positional_record_property,OperationResult,Warning,string? Warning
+src/GameStats.Console/Application/Contracts.cs,11,record_declaration,,PlayerSummary,"public sealed record PlayerSummary(Guid Id, string Username, decimal TotalHours, long? BestScore);"
+src/GameStats.Console/Application/Contracts.cs,11,primary_constructor,PlayerSummary,PlayerSummary,"(Guid Id, string Username, decimal TotalHours, long? BestScore)"
+src/GameStats.Console/Application/Contracts.cs,11,positional_record_property,PlayerSummary,Id,Guid Id
+src/GameStats.Console/Application/Contracts.cs,11,positional_record_property,PlayerSummary,Username,string Username
+src/GameStats.Console/Application/Contracts.cs,11,positional_record_property,PlayerSummary,TotalHours,decimal TotalHours
+src/GameStats.Console/Application/Contracts.cs,11,positional_record_property,PlayerSummary,BestScore,long? BestScore
+src/GameStats.Console/Application/LibraryService.cs,5,class_declaration,,LibraryService,public sealed class LibraryService
+src/GameStats.Console/Application/LibraryService.cs,7,field_declaration,LibraryService,private readonly ILibraryRepository repository;,private readonly ILibraryRepository repository;
+src/GameStats.Console/Application/LibraryService.cs,8,field_declaration,LibraryService,private readonly IActivityLogger logger;,private readonly IActivityLogger logger;
+src/GameStats.Console/Application/LibraryService.cs,9,property_declaration,LibraryService,State,public LibraryState State
+src/GameStats.Console/Application/LibraryService.cs,10,constructor_declaration,LibraryService,LibraryService,"public LibraryService(ILibraryRepository repository, IActivityLogger logger)"
+src/GameStats.Console/Application/LibraryService.cs,19,method_declaration,LibraryService,AddPlayer,public OperationResult AddPlayer(string username)
+src/GameStats.Console/Application/LibraryService.cs,24,method_declaration,LibraryService,RenamePlayer,"public OperationResult RenamePlayer(Guid id, string username)"
+src/GameStats.Console/Application/LibraryService.cs,30,method_declaration,LibraryService,AddGame,public OperationResult AddGame(string title)
+src/GameStats.Console/Application/LibraryService.cs,35,method_declaration,LibraryService,RenameGame,"public OperationResult RenameGame(Guid id, string title)"
+src/GameStats.Console/Application/LibraryService.cs,41,method_declaration,LibraryService,RecordGameplay,"public OperationResult RecordGameplay(Guid playerId, Guid gameId, decimal hours, long score)"
+src/GameStats.Console/Application/LibraryService.cs,47,method_declaration,LibraryService,CorrectGameplay,"public OperationResult CorrectGameplay(Guid recordId, decimal hours, long score)"
+src/GameStats.Console/Application/LibraryService.cs,54,method_declaration,LibraryService,DeletePlayer,public OperationResult DeletePlayer(Guid id)
+src/GameStats.Console/Application/LibraryService.cs,63,method_declaration,LibraryService,DeleteGame,public OperationResult DeleteGame(Guid id)
+src/GameStats.Console/Application/LibraryService.cs,72,method_declaration,LibraryService,DeleteGameplay,public OperationResult DeleteGameplay(Guid recordId)
+src/GameStats.Console/Application/LibraryService.cs,80,method_declaration,LibraryService,Describe,private static string Describe(GameplayRecord record)
+src/GameStats.Console/Application/LibraryService.cs,83,method_declaration,LibraryService,Reload,public void Reload()
+src/GameStats.Console/Application/LibraryService.cs,88,method_declaration,LibraryService,RequirePlayer,public Player RequirePlayer(Guid id)
+src/GameStats.Console/Application/LibraryService.cs,90,method_declaration,LibraryService,RequireGame,public Game RequireGame(Guid id)
+src/GameStats.Console/Application/LibraryService.cs,92,method_declaration,LibraryService,Summaries,public List<PlayerSummary> Summaries(Guid? gameId = null)
+src/GameStats.Console/Application/LibraryService.cs,110,method_declaration,LibraryService,Commit,"private OperationResult Commit(LibraryState candidate, string action, Guid id, string details)"
+src/GameStats.Console/Domain/Models.cs,3,class_declaration,,Player,public sealed class Player
+src/GameStats.Console/Domain/Models.cs,5,property_declaration,Player,Id,public Guid Id
+src/GameStats.Console/Domain/Models.cs,6,property_declaration,Player,Username,public string Username
+src/GameStats.Console/Domain/Models.cs,7,constructor_declaration,Player,Player,"public Player(Guid id, string username)"
+src/GameStats.Console/Domain/Models.cs,17,class_declaration,,Game,public sealed class Game
+src/GameStats.Console/Domain/Models.cs,19,property_declaration,Game,Id,public Guid Id
+src/GameStats.Console/Domain/Models.cs,20,property_declaration,Game,Title,public string Title
+src/GameStats.Console/Domain/Models.cs,21,constructor_declaration,Game,Game,"public Game(Guid id, string title)"
+src/GameStats.Console/Domain/Models.cs,31,class_declaration,,GameplayRecord,public sealed class GameplayRecord
+src/GameStats.Console/Domain/Models.cs,33,property_declaration,GameplayRecord,Id,public Guid Id
+src/GameStats.Console/Domain/Models.cs,34,property_declaration,GameplayRecord,PlayerId,public Guid PlayerId
+src/GameStats.Console/Domain/Models.cs,35,property_declaration,GameplayRecord,GameId,public Guid GameId
+src/GameStats.Console/Domain/Models.cs,36,property_declaration,GameplayRecord,Hours,public decimal Hours
+src/GameStats.Console/Domain/Models.cs,37,property_declaration,GameplayRecord,Score,public long Score
+src/GameStats.Console/Domain/Models.cs,38,constructor_declaration,GameplayRecord,GameplayRecord,"public GameplayRecord(Guid id, Guid playerId, Guid gameId, decimal hours, long score)"
+src/GameStats.Console/Domain/Models.cs,49,class_declaration,,LibraryState,public sealed class LibraryState
+src/GameStats.Console/Domain/Models.cs,51,property_declaration,LibraryState,Players,public IReadOnlyList<Player> Players
+src/GameStats.Console/Domain/Models.cs,52,property_declaration,LibraryState,Games,public IReadOnlyList<Game> Games
+src/GameStats.Console/Domain/Models.cs,53,property_declaration,LibraryState,Records,public IReadOnlyList<GameplayRecord> Records
+src/GameStats.Console/Domain/Models.cs,54,constructor_declaration,LibraryState,LibraryState,"public LibraryState(IEnumerable<Player> players, IEnumerable<Game> games, IEnumerable<GameplayRecord> records)"
+src/GameStats.Console/Domain/Models.cs,64,property_declaration,LibraryState,Empty,public static LibraryState Empty
+src/GameStats.Console/Domain/Models.cs,65,method_declaration,LibraryState,Validate,private void Validate()
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,7,class_declaration,,JsonLibraryRepository,public sealed class JsonLibraryRepository : ILibraryRepository
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,9,field_declaration,JsonLibraryRepository,private readonly string path;,private readonly string path;
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,10,field_declaration,JsonLibraryRepository,private static readonly JsonSerializerOptions Options = new(),private static readonly JsonSerializerOptions Options = new()
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,17,constructor_declaration,JsonLibraryRepository,JsonLibraryRepository,public JsonLibraryRepository(string path)
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,18,method_declaration,JsonLibraryRepository,Load,public LibraryState Load()
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,39,method_declaration,JsonLibraryRepository,Save,public void Save(LibraryState state)
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,67,class_declaration,JsonLibraryRepository,LibraryDocument,public sealed class LibraryDocument
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,69,property_declaration,JsonLibraryRepository.LibraryDocument,SchemaVersion,public required int SchemaVersion
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,70,property_declaration,JsonLibraryRepository.LibraryDocument,Players,public required List<PlayerData> Players
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,71,property_declaration,JsonLibraryRepository.LibraryDocument,Games,public required List<GameData> Games
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,72,property_declaration,JsonLibraryRepository.LibraryDocument,Records,public required List<RecordData> Records
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,74,class_declaration,JsonLibraryRepository,PlayerData,public sealed class PlayerData
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,74,property_declaration,JsonLibraryRepository.PlayerData,Id,public required Guid Id
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,74,property_declaration,JsonLibraryRepository.PlayerData,Username,public required string Username
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,75,class_declaration,JsonLibraryRepository,GameData,public sealed class GameData
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,75,property_declaration,JsonLibraryRepository.GameData,Id,public required Guid Id
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,75,property_declaration,JsonLibraryRepository.GameData,Title,public required string Title
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,76,class_declaration,JsonLibraryRepository,RecordData,public sealed class RecordData
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,78,property_declaration,JsonLibraryRepository.RecordData,Id,public required Guid Id
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,79,property_declaration,JsonLibraryRepository.RecordData,PlayerId,public required Guid PlayerId
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,80,property_declaration,JsonLibraryRepository.RecordData,GameId,public required Guid GameId
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,81,property_declaration,JsonLibraryRepository.RecordData,Hours,public required decimal Hours
+src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs,82,property_declaration,JsonLibraryRepository.RecordData,Score,public required long Score
+src/GameStats.Console/Infrastructure/TextActivityLogger.cs,6,class_declaration,,TextActivityLogger,public sealed class TextActivityLogger : IActivityLogger
+src/GameStats.Console/Infrastructure/TextActivityLogger.cs,8,field_declaration,TextActivityLogger,private readonly string path;,private readonly string path;
+src/GameStats.Console/Infrastructure/TextActivityLogger.cs,10,constructor_declaration,TextActivityLogger,TextActivityLogger,public TextActivityLogger(string path)
+src/GameStats.Console/Infrastructure/TextActivityLogger.cs,12,method_declaration,TextActivityLogger,Write,"public void Write(string action, string details)"
+src/GameStats.Console/Infrastructure/TextActivityLogger.cs,20,method_declaration,TextActivityLogger,SingleLine,private static string SingleLine(string text)
+src/GameStats.Console/Presentation/ConsoleApplication.cs,6,class_declaration,,ConsoleApplication,"public sealed class ConsoleApplication(LibraryService service, string dataDirectory)"
+src/GameStats.Console/Presentation/ConsoleApplication.cs,6,primary_constructor,ConsoleApplication,ConsoleApplication,"(LibraryService service, string dataDirectory)"
+src/GameStats.Console/Presentation/ConsoleApplication.cs,8,method_declaration,ConsoleApplication,Run,public void Run()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,25,method_declaration,ConsoleApplication,Menu,private void Menu()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,49,method_declaration,ConsoleApplication,Execute,private void Execute(string choice)
+src/GameStats.Console/Presentation/ConsoleApplication.cs,88,method_declaration,ConsoleApplication,ConfirmDeletion,private static void ConfirmDeletion()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,94,method_declaration,ConsoleApplication,SelectPlayer,private Guid SelectPlayer()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,102,method_declaration,ConsoleApplication,SelectGame,private Guid SelectGame()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,110,method_declaration,ConsoleApplication,ShowResult,private static void ShowResult(OperationResult result)
+src/GameStats.Console/Presentation/ConsoleApplication.cs,116,method_declaration,ConsoleApplication,Players,private void Players()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,125,method_declaration,ConsoleApplication,Games,private void Games()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,134,method_declaration,ConsoleApplication,Records,private void Records()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,146,method_declaration,ConsoleApplication,Search,private void Search()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,157,method_declaration,ConsoleApplication,Sort,private void Sort()
+src/GameStats.Console/Presentation/ConsoleApplication.cs,170,method_declaration,ConsoleApplication,Show,private static void Show(ReportData report)
+src/GameStats.Console/Presentation/ConsoleApplication.cs,182,method_declaration,ConsoleApplication,Export,private void Export()
+src/GameStats.Console/Presentation/ConsoleInput.cs,5,class_declaration,,ConsoleInput,public static class ConsoleInput
+src/GameStats.Console/Presentation/ConsoleInput.cs,7,method_declaration,ConsoleInput,Read,public static string Read(string label)
+src/GameStats.Console/Presentation/ConsoleInput.cs,16,method_declaration,ConsoleInput,ResolveSelection,"public static Guid ResolveSelection(string input, IReadOnlyList<Guid> ids)"
+src/GameStats.Console/Presentation/ConsoleInput.cs,27,method_declaration,ConsoleInput,Select,"public static Guid Select(string label, IReadOnlyList<Guid> ids)"
+src/GameStats.Console/Presentation/ConsoleInput.cs,33,method_declaration,ConsoleInput,Hours,public static decimal Hours()
+src/GameStats.Console/Presentation/ConsoleInput.cs,37,method_declaration,ConsoleInput,Score,public static long Score()
+src/GameStats.Console/Presentation/ConsoleView.cs,5,class_declaration,,ConsoleView,public static class ConsoleView
+src/GameStats.Console/Presentation/ConsoleView.cs,7,method_declaration,ConsoleView,Heading,public static void Heading(string title)
+src/GameStats.Console/Presentation/ConsoleView.cs,13,method_declaration,ConsoleView,Success,public static void Success(string message)
+src/GameStats.Console/Presentation/ConsoleView.cs,14,method_declaration,ConsoleView,Warning,public static void Warning(string message)
+src/GameStats.Console/Presentation/ConsoleView.cs,15,method_declaration,ConsoleView,Error,public static void Error(string message)
+src/GameStats.Console/Presentation/ConsoleView.cs,17,method_declaration,ConsoleView,WriteColor,"private static void WriteColor(string message, ConsoleColor color)"
+src/GameStats.Console/Presentation/ConsoleView.cs,25,method_declaration,ConsoleView,Hours,public static string Hours(decimal hours)
+src/GameStats.Console/Presentation/ConsoleView.cs,27,method_declaration,ConsoleView,Fit,"public static string Fit(string text, int width)"
+src/GameStats.Console/Presentation/ConsoleView.cs,36,method_declaration,ConsoleView,Table,"public static void Table(IReadOnlyList<string> headers, IEnumerable<IReadOnlyList<string>> rows, IReadOnlyList<int> widths)"
+src/GameStats.Console/Program.cs,1,top_level_entrypoint,Program,Main,Inspected top-level statements; compiler-generated entry point
+src/GameStats.Console/Reports/Reports.cs,7,record_declaration,,ReportData,"public sealed record ReportData(string Title, IReadOnlyList<string> Headers, IReadOnlyList<string[]> Rows);"
+src/GameStats.Console/Reports/Reports.cs,7,primary_constructor,ReportData,ReportData,"(string Title, IReadOnlyList<string> Headers, IReadOnlyList<string[]> Rows)"
+src/GameStats.Console/Reports/Reports.cs,7,positional_record_property,ReportData,Title,string Title
+src/GameStats.Console/Reports/Reports.cs,7,positional_record_property,ReportData,Headers,IReadOnlyList<string> Headers
+src/GameStats.Console/Reports/Reports.cs,7,positional_record_property,ReportData,Rows,IReadOnlyList<string[]> Rows
+src/GameStats.Console/Reports/Reports.cs,9,class_declaration,,ReportBase,public abstract class ReportBase<T>
+src/GameStats.Console/Reports/Reports.cs,12,method_declaration,ReportBase,Generate,public ReportData Generate()
+src/GameStats.Console/Reports/Reports.cs,17,property_declaration,ReportBase,Title,protected abstract string Title
+src/GameStats.Console/Reports/Reports.cs,18,property_declaration,ReportBase,Headers,protected abstract IReadOnlyList<string> Headers
+src/GameStats.Console/Reports/Reports.cs,19,method_declaration,ReportBase,SelectAndOrder,protected abstract IReadOnlyList<T> SelectAndOrder();
+src/GameStats.Console/Reports/Reports.cs,20,method_declaration,ReportBase,FormatRow,protected abstract string[] FormatRow(T row);
+src/GameStats.Console/Reports/Reports.cs,21,method_declaration,ReportBase,Hours,protected static string Hours(decimal value)
+src/GameStats.Console/Reports/Reports.cs,24,class_declaration,,MostActiveReport,public sealed class MostActiveReport(LibraryService service) : ReportBase<PlayerSummary>
+src/GameStats.Console/Reports/Reports.cs,24,primary_constructor,MostActiveReport,MostActiveReport,(LibraryService service)
+src/GameStats.Console/Reports/Reports.cs,26,property_declaration,MostActiveReport,Title,protected override string Title
+src/GameStats.Console/Reports/Reports.cs,27,property_declaration,MostActiveReport,Headers,protected override IReadOnlyList<string> Headers
+src/GameStats.Console/Reports/Reports.cs,28,method_declaration,MostActiveReport,SelectAndOrder,protected override IReadOnlyList<PlayerSummary> SelectAndOrder()
+src/GameStats.Console/Reports/Reports.cs,29,method_declaration,MostActiveReport,FormatRow,protected override string[] FormatRow(PlayerSummary row)
+src/GameStats.Console/Reports/Reports.cs,32,class_declaration,,GameHighScoresReport,"public sealed class GameHighScoresReport(LibraryService service, Guid gameId) : ReportBase<PlayerSummary>"
+src/GameStats.Console/Reports/Reports.cs,32,primary_constructor,GameHighScoresReport,GameHighScoresReport,"(LibraryService service, Guid gameId)"
+src/GameStats.Console/Reports/Reports.cs,34,property_declaration,GameHighScoresReport,Title,protected override string Title
+src/GameStats.Console/Reports/Reports.cs,35,property_declaration,GameHighScoresReport,Headers,protected override IReadOnlyList<string> Headers
+src/GameStats.Console/Reports/Reports.cs,36,method_declaration,GameHighScoresReport,SelectAndOrder,protected override IReadOnlyList<PlayerSummary> SelectAndOrder()
+src/GameStats.Console/Reports/Reports.cs,37,method_declaration,GameHighScoresReport,FormatRow,protected override string[] FormatRow(PlayerSummary row)
+src/GameStats.Console/Reports/Reports.cs,40,class_declaration,,CsvReportWriter,public static class CsvReportWriter
+src/GameStats.Console/Reports/Reports.cs,42,method_declaration,CsvReportWriter,Escape,public static string Escape(string text)
+src/GameStats.Console/Reports/Reports.cs,50,method_declaration,CsvReportWriter,Write,"public static void Write(ReportData report, string path)"
+tests/GameStats.Tests/AuditRegressionTests.cs,12,class_declaration,,AuditRegressionTests,"[TestClass]
+[DoNotParallelize]
+public sealed class AuditRegressionTests"
+tests/GameStats.Tests/AuditRegressionTests.cs,16,class_declaration,AuditRegressionTests,Repository,private sealed class Repository : ILibraryRepository
+tests/GameStats.Tests/AuditRegressionTests.cs,18,field_declaration,AuditRegressionTests.Repository,public LibraryState Data = LibraryState.Empty;,public LibraryState Data = LibraryState.Empty;
+tests/GameStats.Tests/AuditRegressionTests.cs,19,field_declaration,AuditRegressionTests.Repository,public bool FailSave;,public bool FailSave;
+tests/GameStats.Tests/AuditRegressionTests.cs,20,field_declaration,AuditRegressionTests.Repository,public bool FailLoad;,public bool FailLoad;
+tests/GameStats.Tests/AuditRegressionTests.cs,21,method_declaration,AuditRegressionTests.Repository,Load,public LibraryState Load()
+tests/GameStats.Tests/AuditRegressionTests.cs,22,method_declaration,AuditRegressionTests.Repository,Save,public void Save(LibraryState state)
+tests/GameStats.Tests/AuditRegressionTests.cs,24,class_declaration,AuditRegressionTests,Logger,private sealed class Logger : IActivityLogger
+tests/GameStats.Tests/AuditRegressionTests.cs,26,property_declaration,AuditRegressionTests.Logger,Events,public List<string> Events
+tests/GameStats.Tests/AuditRegressionTests.cs,27,field_declaration,AuditRegressionTests.Logger,public bool Denied;,public bool Denied;
+tests/GameStats.Tests/AuditRegressionTests.cs,28,method_declaration,AuditRegressionTests.Logger,Write,"public void Write(string action, string details)"
+tests/GameStats.Tests/AuditRegressionTests.cs,31,field_declaration,AuditRegressionTests,"private string directory = """";","private string directory = """";"
+tests/GameStats.Tests/AuditRegressionTests.cs,32,method_declaration,AuditRegressionTests,Init,[TestInitialize] public void Init()
+tests/GameStats.Tests/AuditRegressionTests.cs,33,method_declaration,AuditRegressionTests,Cleanup,[TestCleanup] public void Cleanup()
+tests/GameStats.Tests/AuditRegressionTests.cs,34,method_declaration,AuditRegressionTests,FilePath,"private string FilePath(string name = ""library.json"")"
+tests/GameStats.Tests/AuditRegressionTests.cs,35,method_declaration,AuditRegressionTests,Setup,"private static (LibraryService S, Repository R, Logger L) Setup()"
+tests/GameStats.Tests/AuditRegressionTests.cs,40,method_declaration,AuditRegressionTests,DeletingUnreferencedPlayerAndGamePersists,"[TestMethod]
+    public void DeletingUnreferencedPlayerAndGamePersists()"
+tests/GameStats.Tests/AuditRegressionTests.cs,47,method_declaration,AuditRegressionTests,ReferencedPlayerAndGameCannotBeDeleted,"[TestMethod]
+    public void ReferencedPlayerAndGameCannotBeDeleted()"
+tests/GameStats.Tests/AuditRegressionTests.cs,55,method_declaration,AuditRegressionTests,DeletingBestSessionRecalculatesHoursAndScore,"[TestMethod]
+    public void DeletingBestSessionRecalculatesHoursAndScore()"
+tests/GameStats.Tests/AuditRegressionTests.cs,62,method_declaration,AuditRegressionTests,DeletingAllSessionsAllowsDeletingParents,"[TestMethod]
+    public void DeletingAllSessionsAllowsDeletingParents()"
+tests/GameStats.Tests/AuditRegressionTests.cs,69,method_declaration,AuditRegressionTests,MissingDeletionTargetsAreRejected,"[TestMethod]
+    public void MissingDeletionTargetsAreRejected()"
+tests/GameStats.Tests/AuditRegressionTests.cs,76,method_declaration,AuditRegressionTests,FailedDeletionSavePreservesStateAndLog,"[TestMethod]
+    public void FailedDeletionSavePreservesStateAndLog()"
+tests/GameStats.Tests/AuditRegressionTests.cs,82,method_declaration,AuditRegressionTests,FailedReloadPreservesCurrentState,"[TestMethod]
+    public void FailedReloadPreservesCurrentState()"
+tests/GameStats.Tests/AuditRegressionTests.cs,88,method_declaration,AuditRegressionTests,SuccessfulReloadPublishesValidatedReplacement,"[TestMethod]
+    public void SuccessfulReloadPublishesValidatedReplacement()"
+tests/GameStats.Tests/AuditRegressionTests.cs,93,method_declaration,AuditRegressionTests,DeniedLogWriteWarnsAfterSuccessfulDeletion,"[TestMethod]
+    public void DeniedLogWriteWarnsAfterSuccessfulDeletion()"
+tests/GameStats.Tests/AuditRegressionTests.cs,99,method_declaration,AuditRegressionTests,DetailedLogIncludesCorrectedValuesAndRelations,"[TestMethod]
+    public void DetailedLogIncludesCorrectedValuesAndRelations()"
+tests/GameStats.Tests/AuditRegressionTests.cs,107,method_declaration,AuditRegressionTests,DuplicateRenamePreservesOldState,"[TestMethod]
+    public void DuplicateRenamePreservesOldState()"
+tests/GameStats.Tests/AuditRegressionTests.cs,113,method_declaration,AuditRegressionTests,MissingTargetsForUpdatesAndSummariesAreRejected,"[TestMethod]
+    public void MissingTargetsForUpdatesAndSummariesAreRejected()"
+tests/GameStats.Tests/AuditRegressionTests.cs,121,method_declaration,AuditRegressionTests,StateCopiesSourceCollection,"[TestMethod]
+    public void StateCopiesSourceCollection()"
+tests/GameStats.Tests/AuditRegressionTests.cs,126,method_declaration,AuditRegressionTests,NullDomainCollectionsAndElementsAreRejected,"[TestMethod]
+    public void NullDomainCollectionsAndElementsAreRejected()"
+tests/GameStats.Tests/AuditRegressionTests.cs,132,method_declaration,AuditRegressionTests,DuplicateGameAndGameplayIdsAreRejected,"[TestMethod]
+    public void DuplicateGameAndGameplayIdsAreRejected()"
+tests/GameStats.Tests/AuditRegressionTests.cs,139,method_declaration,AuditRegressionTests,UsernameBoundariesAndGameValidation,"[TestMethod]
+    public void UsernameBoundariesAndGameValidation()"
+tests/GameStats.Tests/AuditRegressionTests.cs,146,method_declaration,AuditRegressionTests,ManualSortHandlesReverseInputAndDeterministicIdTie,"[TestMethod]
+    public void ManualSortHandlesReverseInputAndDeterministicIdTie()"
+tests/GameStats.Tests/AuditRegressionTests.cs,155,method_declaration,AuditRegressionTests,StrictJsonRejectsAmbiguousNullAndUnknownData,"[TestMethod]
+    [DataRow(""null"")]
+    [DataRow("""
+tests/GameStats.Tests/AuditRegressionTests.cs,165,method_declaration,AuditRegressionTests,MissingDirectoryIsFirstRun,"[TestMethod]
+    public void MissingDirectoryIsFirstRun()"
+tests/GameStats.Tests/AuditRegressionTests.cs,168,method_declaration,AuditRegressionTests,RealReplacementFailurePreservesOriginalAndState,"[TestMethod]
+    public void RealReplacementFailurePreservesOriginalAndState()"
+tests/GameStats.Tests/AuditRegressionTests.cs,176,method_declaration,AuditRegressionTests,RealDirectoryAtDataFilePathDoesNotLookLikeEmptyLibrary,"[TestMethod]
+    public void RealDirectoryAtDataFilePathDoesNotLookLikeEmptyLibrary()"
+tests/GameStats.Tests/AuditRegressionTests.cs,183,method_declaration,AuditRegressionTests,NullSaveIsRejected,[TestMethod] public void NullSaveIsRejected()
+tests/GameStats.Tests/AuditRegressionTests.cs,184,method_declaration,AuditRegressionTests,CsvInvalidRowsDoNotPublishPartialExport,"[TestMethod]
+    public void CsvInvalidRowsDoNotPublishPartialExport()"
+tests/GameStats.Tests/AuditRegressionTests.cs,189,method_declaration,AuditRegressionTests,CsvPreservesEmbeddedNewlinesAndDoublesQuotes,"[TestMethod]
+    public void CsvPreservesEmbeddedNewlinesAndDoublesQuotes()"
+tests/GameStats.Tests/AuditRegressionTests.cs,195,method_declaration,AuditRegressionTests,CsvPublishWillNotOverwriteOrLeaveTemporaryFiles,"[TestMethod]
+    public void CsvPublishWillNotOverwriteOrLeaveTemporaryFiles()"
+tests/GameStats.Tests/AuditRegressionTests.cs,201,method_declaration,AuditRegressionTests,LoggerKeepsOnePhysicalLinePerAction,"[TestMethod]
+    public void LoggerKeepsOnePhysicalLinePerAction()"
+tests/GameStats.Tests/AuditRegressionTests.cs,207,method_declaration,AuditRegressionTests,InvalidConsoleHoursScoreAndSelectionKeepState,"[TestMethod]
+    public void InvalidConsoleHoursScoreAndSelectionKeepState()"
+tests/GameStats.Tests/AuditRegressionTests.cs,213,method_declaration,AuditRegressionTests,DeletionRequiresExactConfirmationAndSupportsCancel,"[TestMethod]
+    public void DeletionRequiresExactConfirmationAndSupportsCancel()"
+tests/GameStats.Tests/AuditRegressionTests.cs,218,method_declaration,AuditRegressionTests,ConfirmedGameplayThenParentDeletionWorksFromMenu,"[TestMethod]
+    public void ConfirmedGameplayThenParentDeletionWorksFromMenu()"
+tests/GameStats.Tests/AuditRegressionTests.cs,224,method_declaration,AuditRegressionTests,RemainingMenuBranchesProduceActualOutput,"[TestMethod]
+    public void RemainingMenuBranchesProduceActualOutput()"
+tests/GameStats.Tests/AuditRegressionTests.cs,230,method_declaration,AuditRegressionTests,Run,"private (LibraryService Service, string Output) Run(string input)"
+tests/GameStats.Tests/LibraryTests.cs,10,class_declaration,,LibraryTests,"[TestClass]
+public sealed class LibraryTests"
+tests/GameStats.Tests/LibraryTests.cs,13,class_declaration,LibraryTests,MemoryRepository,private sealed class MemoryRepository : ILibraryRepository
+tests/GameStats.Tests/LibraryTests.cs,15,field_declaration,LibraryTests.MemoryRepository,public LibraryState Data = LibraryState.Empty;,public LibraryState Data = LibraryState.Empty;
+tests/GameStats.Tests/LibraryTests.cs,16,field_declaration,LibraryTests.MemoryRepository,public bool FailSave;,public bool FailSave;
+tests/GameStats.Tests/LibraryTests.cs,17,method_declaration,LibraryTests.MemoryRepository,Load,public LibraryState Load()
+tests/GameStats.Tests/LibraryTests.cs,18,method_declaration,LibraryTests.MemoryRepository,Save,public void Save(LibraryState state)
+tests/GameStats.Tests/LibraryTests.cs,20,class_declaration,LibraryTests,RecordingLogger,private sealed class RecordingLogger : IActivityLogger
+tests/GameStats.Tests/LibraryTests.cs,22,field_declaration,LibraryTests.RecordingLogger,public readonly List<string> Entries = [];,public readonly List<string> Entries = [];
+tests/GameStats.Tests/LibraryTests.cs,23,field_declaration,LibraryTests.RecordingLogger,public bool Fail;,public bool Fail;
+tests/GameStats.Tests/LibraryTests.cs,24,method_declaration,LibraryTests.RecordingLogger,Write,"public void Write(string action, string details)"
+tests/GameStats.Tests/LibraryTests.cs,26,method_declaration,LibraryTests,Setup,"private static (LibraryService Service, MemoryRepository Repo, RecordingLogger Log) Setup()"
+tests/GameStats.Tests/LibraryTests.cs,31,method_declaration,LibraryTests,PlayerTrimsUsername,[TestMethod] public void PlayerTrimsUsername()
+tests/GameStats.Tests/LibraryTests.cs,32,method_declaration,LibraryTests,InvalidUsernameRejected,"[TestMethod]
+    [DataRow("""")]
+    [DataRow(""ab"")]
+    [DataRow(""has space"")]
+    [DataRow(""=formula"")]
+    public void InvalidUsernameRejected(string name)"
+tests/GameStats.Tests/LibraryTests.cs,38,method_declaration,LibraryTests,EmptyPlayerIdRejected,[TestMethod] public void EmptyPlayerIdRejected()
+tests/GameStats.Tests/LibraryTests.cs,39,method_declaration,LibraryTests,DuplicateUsernameRejectedIgnoringCase,"[TestMethod]
+    public void DuplicateUsernameRejectedIgnoringCase()"
+tests/GameStats.Tests/LibraryTests.cs,45,method_declaration,LibraryTests,DuplicateIdsRejected,"[TestMethod]
+    public void DuplicateIdsRejected()"
+tests/GameStats.Tests/LibraryTests.cs,50,method_declaration,LibraryTests,DuplicateGameTitleRejected,"[TestMethod]
+    public void DuplicateGameTitleRejected()"
+tests/GameStats.Tests/LibraryTests.cs,55,method_declaration,LibraryTests,BlankGameRejected,[TestMethod] public void BlankGameRejected()
+tests/GameStats.Tests/LibraryTests.cs,56,method_declaration,LibraryTests,NegativeHoursRejected,[TestMethod] public void NegativeHoursRejected()
+tests/GameStats.Tests/LibraryTests.cs,57,method_declaration,LibraryTests,ExcessPrecisionRejected,[TestMethod] public void ExcessPrecisionRejected()
+tests/GameStats.Tests/LibraryTests.cs,58,method_declaration,LibraryTests,MoreThan24HoursRejected,[TestMethod] public void MoreThan24HoursRejected()
+tests/GameStats.Tests/LibraryTests.cs,59,method_declaration,LibraryTests,NegativeScoreRejected,[TestMethod] public void NegativeScoreRejected()
+tests/GameStats.Tests/LibraryTests.cs,60,method_declaration,LibraryTests,BoundaryValuesAccepted,"[TestMethod]
+    public void BoundaryValuesAccepted()"
+tests/GameStats.Tests/LibraryTests.cs,65,method_declaration,LibraryTests,MissingReferencesRejected,"[TestMethod]
+    public void MissingReferencesRejected()"
+tests/GameStats.Tests/LibraryTests.cs,70,method_declaration,LibraryTests,RepeatedGameplayCalculatesTotalsAndBest,"[TestMethod]
+    public void RepeatedGameplayCalculatesTotalsAndBest()"
+tests/GameStats.Tests/LibraryTests.cs,77,method_declaration,LibraryTests,CorrectionRecalculatesPreviousBest,"[TestMethod]
+    public void CorrectionRecalculatesPreviousBest()"
+tests/GameStats.Tests/LibraryTests.cs,85,method_declaration,LibraryTests,ZeroScoreDiffersFromNoGameplay,"[TestMethod]
+    public void ZeroScoreDiffersFromNoGameplay()"
+tests/GameStats.Tests/LibraryTests.cs,91,method_declaration,LibraryTests,GamesStaySeparated,"[TestMethod]
+    public void GamesStaySeparated()"
+tests/GameStats.Tests/LibraryTests.cs,98,method_declaration,LibraryTests,RenamePreservesIdAndGameplay,"[TestMethod]
+    public void RenamePreservesIdAndGameplay()"
+tests/GameStats.Tests/LibraryTests.cs,104,method_declaration,LibraryTests,FailedSavePreservesMemoryAndRepository,"[TestMethod]
+    public void FailedSavePreservesMemoryAndRepository()"
+tests/GameStats.Tests/LibraryTests.cs,110,method_declaration,LibraryTests,FailedLogReportsWarningAfterSuccessfulSave,"[TestMethod]
+    public void FailedLogReportsWarningAfterSuccessfulSave()"
+tests/GameStats.Tests/LibraryTests.cs,115,method_declaration,LibraryTests,SearchFindsIdAndCaseInsensitiveUsername,"[TestMethod]
+    public void SearchFindsIdAndCaseInsensitiveUsername()"
+tests/GameStats.Tests/LibraryTests.cs,120,method_declaration,LibraryTests,MissingSearchReturnsNull,[TestMethod] public void MissingSearchReturnsNull()
+tests/GameStats.Tests/LibraryTests.cs,121,method_declaration,LibraryTests,ManualSortMatchesBuiltInIncludingTies,"[TestMethod]
+    public void ManualSortMatchesBuiltInIncludingTies()"
+tests/GameStats.Tests/LibraryTests.cs,128,method_declaration,LibraryTests,EmptyAndSingleSortWork,"[TestMethod]
+    public void EmptyAndSingleSortWork()"
+tests/GameStats.Tests/LibraryTests.cs,131,method_declaration,LibraryTests,ScoreTiesUseUsername,"[TestMethod]
+    public void ScoreTiesUseUsername()"
+tests/GameStats.Tests/LibraryTests.cs,137,method_declaration,LibraryTests,CsvEscapesQuotesAndCommas,[TestMethod] public void CsvEscapesQuotesAndCommas()
+tests/GameStats.Tests/LibraryTests.cs,138,method_declaration,LibraryTests,CsvProtectsFormulaLikeText,"[TestMethod]
+    [DataRow(""=1+1"")]
+    [DataRow("" +1"")]
+    [DataRow(""@SUM(A1)"")]
+    [DataRow(""\tvalue"")]
+    public void CsvProtectsFormulaLikeText(string input)"
+tests/GameStats.Tests/LibraryTests.cs,144,method_declaration,LibraryTests,ReportsRunPolymorphically,"[TestMethod]
+    public void ReportsRunPolymorphically()"
+tests/GameStats.Tests/LibraryTests.cs,153,class_declaration,,FileTests,"[TestClass]
+public sealed class FileTests"
+tests/GameStats.Tests/LibraryTests.cs,156,field_declaration,FileTests,"private string directory = """";","private string directory = """";"
+tests/GameStats.Tests/LibraryTests.cs,157,method_declaration,FileTests,Init,[TestInitialize] public void Init()
+tests/GameStats.Tests/LibraryTests.cs,158,method_declaration,FileTests,Cleanup,[TestCleanup] public void Cleanup()
+tests/GameStats.Tests/LibraryTests.cs,159,method_declaration,FileTests,PathFor,private string PathFor(string name)
+tests/GameStats.Tests/LibraryTests.cs,160,method_declaration,FileTests,MissingFileStartsEmpty,[TestMethod] public void MissingFileStartsEmpty()
+tests/GameStats.Tests/LibraryTests.cs,161,method_declaration,FileTests,SaveReloadAndBackupWork,"[TestMethod]
+    public void SaveReloadAndBackupWork()"
+tests/GameStats.Tests/LibraryTests.cs,168,method_declaration,FileTests,MalformedFilePreserved,"[TestMethod]
+    public void MalformedFilePreserved()"
+tests/GameStats.Tests/LibraryTests.cs,173,method_declaration,FileTests,MissingRequiredJsonFieldRejected,"[TestMethod]
+    public void MissingRequiredJsonFieldRejected()"
+tests/GameStats.Tests/LibraryTests.cs,178,method_declaration,FileTests,UnknownSchemaRejected,"[TestMethod]
+    public void UnknownSchemaRejected()"
+tests/GameStats.Tests/LibraryTests.cs,183,method_declaration,FileTests,InvalidRelationshipsRejectedOnLoad,"[TestMethod]
+    public void InvalidRelationshipsRejectedOnLoad()"
+tests/GameStats.Tests/LibraryTests.cs,189,method_declaration,FileTests,CsvWritesHeaderAndWillNotOverwrite,"[TestMethod]
+    public void CsvWritesHeaderAndWillNotOverwrite()"
+tests/GameStats.Tests/LibraryTests.cs,195,method_declaration,FileTests,TextLogHasUtcTimestampAndAction,"[TestMethod]
+    public void TextLogHasUtcTimestampAndAction()"
+tests/GameStats.Tests/PresentationTests.cs,8,class_declaration,,PresentationTests,"[TestClass]
+[DoNotParallelize]
+public sealed class PresentationTests"
+tests/GameStats.Tests/PresentationTests.cs,12,method_declaration,PresentationTests,NumberSelectionFindsFirstAndLast,"[TestMethod]
+    public void NumberSelectionFindsFirstAndLast()"
+tests/GameStats.Tests/PresentationTests.cs,19,method_declaration,PresentationTests,FullIdSelectionStillWorks,"[TestMethod]
+    public void FullIdSelectionStillWorks()"
+tests/GameStats.Tests/PresentationTests.cs,24,method_declaration,PresentationTests,InvalidSelectionRejected,"[TestMethod]
+    [DataRow(""0"")]
+    [DataRow(""-1"")]
+    [DataRow(""3"")]
+    [DataRow(""text"")]
+    [DataRow("""")]
+    public void InvalidSelectionRejected(string input)"
+tests/GameStats.Tests/PresentationTests.cs,31,method_declaration,PresentationTests,UnknownGuidRejected,[TestMethod] public void UnknownGuidRejected()
+tests/GameStats.Tests/PresentationTests.cs,32,method_declaration,PresentationTests,EmptyGuidRejected,[TestMethod] public void EmptyGuidRejected()
+tests/GameStats.Tests/PresentationTests.cs,33,method_declaration,PresentationTests,EmptyListHasNoValidNumber,[TestMethod] public void EmptyListHasNoValidNumber()
+tests/GameStats.Tests/PresentationTests.cs,34,method_declaration,PresentationTests,FitPadsShortText,[TestMethod] public void FitPadsShortText()
+tests/GameStats.Tests/PresentationTests.cs,35,method_declaration,PresentationTests,FitTruncatesWithVisibleMarker,[TestMethod] public void FitTruncatesWithVisibleMarker()
+tests/GameStats.Tests/PresentationTests.cs,36,method_declaration,PresentationTests,FitKeepsCombiningTextIntact,[TestMethod] public void FitKeepsCombiningTextIntact()
+tests/GameStats.Tests/PresentationTests.cs,37,method_declaration,PresentationTests,FitKeepsEmojiIntact,[TestMethod] public void FitKeepsEmojiIntact()
+tests/GameStats.Tests/PresentationTests.cs,38,method_declaration,PresentationTests,FitRejectsZeroWidth,[TestMethod] public void FitRejectsZeroWidth()
+tests/GameStats.Tests/PresentationTests.cs,40,class_declaration,PresentationTests,MemoryRepository,private sealed class MemoryRepository : ILibraryRepository
+tests/GameStats.Tests/PresentationTests.cs,42,field_declaration,PresentationTests.MemoryRepository,public LibraryState Data = LibraryState.Empty;,public LibraryState Data = LibraryState.Empty;
+tests/GameStats.Tests/PresentationTests.cs,43,method_declaration,PresentationTests.MemoryRepository,Load,public LibraryState Load()
+tests/GameStats.Tests/PresentationTests.cs,44,method_declaration,PresentationTests.MemoryRepository,Save,public void Save(LibraryState state)
+tests/GameStats.Tests/PresentationTests.cs,46,class_declaration,PresentationTests,SilentLogger,private sealed class SilentLogger : IActivityLogger
+tests/GameStats.Tests/PresentationTests.cs,46,method_declaration,PresentationTests.SilentLogger,Write,"public void Write(string action, string details)"
+tests/GameStats.Tests/PresentationTests.cs,48,method_declaration,PresentationTests,Run,"private static (LibraryService Service, string Output) Run(string input)"
+tests/GameStats.Tests/PresentationTests.cs,61,method_declaration,PresentationTests,NumberSelectionsRecordGameplayThroughMenu,"[TestMethod]
+    public void NumberSelectionsRecordGameplayThroughMenu()"
+tests/GameStats.Tests/PresentationTests.cs,68,method_declaration,PresentationTests,CancellationInsideGameplayLeavesNoRecord,"[TestMethod]
+    public void CancellationInsideGameplayLeavesNoRecord()"
+tests/GameStats.Tests/PresentationTests.cs,74,method_declaration,PresentationTests,EofExitsMenuCleanly,"[TestMethod]
+    public void EofExitsMenuCleanly()"
+tests/GameStats.Tests/PresentationTests.cs,79,method_declaration,PresentationTests,MissingPlayersDoesNotAskForGameplayValues,"[TestMethod]
+    public void MissingPlayersDoesNotAskForGameplayValues()"
+tests/GameStats.Tests/PresentationTests.cs,85,method_declaration,PresentationTests,WhitespaceExitIsAccepted,"[TestMethod]
+    public void WhitespaceExitIsAccepted()"
+tests/GameStats.Tests/PresentationTests.cs,90,method_declaration,PresentationTests,CorrectionByNumberRecalculatesStatistics,"[TestMethod]
+    public void CorrectionByNumberRecalculatesStatistics()"

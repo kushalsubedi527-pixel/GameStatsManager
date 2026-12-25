@@ -1,3 +1,4 @@
+9cf381c Improve console navigation, numbered selections and Windows launchers; verify 63 tests
 7b73782 Document design, verification, evidence backlog and recording workflow
 0ebdfe0 Add 42 test cases and handle malformed JSON at application boundaries
 cce358f Implement validated library domain, persistence and console workflows

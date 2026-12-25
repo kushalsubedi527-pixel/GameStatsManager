@@ -1,25 +1,29 @@
 @startuml
-participant ConsoleApplication as UI
-participant LibraryService as Service
-participant ILibraryRepository as Repository
-participant IActivityLogger as Logger
+participant "ui: ConsoleApplication" as UI
+participant "service: LibraryService" as Service
+participant "repository: ILibraryRepository" as Repository
+participant "logger: IActivityLogger" as Logger
 UI -> Service: RecordGameplay(playerId, gameId, hours, score)
-Service -> Service: RequirePlayer(); RequireGame()
-Service -> Service: Create GameplayRecord and candidate LibraryState
-Service -> Repository: Save(candidate)
-alt save fails
- Repository --> Service: exception
- Service --> UI: exception, previous State retained
-else save succeeds
- Repository --> Service: return
- Service -> Service: State = candidate
- Service -> Logger: Write("GAMEPLAY_RECORDED", details)
- alt log write fails
-  Logger --> Service: IOException / UnauthorizedAccessException
-  Service --> UI: OperationResult(id, warning)
- else log succeeds
-  Logger --> Service: return
-  Service --> UI: OperationResult(id, null)
+Service -> Service: RequirePlayer; RequireGame; validate record
+alt invalid input or missing reference
+ Service --> UI: ArgumentException; State unchanged
+else valid candidate
+ Service -> Service: new LibraryState(...)
+ Service -> Repository: Save(candidate)
+ alt save fails
+  Repository --> Service: I/O or access exception
+  Service --> UI: exception; State unchanged
+ else save succeeds
+  Repository --> Service: return
+  Service -> Service: State = candidate
+  Service -> Logger: Write(GAMEPLAY_RECORDED, details)
+  alt log fails
+   Logger --> Service: I/O or access exception
+   Service --> UI: OperationResult(id, warning)
+  else log succeeds
+   Logger --> Service: return
+   Service --> UI: OperationResult(id, null)
+  end
  end
 end
 @enduml

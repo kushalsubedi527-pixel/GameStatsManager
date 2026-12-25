@@ -1,0 +1,7 @@
+Test run for /workspace/scratch/9fd225125dab/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+WARNING: Overwriting results file: /workspace/scratch/9fd225125dab/GameStatsManager/evidence/audit/test-results/audit-results.trx
+Results File: /workspace/scratch/9fd225125dab/GameStatsManager/evidence/audit/test-results/audit-results.trx
+
+Passed!  - Failed:     0, Passed:    97, Skipped:     0, Total:    97, Duration: 672 ms - GameStats.Tests.dll (net10.0)
+The test session artifacts were not saved: The user-private temporary directory '/run/user/1000' does not exist.

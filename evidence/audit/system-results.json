@@ -1,0 +1,83 @@
+{
+  "verified_at_utc": "2026-12-25T07:57:42.995375+00:00",
+  "checks": [
+    {
+      "case": "Empty library, invalid menu and EOF",
+      "status": "PASS"
+    },
+    {
+      "case": "Create players and games",
+      "status": "PASS"
+    },
+    {
+      "case": "Rename by numbered selection and immutable IDs",
+      "status": "PASS"
+    },
+    {
+      "case": "Repeated gameplay with full-ID selections",
+      "status": "PASS"
+    },
+    {
+      "case": "Correct a session and restart",
+      "status": "PASS"
+    },
+    {
+      "case": "Search, both sorting modes, rankings, export and reload",
+      "status": "PASS"
+    },
+    {
+      "case": "Exact CSV ranking, hours, scores and IDs",
+      "status": "PASS"
+    },
+    {
+      "case": "Duplicates, invalid numbers, negative values and cancellation preserve state",
+      "status": "PASS"
+    },
+    {
+      "case": "Confirmed deletion blocked for referenced parents",
+      "status": "PASS"
+    },
+    {
+      "case": "Delete best gameplay and recompute report",
+      "status": "PASS"
+    },
+    {
+      "case": "Delete sessions, then unreferenced player/game; restart",
+      "status": "PASS"
+    },
+    {
+      "case": "Second actual process is refused",
+      "status": "PASS"
+    },
+    {
+      "case": "Malformed/null/unknown/duplicate JSON rejected and preserved",
+      "status": "PASS"
+    },
+    {
+      "case": "CLI invalid arguments show usage",
+      "status": "PASS"
+    },
+    {
+      "case": "CLI empty data directory is controlled",
+      "status": "PASS"
+    },
+    {
+      "case": "CLI help exits successfully",
+      "status": "PASS"
+    },
+    {
+      "case": "Actual failed file replacement preserves previous JSON",
+      "status": "PASS"
+    },
+    {
+      "case": "Failed live reload retains current memory and malformed file",
+      "status": "PASS"
+    },
+    {
+      "case": "Actual directory permission denial preserves data",
+      "status": "PASS"
+    }
+  ],
+  "passed": 19,
+  "not_run": 0
+}

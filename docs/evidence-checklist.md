@@ -1,28 +1,30 @@
-# Evidence and submission checklist
+# Evidence checklist
 
-The included transcripts and TRX file are actual execution output. They are not screenshots. Capture the following real screenshots on the target computer and insert them in the editable design document.
+The supplied Visual Studio start-screen image is preserved unchanged under evidence/audit/provided-visual-studio-start.webp as environment context. It does not satisfy application, test or debugger evidence.
 
-| Evidence | Capture | Status |
+The following are required real captures. No screenshot was fabricated from a transcript. The environment could not capture the local project through its available browser route; a local browser binary was unavailable and the cloud browser could not access the local server.
+
+| File | Capture | Current status |
 |---|---|---|
-| E01-console-menu.png | Console with complete menu | Pending Windows capture |
-| E02-player-create.png | Successful add and list | Pending Windows capture |
-| E03-gameplay-update.png | Sessions and correction | Pending Windows capture |
-| E04-search.png | ID and username results | Pending Windows capture |
-| E05-sort.png | Actual sorted rows and comparison | Pending Windows capture |
-| E06-rankings.png | Most-active and per-game reports | Pending Windows capture |
-| E07-polymorphism.png | Report hierarchy and real output | Pending Windows capture |
-| E08-json-restart.png | JSON file and restarted application | Pending Windows capture |
-| E09-file-errors.png | Controlled malformed-file message | Pending Windows capture |
-| E10-validation.png | Invalid input and cancellation | Pending Windows capture |
-| E11-github-commits.png | Real hosted repository commit list | Pending account action |
-| E12-github-readme.png | Actual rendered README on GitHub | Pending account action |
-| E13-board-start.png | Initial genuine board state | Pending account action |
-| E14-board-progress.png | Genuine intermediate board state | Pending account action |
-| E15-board-final.png | Actual final state, including pending evidence | Pending account action |
-| E16-tests.png | Visual Studio tests with nonzero count | Pending Windows capture |
-| E17-debugger.png | Actual breakpoint and local values | Pending Windows capture |
-| E18-debugger-detail.png | Watch and relevant Call Stack | Pending Windows capture |
+| E01-console-menu.png | Actual complete menu | NOT CAPTURED |
+| E02-player-create.png | Successful create/list | NOT CAPTURED |
+| E03-gameplay-update.png | Record, correct and delete behavior | NOT CAPTURED |
+| E04-search.png | ID and username searches | NOT CAPTURED |
+| E05-sort.png | Actual manual sort and comparison | NOT CAPTURED |
+| E06-rankings.png | Most-active and per-game ranks | NOT CAPTURED |
+| E07-polymorphism.png | Report inheritance and output | NOT CAPTURED |
+| E08-json-restart.png | Saved JSON and restarted process | NOT CAPTURED |
+| E09-file-errors.png | Controlled corrupt-file error | NOT CAPTURED |
+| E10-validation.png | Invalid input and cancellation | NOT CAPTURED |
+| E11-github-commits.png | Actual hosted repository history | PENDING REPOSITORY |
+| E12-github-readme.png | Actual hosted README | PENDING REPOSITORY |
+| E13-board-start.png | Genuine board state at capture time | NOT CAPTURED |
+| E14-board-progress.png | Genuine later board state | NOT CAPTURED |
+| E15-board-final.png | Actual current completed/pending work | NOT CAPTURED |
+| E16-tests.png | Actual nonzero test execution | NOT CAPTURED |
+| E17-debugger.png | Visual Studio breakpoint and values | PENDING WINDOWS |
+| E18-debugger-detail.png | Actual Watch/Locals and Call Stack | PENDING WINDOWS |
 
-Do not fabricate earlier board states. The local backlog records the current state. When creating the hosted board, mark already verified implementation tasks Done truthfully and leave outstanding evidence tasks open. Capture actual subsequent progress.
+Transcripts, TRX, measured coverage and diagram exports are genuine available artifacts, but they are not screenshots. The supplied local HTML/CSV board can satisfy the simple board choice; the brief does not insist on hosting it. Capture real updates without reconstructing earlier dates or states.
 
-Before Canvas submission: verify student/title details and deadline, run on Windows, insert required screenshots, finish the real debugger reflection, record/play the MP4, refresh Word contents/fields, export the final PDF, check all links, preserve a duplicate, complete the official declaration truthfully and upload through Canvas. No deadline is inferred from the approximately 50-hour workload.
+Insert these captures into the existing design document and export the final matching PDF. Record and play the actual MP4, check <=10 minutes, complete the official declaration truthfully and confirm the exact Canvas deadline. Title details and repository were left pending at the user's request.

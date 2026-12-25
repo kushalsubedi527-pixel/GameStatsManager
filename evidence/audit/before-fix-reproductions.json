@@ -1,0 +1,14 @@
+[
+  {
+    "case": "empty --data-dir",
+    "exit": -6,
+    "stderr": "Unhandled exception. System.ArgumentException: The value cannot be an empty string. (Parameter 'path')\n   at System.ArgumentException.ThrowNullOrEmptyException(String argument, String paramName)\n   at System.IO.Path.GetFullPath(String path)\n   at Program.<Main>$(String[] args) in /workspace/scratch/9fd225125dab/GameStatsManager/src/GameStats.Console/Program.cs:line 8\n",
+    "stdout": ""
+  },
+  {
+    "case": "duplicate JSON schema property",
+    "exit": 0,
+    "stderr": "",
+    "stdout": "GameStats Manager | Data: /tmp/tmplmaczmgw\nChanges save automatically. Choose listed record numbers or use full IDs.\n\nGAMESTATS MANAGER\n0 players   0 games   0 gameplay records\n\nPLAYERS                     GAMES\n 1  Add player               4  Add game\n 2  List players             5  List games\n 3  Rename player            6  Rename game\n\nGAMEPLAY                    FIND AND REPORT\n 7  Record gameplay         10  Search players\n 8  List gameplay           11  Sort players\n 9  Correct gameplay        12  Most-active ranking\n                            13  Game high scores\n                            14  Export CSV report\n\n15  Reload saved data        0  Exit\nChoice: Session ended. Saved data is available next time.\n"
+  }
+]

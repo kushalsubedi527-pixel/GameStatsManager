@@ -13,7 +13,9 @@ README.md contains complete instructions, command-line alternatives and data pat
 The application prints where it stores library.json, activity.txt and CSV reports.
 Sample data is separate. Never overwrite live data with sample files.
 
-Verified on Linux: Release build, 63 passing test cases and actual console workflows.
+Verified on Linux: Release build, 97 passing test cases and 19 process-level checks.
+Measured production coverage: 93.13% lines, 85.71% branches.
+See docs/AUDIT-REPORT.md for the complete 46-checkpoint audit.
 Still required for the assessment: target Windows verification, genuine Visual Studio/GitHub/Agile screenshots, final report details, actual MP4 and official declaration.
 
 The Word and PDF are drafts awaiting required evidence, not final submissions.

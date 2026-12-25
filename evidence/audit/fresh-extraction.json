@@ -1,0 +1,10 @@
+{
+  "restore": "PASS",
+  "build": "PASS",
+  "unit_cases": 97,
+  "process_checks": 19,
+  "source_byte_comparison": "PASS",
+  "compared_files": 20,
+  "cache": "Existing NuGet cache allowed",
+  "windows_launchers": "NOT RUN"
+}

@@ -1,0 +1,36 @@
+digraph UseCases {
+ graph [rankdir=TB,bgcolor="white",pad="0.2",nodesep="0.3",ranksep="0.5"];
+ node [fontname="Arial",fontsize=11,color="#314b60",style=filled,fillcolor="#f2f6fa"];
+ edge [fontname="Arial",fontsize=10,color="#314b60"];
+ operator [shape=box,label="«actor»\nStudio operator"];
+ subgraph cluster_system {
+  label="GameStats Manager";fontname="Arial";color="#314b60";
+  node [shape=ellipse];
+  players [label="Change players"];
+  games [label="Change games"];
+  gameplay [label="Change gameplay"];
+  listing [label="List records"];
+  search [label="Search player"];
+  sort [label="Sort players"];
+  view [label="View rankings"];
+  csv [label="Export CSV"];
+  reload [label="Reload JSON"];
+  note [shape=note,label="Includes show a successful mutation.\nListing and queries are read-only."];
+  save [label="Persist a valid change"];
+  log [label="Attempt activity logging"];
+  {rank=same;players;games;gameplay;}
+  {rank=same;search;sort;view;}
+  {rank=same;reload;csv;listing;}
+ }
+ operator -> players [arrowhead=none];operator -> games [arrowhead=none,constraint=false];operator -> gameplay [arrowhead=none,constraint=false];
+ operator -> listing [arrowhead=none,constraint=false];operator -> search [arrowhead=none,constraint=false];operator -> sort [arrowhead=none,constraint=false];operator -> view [arrowhead=none,constraint=false];
+ operator -> csv [arrowhead=none,constraint=false];operator -> reload [arrowhead=none,constraint=false];
+ players -> save [style=dashed,arrowhead=vee,label="«include»"];
+ games -> save [style=dashed,arrowhead=vee,label="«include»"];
+ gameplay -> save [style=dashed,arrowhead=vee,label="«include»"];
+ save -> log [style=dashed,arrowhead=vee,label="«include»"];
+ csv -> view [constraint=false,style=dashed,arrowhead=vee,label="«extend»\n[export requested]"];
+ players -> search [style=invis]; games -> sort [style=invis]; gameplay -> view [style=invis];
+ search -> listing [style=invis]; sort -> csv [style=invis]; view -> reload [style=invis];
+ reload -> save [style=invis]; log -> note [style=invis];
+}

@@ -8,3 +8,14 @@
 - Run.cmd, Run-Demo.cmd and Test.cmd provide Windows launch options. Demo storage stays separate and existing demo data is preserved. Windows script execution remains to be checked on the target machine.
 - 63 executed passing cases now cover numbered selections, cancellation, EOF, correction via the menu and Unicode formatting in addition to the original domain/persistence tests.
 - README, report drafts, traceability and demonstration instructions are updated. Required target-machine screenshots, hosted account evidence and actual MP4 remain outstanding.
+
+# Final audit improvements
+
+- Corrected the reproduced empty --data-dir crash and ambiguous duplicate-JSON acceptance.
+- Added confirmed player/game/gameplay deletion with referential protection and statistical recalculation.
+- Added strict null/unknown JSON validation, full-value activity logs, safe complete CSV publication and constant-time display lookups after index construction.
+- Added 34 meaningful executed test cases, bringing the suite to 97, and measured line/branch coverage.
+- Expanded actual process checks to 19, including file permissions, failed save/reload, deletion and CLI behavior.
+- Created use-case/activity diagrams and corrected class/sequence exports against the final implementation.
+- Expanded traceability to 46 checkpoints, member/file inventories, dependency/reference checks and a complete audit report.
+- Preserved actual commit history. Required remote, screenshot, debugger, MP4 and declaration evidence remains explicit.

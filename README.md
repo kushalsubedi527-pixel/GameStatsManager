@@ -50,17 +50,19 @@ Each data directory contains `library.json`, `library.json.bak` after a subseque
 
 For an isolated demonstration, create `.runtime/demo`, copy `samples/library.json` into it, then use the command above. Never copy sample data over an existing live library. The files in `samples/` are demonstration material, not personal activity records.
 
-Malformed JSON or invalid relationships stop startup without resetting the original. Close the application, copy the affected file somewhere safe, inspect it, and restore a known valid backup manually. Unsupported schema versions are rejected. The application never silently discards malformed records.
+Malformed, duplicate-property, unknown-property or null-record JSON and invalid relationships stop startup without resetting the original. Close the application, copy the affected file somewhere safe, inspect it, and restore a known valid backup manually. Unsupported schema versions are rejected. The application never silently discards malformed records.
 
 ## Menu and business rules
 
-1 Add player; 2 list players; 3 rename player; 4 add game; 5 list games; 6 rename game; 7 record gameplay; 8 list gameplay; 9 correct gameplay; 10 search players; 11 sort players; 12 most active; 13 game high scores; 14 export CSV; 15 reload; 0 exit.
+1 Add player; 2 list players; 3 rename player; 4 add game; 5 list games; 6 rename game; 7 record gameplay; 8 list gameplay; 9 correct gameplay; 10 search players; 11 sort players; 12 most active; 13 game high scores; 14 export CSV; 15 reload; 16 delete player; 17 delete game; 18 delete gameplay; 0 exit.
 
 Enter `:cancel` at any data-entry prompt to return without committing an incomplete operation. End-of-input exits cleanly. For record selection, enter the row number shown in the current list, or paste a full nonempty GUID. Row numbers are temporary choices; persistent IDs remain unchanged. Search uses an exact, trimmed, case-insensitive username or a player ID.
 
 Usernames contain 3-30 letters/digits/underscores/hyphens and are unique ignoring case. Game titles contain 1-100 non-control characters and are unique ignoring case. IDs are immutable. Hours use decimal precision, a decimal point and at most two fractional digits; each record accepts 0-24 hours. Scores are nonnegative 64-bit integers. The catalogue supports games in which a higher score is better.
 
 Recording adds a session. Correction replaces one identified session while preserving its ID and player/game references. Totals and best scores are recalculated from current sessions. A recorded zero score is different from having no score. There is no global comparison of unrelated games' raw scores.
+
+Deletion requires typing `DELETE` in the console. Players and games with gameplay records cannot be deleted; there is no cascading delete. Delete an unwanted session first. Deleting gameplay recalculates hours and scores from the remaining sessions. These CRUD additions follow the later audit request; the original scenario does not explicitly require deletion.
 
 Most-active ranking uses descending total hours, then case-insensitive username, then ID. Game-score ranking uses descending best score, then username, then ID. Empty reports retain headers. Most-active reports include registered players with zero hours; game-score reports include only players with records for that game.
 
@@ -76,7 +78,27 @@ Linear search is O(n). Manual insertion sort is O(n²) worst case and O(n) best 
 
 JSON schema version 1 uses PascalCase properties `SchemaVersion`, `Players`, `Games`, `Records`. Persistence DTOs are separate from validated domain classes. Saves flush a same-directory temporary file and publish it through file replacement, retaining the previous file as a backup. Hardware-level durability is not guaranteed. File access errors remain visible.
 
-TXT log timestamps are UTC ISO 8601. CSV fields are quoted, embedded quotes doubled, and formula-like text prefixed with an apostrophe. Exports use unique filenames and `CreateNew` to avoid overwriting.
+TXT log timestamps are UTC ISO 8601. Log entries include affected IDs, values and correction details; embedded line breaks are escaped. CSV fields are quoted, embedded quotes doubled, and formula-like text prefixed with an apostrophe. Exports are written completely to temporary files before publication; unique names and a no-overwrite move preserve existing reports.
+
+## Audit verification
+
+The final audit covers 46 traceability checkpoints. The current automated results are 97 passing MSTest cases and 19 passing process-level system checks. Measured coverage is 93.13% of lines and 85.71% of branches in the production assembly. The entry point is tested by separate processes and has no in-process coverage hits. These figures are measurements, not proof that every environment or hardware failure is covered.
+
+Read `docs/AUDIT-REPORT.md` and `evidence/audit/audit-summary.json`. Current TRX, coverage XML and process-level results are under `evidence/audit/`. Earlier files outside that folder record earlier development runs and may have lower test counts.
+
+To collect coverage:
+
+```sh
+dotnet test tests/GameStats.Tests/GameStats.Tests.csproj --no-restore -m:1 -c Release --collect:"XPlat Code Coverage" --results-directory evidence/local-tests
+```
+
+The separate process checks require a Release build and Python 3:
+
+```sh
+python tools/verify_console.py
+```
+
+Use `GAMESTATS_DOTNET` only when dotnet is not on PATH. The check creates disposable directories and preserves live application data. The class, use-case, activity and sequence diagrams are in `docs/diagrams/`; the latter two diagram types were added during the audit.
 
 ## Development history
 
@@ -84,4 +106,4 @@ The portable `development-history.bundle` contains actual local commits. See `do
 
 ## Evidence and submission
 
-See `docs/verification-results.md`, `docs/requirements.csv`, `docs/evidence-checklist.md` and `docs/screencast-script.md`. A script is not a completed recording. Required personal/title-page details, GitHub/Agile screenshots, Visual Studio debugger screenshots and the MP4 must be completed before submission. No Canvas submission or public release has been performed.
+See `docs/AUDIT-REPORT.md`, `docs/verification-results.md`, `docs/requirements.csv`, `docs/evidence-checklist.md` and `docs/screencast-script.md`. A script is not a completed recording. Required personal/title-page details, GitHub/Agile screenshots, Visual Studio debugger screenshots and the MP4 must be completed before submission. No Canvas submission or public release has been performed.

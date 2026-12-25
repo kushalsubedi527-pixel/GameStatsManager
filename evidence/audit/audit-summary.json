@@ -1,0 +1,31 @@
+{
+  "requirements_checked": 46,
+  "completed": 37,
+  "partial": 5,
+  "blocked": 4,
+  "not_submission_ready": true,
+  "remaining_ids": [
+    "R18",
+    "R20",
+    "R22",
+    "R23",
+    "R24",
+    "R25",
+    "R27",
+    "R45",
+    "R46"
+  ],
+  "test_cases": 97,
+  "system_checks": 19,
+  "coverage": {
+    "lines-covered": "420",
+    "lines-valid": "451",
+    "branches-covered": "228",
+    "branches-valid": "266",
+    "line-rate": "0.9312",
+    "branch-rate": "0.8571",
+    "line_percent": 93.13,
+    "branch_percent": 85.71,
+    "scope": "GameStats.Console assembly under MSTest; includes Program, which is exercised separately by process-level checks and is not included in these in-process hits."
+  }
+}
