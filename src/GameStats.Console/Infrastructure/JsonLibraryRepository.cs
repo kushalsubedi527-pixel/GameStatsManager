@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.Json.Serialization;
 using GameStats.Application;
 using GameStats.Domain;
 namespace GameStats.Infrastructure;
@@ -6,11 +7,16 @@ namespace GameStats.Infrastructure;
 public sealed class JsonLibraryRepository : ILibraryRepository
 {
     private readonly string path;
-    private static readonly JsonSerializerOptions Options = new() { WriteIndented = true, PropertyNameCaseInsensitive = false };
+    private static readonly JsonSerializerOptions Options = new()
+    {
+        WriteIndented = true,
+        PropertyNameCaseInsensitive = false,
+        AllowDuplicateProperties = false,
+        UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow
+    };
     public JsonLibraryRepository(string path) { this.path = Path.GetFullPath(path); }
     public LibraryState Load()
     {
-        if (!File.Exists(path)) return LibraryState.Empty;
         try
         {
             var document = JsonSerializer.Deserialize<LibraryDocument>(File.ReadAllText(path), Options)
@@ -18,16 +24,21 @@ public sealed class JsonLibraryRepository : ILibraryRepository
             if (document.SchemaVersion != 1) throw new InvalidDataException("Unsupported JSON schema version.");
             if (document.Players is null || document.Games is null || document.Records is null)
                 throw new InvalidDataException("Required JSON collections are missing.");
+            if (document.Players.Any(p => p is null) || document.Games.Any(g => g is null) || document.Records.Any(r => r is null))
+                throw new InvalidDataException("JSON collections cannot contain null records.");
             return new LibraryState(
                 document.Players.Select(p => new Player(p.Id, p.Username)),
                 document.Games.Select(g => new Game(g.Id, g.Title)),
                 document.Records.Select(r => new GameplayRecord(r.Id, r.PlayerId, r.GameId, r.Hours, r.Score)));
         }
-        catch (Exception ex) when (ex is JsonException or ArgumentException or NullReferenceException)
+        catch (FileNotFoundException) { return LibraryState.Empty; }
+        catch (DirectoryNotFoundException) { return LibraryState.Empty; }
+        catch (Exception ex) when (ex is JsonException or ArgumentException)
         { throw new InvalidDataException("Saved data is invalid. Original file was preserved. " + ex.Message, ex); }
     }
     public void Save(LibraryState state)
     {
+        ArgumentNullException.ThrowIfNull(state);
         Directory.CreateDirectory(Path.GetDirectoryName(path)!);
         string temporary = path + "." + Guid.NewGuid().ToString("N") + ".tmp";
         try
@@ -44,7 +55,13 @@ public sealed class JsonLibraryRepository : ILibraryRepository
             if (File.Exists(path)) File.Replace(temporary, path, path + ".bak");
             else File.Move(temporary, path);
         }
-        finally { if (File.Exists(temporary)) File.Delete(temporary); }
+        finally
+        {
+            // Cleanup must not hide the original save error or change the commit outcome.
+            try { if (File.Exists(temporary)) File.Delete(temporary); }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
+        }
     }
     // Persistence DTOs deliberately stay separate from validated, immutable domain models.
     public sealed class LibraryDocument
@@ -58,8 +75,10 @@ public sealed class JsonLibraryRepository : ILibraryRepository
     public sealed class GameData { public required Guid Id { get; set; } public required string Title { get; set; } }
     public sealed class RecordData
     {
-        public required Guid Id { get; set; } public required Guid PlayerId { get; set; }
-        public required Guid GameId { get; set; } public required decimal Hours { get; set; }
+        public required Guid Id { get; set; }
+        public required Guid PlayerId { get; set; }
+        public required Guid GameId { get; set; }
+        public required decimal Hours { get; set; }
         public required long Score { get; set; }
     }
 }

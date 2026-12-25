@@ -53,6 +53,9 @@ public sealed class LibraryState
     public IReadOnlyList<GameplayRecord> Records { get; }
     public LibraryState(IEnumerable<Player> players, IEnumerable<Game> games, IEnumerable<GameplayRecord> records)
     {
+        ArgumentNullException.ThrowIfNull(players);
+        ArgumentNullException.ThrowIfNull(games);
+        ArgumentNullException.ThrowIfNull(records);
         Players = Array.AsReadOnly(players.ToArray());
         Games = Array.AsReadOnly(games.ToArray());
         Records = Array.AsReadOnly(records.ToArray());
@@ -61,6 +64,8 @@ public sealed class LibraryState
     public static LibraryState Empty => new([], [], []);
     private void Validate()
     {
+        if (Players.Any(x => x is null) || Games.Any(x => x is null) || Records.Any(x => x is null))
+            throw new ArgumentException("Library collections cannot contain null records.");
         if (Players.Select(x => x.Id).Distinct().Count() != Players.Count ||
             Games.Select(x => x.Id).Distinct().Count() != Games.Count ||
             Records.Select(x => x.Id).Distinct().Count() != Records.Count)

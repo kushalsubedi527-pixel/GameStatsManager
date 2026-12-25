@@ -39,6 +39,9 @@ public sealed class ConsoleApplication(LibraryService service, string dataDirect
         Console.WriteLine("                            13  Game high scores");
         Console.WriteLine("                            14  Export CSV report");
         Console.WriteLine();
+        Console.WriteLine("DELETE (confirmation required)");
+        Console.WriteLine("16  Delete player           17  Delete game");
+        Console.WriteLine("18  Delete gameplay");
         Console.WriteLine("15  Reload saved data        0  Exit");
         Console.Write("Choice: ");
     }
@@ -68,8 +71,24 @@ public sealed class ConsoleApplication(LibraryService service, string dataDirect
             case "13": Show(new GameHighScoresReport(service, SelectGame()).Generate()); break;
             case "14": Export(); break;
             case "15": service.Reload(); ConsoleView.Success("Saved data reloaded."); break;
+            case "16":
+                var playerToDelete = SelectPlayer(); ConfirmDeletion();
+                ShowResult(service.DeletePlayer(playerToDelete)); break;
+            case "17":
+                var gameToDelete = SelectGame(); ConfirmDeletion();
+                ShowResult(service.DeleteGame(gameToDelete)); break;
+            case "18":
+                Records();
+                var recordToDelete = ConsoleInput.Select("Gameplay record", service.State.Records.Select(x => x.Id).ToArray());
+                ConfirmDeletion(); ShowResult(service.DeleteGameplay(recordToDelete)); break;
             default: ConsoleView.Warning("Choose one of the listed menu numbers."); break;
         }
+    }
+
+    private static void ConfirmDeletion()
+    {
+        if (ConsoleInput.Read("Type DELETE to permanently remove the selected record") != "DELETE")
+            throw new OperationCanceledException();
     }
 
     private Guid SelectPlayer()
@@ -115,11 +134,13 @@ public sealed class ConsoleApplication(LibraryService service, string dataDirect
     private void Records()
     {
         ConsoleView.Heading("Gameplay records");
+        var players = service.State.Players.ToDictionary(x => x.Id, x => x.Username);
+        var games = service.State.Games.ToDictionary(x => x.Id, x => x.Title);
         ConsoleView.Table(["No.", "Player", "Game", "Hours", "Score"],
-            service.State.Records.Select((r, i) => (IReadOnlyList<string>)[(i + 1).ToString(), service.RequirePlayer(r.PlayerId).Username,
-                service.RequireGame(r.GameId).Title, ConsoleView.Hours(r.Hours), r.Score.ToString(System.Globalization.CultureInfo.InvariantCulture)]),
+            service.State.Records.Select((r, i) => (IReadOnlyList<string>)[(i + 1).ToString(), players[r.PlayerId],
+                games[r.GameId], ConsoleView.Hours(r.Hours), r.Score.ToString(System.Globalization.CultureInfo.InvariantCulture)]),
             [4, 18, 22, 7, 19]);
-        Console.WriteLine("Use the listed number in Correct gameplay. Record IDs remain unchanged.");
+        Console.WriteLine("Use the listed number to correct or delete gameplay. Record IDs remain unchanged.");
     }
 
     private void Search()

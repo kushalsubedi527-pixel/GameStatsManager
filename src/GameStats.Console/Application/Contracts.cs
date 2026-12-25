@@ -1,5 +1,6 @@
 using GameStats.Domain;
 namespace GameStats.Application;
+
 public interface ILibraryRepository
 {
     LibraryState Load();
