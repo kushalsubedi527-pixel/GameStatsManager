@@ -1,18 +1,45 @@
-# Current screencast guide
+# Screencast recording guide, target 9 minutes 30 seconds
 
-Target 9 minutes 30 seconds. No completed recording is supplied. Use your own narration and genuine current screen output. Use a disposable demo directory, never replace live data. Follow the original assignment's disclosure/declaration requirements.
+This is a preparation guide, not a recorded demonstration. Narrate only what is actually visible. The final MP4 must be no longer than ten minutes. Practise once before recording. Increase console font size and keep microphone audio clear. Do not expose passwords, codes, unrelated messages or personal files.
 
-| Time | Show | Suggested narration |
+## Before recording
+
+1. Extract the package to a new writable folder. Open GameStatsManager.sln in Visual Studio. Restore/build before recording so the video does not wait on downloads.
+2. Have the solution, source files, current UML, actual Test Explorer result and archived result files ready in separate windows/tabs.
+3. Start Run-Recording-Demo.cmd. Each launch creates an EMPTY, unique .runtime/recording-* folder. It does not seed samples and never selects your normal live data.
+4. Note the exact folder printed in the console. The path is also stored in %TEMP%/GameStats-Last-Recording-Directory.txt. For a restart demonstration, use that same path with the command below. Starting Run-Recording-Demo.cmd again creates a different empty folder.
+5. Start your screen recorder with microphone capture. Verify a short test recording before the full take.
+
+## Numbered demonstration sequence
+
+| Time | Exact actions | What to explain in your own words |
 | --- | --- | --- |
-| 0:00-0:30 | Solution, two projects and actual app menu | This C# console application manages players, games and gameplay records. JSON persists the library, TXT records activity and CSV exports statistics. |
-| 0:30-1:30 | Add a disposable player/game, reject a duplicate, list and rename | IDs remain fixed while names change. Validation rejects invalid or duplicate input before saving. |
-| 1:30-2:45 | Two sessions, correction, gameplay list and game ranking | Totals and best scores are recomputed from records. For a clean example, 1.25 hours/40 points plus 2.50/30 initially gives 3.75 hours and best 40. Correcting the first to 0.50/10 gives 3.00 hours and best 30. Read the actual displayed values. |
-| 2:45-3:45 | Username and full-ID search, missing result, manual hours sort | Search uses a linear traversal. Insertion sort operates on a copy and the screen compares its result with built-in ordering. Show the actual agreement result. |
-| 3:45-4:45 | Most-active and per-game reports, export and open CSV | High scores belong to a selected game. CSV and screen reports share the report data. |
-| 4:45-5:45 | Exit, restart same disposable directory, JSON and TXT | The records persist across restart. The log includes UTC timestamps and correction details. |
-| 5:45-6:30 | Disposable deletion/cancellation and invalid input | Cancelling or rejecting an invalid operation leaves the state unchanged. A referenced player/game cannot be deleted. Demonstrate only what you actually perform. |
-| 6:30-7:30 | Actual Test Explorer limitation and archived result files | On this Windows laptop, Application Control blocks GameStats.Tests.dll with error 0x800711C7, so zero tests execute. The archive separately records 97 passing cases and 19 process checks on Debian Linux. These are archived results, not a successful current Windows run. |
-| 7:30-8:30 | Repository/logger interfaces, immutable models, ReportBase and derived reports | Constructor dependencies separate storage from service logic. Reports use Template Method with actual overridden steps. Explain tradeoffs using the real source. |
-| 8:30-9:30 | Genuine debugger captures and negative-test terminal, then restored startup | A deliberately malformed temporary JSON file caused a parsing error. Watch and Call Stack helped inspect the failure. The application reported a controlled startup failure and exit 1; the reopened test content stayed {broken. This verified an existing handler rather than fixing a newly discovered defect. Temporary debug arguments and breakpoints were removed and normal live-data startup was restored. |
+| 0:00-0:25 | Show solution, app project and test project, then menu. | GameStats Manager records players, games and gameplay; it persists JSON, writes TXT activity and exports CSV. |
+| 0:25-1:15 | Menu 1: Alice. Menu 1: Bobby. Menu 1: alice to reject duplicate. Menu 3: select Bobby and rename to bobby. Menu 4: Space Race. | Usernames are case-insensitively unique; immutable GUID identity survives rename. Confirm the actual listing order. |
+| 1:15-2:25 | Menu 7: Alice, Space Race, 1.25 hours, score 40. Repeat menu 7: Alice, Space Race, 2.50 hours, score 30. Menu 13: Space Race. Menu 9: select first gameplay, change to 0.50 hours and 10 points. Show menu 8 and menu 13 again. | Before correction Alice has 3.75 hours and best 40. After correction she has 3.00 hours and best 30. Totals and best are recomputed from current records. Read the actual screen; do not substitute expected output if it differs. |
+| 2:25-3:20 | Menu 10: alice. Copy full Alice ID from menu 2 and repeat menu 10 using it. Search missing-user. Menu 11: mode 1. | Linear search finds exact ID or case-insensitive exact username. Insertion sort works on actual summaries and reports comparison with built-in ordering. |
+| 3:20-4:05 | Menu 12. Menu 13: Space Race. Menu 14: type 2 and select Space Race. Open the exact exported CSV path shown. | Hours ranking and per-game high scores answer different questions. The exported CSV contains full player IDs and report data. |
+| 4:05-5:00 | Show recording directory's library.json and activity.txt, then menu 0. Restart with the SAME data directory using the command below. Show menu 2 and menu 8. | Restart restores persisted records; the activity log records successful changes. Do not accidentally restart into a new empty folder. |
+| 5:00-5:35 | Menu 16: Alice, type DELETE. The referenced-player deletion must be rejected. Start another input and use :cancel. | Relationships protect existing gameplay; rejected/cancelled operations must not publish an invalid snapshot. |
+| 5:35-6:35 | Show actual Test Explorer attempt/result. Show archived audit-results.trx and final-extraction.trx counters separately. | Windows currently blocks GameStats.Tests.dll, 0x800711C7, zero tests execute. The supplied Linux archive separately records 97 passing cases and 19 process checks. A blocked Windows attempt is a limitation, not a passing test run. |
+| 6:35-8:00 | Open Application/Contracts.cs, LibraryService.cs, Infrastructure/JsonLibraryRepository.cs and Reports/Reports.cs. | Repository separates storage, dependencies enable fault injection, immutable state preserves invariants, save occurs before publishing state, and report subclasses share Template Method. Explain these real relationships with the UML. |
+| 8:00-9:05 | Show genuine debugger captures W07-W14 and relevant archived failure/fix evidence. | Watch and Call Stack show the normal and deliberately malformed-data paths. The malformed fixture verified an existing handler; it was not a newly fixed bug. Explain a documented actual fix from Chapter 5 and its regression evidence. |
+| 9:05-9:30 | Show restored normal state and conclude. | Describe the achieved functionality and acknowledge the backup-recovery/logging limitations. |
 
-If a supported policy resolution later permits Windows tests, replace the blocked segment only after executing them and use the actual count and environment. Do not impersonate another person's voice. Review the whole MP4 for readable text, clear sound and a duration under ten minutes before submission.
+## Restart the exact recording directory
+
+From PowerShell in the solution folder:
+
+```powershell
+$recordingDir = (Get-Content "$env:TEMP\GameStats-Last-Recording-Directory.txt" -Raw).Trim()
+dotnet run --project src/GameStats.Console/GameStats.Console.csproj --configuration Release -- --data-dir $recordingDir
+```
+
+The startup banner must show the same recording directory. Do not use your normal AppData library for disposable examples.
+
+## After recording
+
+1. Play the whole MP4. Check microphone, readable text, actual outcomes, duration under ten minutes and no unrelated sensitive content.
+2. Save it as GameStats-Screencast.mp4. Do not submit this guide as a substitute for the video.
+3. Keep the recording data directory as the actual output of that demonstration. Existing samples/ are supplied sample artefacts, not a claim of the new recording's results.
+4. Add only evidence you genuinely produced. If Windows test execution later succeeds, state the actual current environment/count and replace the blocked segment accordingly.

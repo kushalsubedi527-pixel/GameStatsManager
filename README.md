@@ -1,5 +1,11 @@
 # GameStats Manager
 
+Current report: [design report PDF](docs/GameStats-Design-Report.pdf) and [editable DOCX](docs/GameStats-Design-Report.docx). Current UML sources/exports: [draw.io folder](docs/diagrams/current-drawio). Read [current package status](evidence/windows-current/CURRENT-STATUS.md).
+
+Repository: https://github.com/kushalsubedi527-pixel/GameStatsManager
+
+Project board: https://github.com/users/kushalsubedi527-pixel/projects/2
+
 CET2007 Scenario 1: Game Library & Player Stats Manager. This console application manages players, a minimal game catalogue and gameplay statistics. It searches by immutable player ID or exact username, ranks real records, saves JSON, logs changes to TXT and exports CSV reports.
 
 ## Open in Visual Studio 2026
@@ -82,7 +88,7 @@ TXT log timestamps are UTC ISO 8601. Log entries include affected IDs, values an
 
 ## Audit verification
 
-The final audit covers 46 traceability checkpoints. The current automated results are 97 passing MSTest cases and 19 passing process-level system checks. Measured coverage is 93.13% of lines and 85.71% of branches in the production assembly. The entry point is tested by separate processes and has no in-process coverage hits. These figures are measurements, not proof that every environment or hardware failure is covered.
+The final audit covers 46 traceability checkpoints. The archived Linux automated results are 97 passing MSTest cases and 19 passing process-level system checks. These are not a current Windows test pass; Application Control blocked discovery on the supplied Windows machine (0x800711C7, zero executed tests). Measured coverage is 93.13% of lines and 85.71% of branches in the production assembly. The entry point is tested by separate processes and has no in-process coverage hits. These figures are measurements, not proof that every environment or hardware failure is covered.
 
 Read `docs/AUDIT-REPORT.md` and `evidence/audit/audit-summary.json`. Current TRX, coverage XML and process-level results are under `evidence/audit/`. Earlier files outside that folder record earlier development runs and may have lower test counts.
 

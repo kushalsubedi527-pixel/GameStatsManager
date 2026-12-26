@@ -1,0 +1,1 @@
+Current report UML sources and exports. Open GameStats-All-UML.drawio in diagrams.net. Eight editable sheets, eight matching PNGs and eight matching SVGs. The current 52-page report uses Figures 1-8 on pages 11-18. Original legacy diagram source files remain in the parent directory as historical artefacts. Use this current-drawio directory for the report revision.

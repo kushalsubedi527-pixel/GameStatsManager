@@ -1,16 +1,22 @@
-# Final submission checklist
+# Current submission checklist
 
-- Confirm exact Canvas deadline and required institutional format.
-- Fill student name, ID, institution and tutor details.
-- Open the solution and run on the target Windows machine.
-- Run all tests in Visual Studio and capture actual output.
-- Complete real debugger evidence and reflection.
-- Publish to an authorised GitHub account and capture actual commits/README.
-- Maintain and capture genuine hosted Agile progress.
-- Insert all required screenshots in Word; refresh contents and export final PDF.
-- Record and play the actual screencast, at most 10 minutes.
-- Verify the source ZIP after fresh extraction and keep a duplicate.
-- Complete the official declaration truthfully.
-- Upload the requested files through Canvas personally.
+## Prepared in this package
 
-Status: not yet submission-ready. No Canvas submission or public release has been performed.
+- [x] Final report PDF and editable DOCX, including the supplied student identity.
+- [x] Eight current UML diagrams, editable draw.io, PNG and SVG.
+- [x] Genuine Windows and GitHub screenshots with evidence status.
+- [x] Full Visual Studio solution, both projects, source and locked test packages.
+- [x] Demonstration JSON, TXT log and CSV files in samples/.
+- [x] Archive integrity, report embedding and source-preservation checks.
+- [x] Numbered recording guide, fresh recording launcher and GitHub update instructions.
+
+## Required before final submission
+
+- [ ] Record and review a genuine MP4 under ten minutes, with readable display and audible narration.
+- [x] Publish current documentation in the GitHub commit containing this checklist.
+- [ ] Verify assessor access to the private repository and project board.
+- [ ] Resolve Windows tests through an authorized environment or retain and clearly show the blocked result. Archived Linux results remain distinct.
+- [ ] Complete the official Canvas academic declaration truthfully.
+- [ ] Confirm actual Canvas deadline, accepted files and upload requirements; upload and check receipt.
+
+No Canvas upload, official declaration, new runtime test or completed video is claimed by this package.
