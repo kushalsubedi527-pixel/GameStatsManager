@@ -102,7 +102,7 @@ Use `GAMESTATS_DOTNET` only when dotnet is not on PATH. The check creates dispos
 
 ## Development history
 
-The portable `development-history.bundle` contains actual local commits. See `docs/github-and-agile.md` to clone and push them to your authorised account. Commit author identity is neutral and has not been rewritten as student activity.
+The portable `development-history.bundle` contains actual local commits. See `docs/github-and-agile.md` to clone and push them to your authorised account. Historical author and committer records are preserved. Future student-authored commits use the developer identity described in the handoff.
 
 ## Evidence and submission
 

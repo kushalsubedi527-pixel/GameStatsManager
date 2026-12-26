@@ -1,0 +1,7 @@
+Open docs/GameStats-Design-Report.pdf for the single current design report.
+The editable Word version is beside it.
+Read evidence/windows-current/CURRENT-STATUS.md and REVIEW-DECISIONS.md.
+Corrected UML assets are in docs/diagrams. Windows screenshots and their index are in evidence/windows-current.
+Use docs/screencast-script-current.md for current recording guidance.
+Production/test code and Git records are unchanged. Backup recovery and logging improvements remain unpatched.
+Windows automated tests remain blocked. No completed MP4 or official declaration is included.

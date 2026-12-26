@@ -29,8 +29,8 @@
   },
   {
     "file": "README.md",
-    "bytes": 9823,
-    "sha256": "bbefd57c77bfdb8a9e1857c2ce683a968e924df7752a71943536c8bdb4ac5063",
+    "bytes": 9881,
+    "sha256": "3fab123d46467da10e89a6a0f87e2a1daf3b691f8dc505a3155f2a46c201f566",
     "status": "PASS",
     "inspection": "Full file read"
   },
@@ -57,8 +57,8 @@
   },
   {
     "file": "docs/AUDIT-REPORT.md",
-    "bytes": 8926,
-    "sha256": "8593abed116f466a125fb854c26b916b95352511a398f7bdcb82e8c01f6ead80",
+    "bytes": 16194,
+    "sha256": "facc0b1f3865452f999883d03a1ca376fa5d89bb80c76ffd842e7d8653dd84b8",
     "status": "PASS",
     "inspection": "Full file read"
   },
@@ -253,10 +253,17 @@
   },
   {
     "file": "docs/github-and-agile.md",
-    "bytes": 2399,
-    "sha256": "8424a83ef500c5a31f170690a0c67b6602feabaf4237268d6964816662155db7",
+    "bytes": 4250,
+    "sha256": "21be5a368c3c4df9d04ac981d65e8ce90702c67a96606d28a22ab593d197ad5e",
     "status": "PASS",
     "inspection": "Full file read"
+  },
+  {
+    "file": "docs/identity-correction-report.csv",
+    "status": "PASS",
+    "inspection": "CSV parsed and reopened",
+    "bytes": 33720,
+    "sha256": "e4a972b097b0af86533750b1fd5ecaeb9b59ddda1caac5f11359d9a15cc2de9e"
   },
   {
     "file": "docs/package-verification.md",
@@ -441,6 +448,20 @@
     "inspection": "CSV parsed"
   },
   {
+    "file": "evidence/audit/metadata-file-inspection.json",
+    "status": "PASS",
+    "inspection": "JSON parsed",
+    "bytes": 36748,
+    "sha256": "bfe8c805243c8390af1b6e4cca6d8332c526603c0f8d0aa32bf39f05814ce7cc"
+  },
+  {
+    "file": "evidence/audit/metadata-source-hashes.json",
+    "status": "PASS",
+    "inspection": "JSON parsed",
+    "bytes": 1933,
+    "sha256": "f1229e005c63c6dc22717754b15fed507da351630823c673fd2b1b15e115fd4e"
+  },
+  {
     "file": "evidence/audit/provided-visual-studio-start.webp",
     "bytes": 46814,
     "sha256": "2e573ec5a1ef59667dc85748f0194ddd667b3adc9b160f5090d96fb0e03b7d65",
@@ -568,8 +589,8 @@
   },
   {
     "file": "evidence/commit-history.txt",
-    "bytes": 330,
-    "sha256": "93f70db996a6013842a3297440a8c21f9311cf910510ac392ddcc95a62005c27",
+    "bytes": 1865,
+    "sha256": "f938a8a5f064f203f0c23716a8730b425561431d08f223765ba1c4bebc4857b1",
     "status": "PASS",
     "inspection": "Full file read"
   },

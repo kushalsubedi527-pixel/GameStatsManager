@@ -1,0 +1,18 @@
+{
+  "tests/GameStats.Tests/LibraryTests.cs": "27a9f72aae112a9e8280279d90379ccfd8c698e5f95bdc53f5369acece9c41e5",
+  "tests/GameStats.Tests/GameStats.Tests.csproj": "57d9808805d0c4677638c2490bea957571372dd3b975ccc79768c3d587a9c531",
+  "tests/GameStats.Tests/AuditRegressionTests.cs": "701f932e9233e3d251ffac09d980f92d7b70e385d3b3eb393bdcd5e31d9655c0",
+  "tests/GameStats.Tests/PresentationTests.cs": "03dd907e3ab753de0ba69289b17f3cdb05107b8278a69e22dedb13930b743f20",
+  "src/GameStats.Console/GameStats.Console.csproj": "d9f94121f34faf1c40cdff6fecef322f7e558ed48b13010d0674371088859d86",
+  "src/GameStats.Console/Program.cs": "843b5f430491db7ac1209058fdc7bb0d57e7441ac665d5e989042b81336096ae",
+  "src/GameStats.Console/Domain/Models.cs": "40fb3303fab80efed630c845ab73cab2cd537cf3c2073a9828b4b03ddc11689a",
+  "src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs": "3cd1d36c7872a4053e2b439b055d92edd0992632acd9db3c925dcff335ab30e2",
+  "src/GameStats.Console/Infrastructure/TextActivityLogger.cs": "7318b300061e1a3527f7d962a3d2a6325c661859775e8734a6625ee8c2020942",
+  "src/GameStats.Console/Reports/Reports.cs": "18a678cccad98e49d06adf12f46a15c04b51881363cf3799908be54219000d6c",
+  "src/GameStats.Console/Presentation/ConsoleInput.cs": "c9913031f0f68483051484edd764c59b481c13eda6a7671ffd36c54218f5460c",
+  "src/GameStats.Console/Presentation/ConsoleApplication.cs": "a8ac168c40d750aa9734d94c51ce3a7272720e9637252b3a9812d872425cc2cc",
+  "src/GameStats.Console/Presentation/ConsoleView.cs": "0584948099c65d7ea0c248a47a57b3e12325a612c435fa5916a4ef4ca4bfe895",
+  "src/GameStats.Console/Application/LibraryService.cs": "dcad03167c03beae5af796b151b31fca083aa5ede9e65f80721aab58c3102cc1",
+  "src/GameStats.Console/Application/Contracts.cs": "1b86133596e6f7803fc9995844cef0ffc7abcf0f6c7a415fa892f96d3145166e",
+  "src/GameStats.Console/Algorithms/PlayerAlgorithms.cs": "cf258550871579a9c9e07525654a7d4ba13ba6ecd7ac9bc97a48631f56d84f7f"
+}

@@ -1,0 +1,1014 @@
+{
+  "date": "25 December 2026",
+  "files_inspected": 121,
+  "files": [
+    {
+      "file": ".gitignore",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "CHANGELOG.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "GameStatsManager.sln",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "OPEN-FIRST.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "README.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "Run-Demo.cmd",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "Run.cmd",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "Test.cmd",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "development-history.bundle",
+      "inspection": "binary artifact; bundle refs verified separately",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/AUDIT-REPORT.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": [
+        "kushalsubedi527@gmail.com"
+      ]
+    },
+    {
+      "file": "docs/GameStats-Design-Document.docx",
+      "inspection": "DOCX XML and core properties",
+      "identity_matches": [],
+      "document_metadata": {
+        "author": "",
+        "last_modified_by": "",
+        "title": "GameStats Manager: design and project audit",
+        "subject": "",
+        "comments": "",
+        "keywords": ""
+      }
+    },
+    {
+      "file": "docs/GameStats-Design-Document.pdf",
+      "inspection": "PDF text and document metadata",
+      "identity_matches": [],
+      "document_metadata": {
+        "format": "PDF 1.7",
+        "title": "GameStats Manager: design and project audit",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Writer",
+        "producer": "LibreOfficeDev 26.8.0.0.alpha0 (X86_64)",
+        "creationDate": "D:20261225135150+05'45'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    {
+      "file": "docs/agile-board.html",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/backlog.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/debugging-reflection.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/activity.dot",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/activity.png",
+      "inspection": "image artifact bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/activity.svg",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/domain.dot",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/domain.png",
+      "inspection": "image artifact bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/domain.svg",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/presentation.dot",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/presentation.png",
+      "inspection": "image artifact bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/presentation.svg",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/record-gameplay-sequence.png",
+      "inspection": "image artifact bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/record-gameplay-sequence.svg",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/record-gameplay.puml",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/reports.dot",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/reports.png",
+      "inspection": "image artifact bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/reports.svg",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/services.dot",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/services.png",
+      "inspection": "image artifact bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/services.svg",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/use-case.dot",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/use-case.png",
+      "inspection": "image artifact bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/diagrams/use-case.svg",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/evidence-checklist.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/github-and-agile.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": [
+        "kushalsubedi527@gmail.com"
+      ]
+    },
+    {
+      "file": "docs/package-verification.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/requirements.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/risk-register.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/roadmap.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/screencast-script.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/source-register.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/submission-checklist.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "docs/verification-results.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/audit-summary.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/baseline-artifact-checks.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/baseline-build.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/baseline-restore.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/before-fix-reproductions.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/board-progress.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/build-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/clean-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/coverage-summary.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/coverage.cobertura.xml",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/dependency-audit.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/fresh-build-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/fresh-extraction.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/fresh-restore-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/fresh-system-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/fresh-test-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/fresh-test-results/final-extraction.trx",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/inventory-before.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/metadata-source-hashes.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/provided-visual-studio-start.webp",
+      "inspection": "image artifact bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/reference-link-checks.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/restore-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/source-inventory-summary.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/source-members.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/system-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/system-results.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/test-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/test-results/9edbe59d-59f3-403f-9235-9639c798e0a5/coverage.cobertura.xml",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/test-results/_08f8c1e13f30_2026-12-25_13_33_10/In/08f8c1e13f30/coverage.cobertura.xml",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/test-results/_08f8c1e13f30_2026-12-25_13_39_20/In/08f8c1e13f30/coverage.cobertura.xml",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/test-results/audit-results.trx",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/audit/test-results/ca4348ac-a0c7-4073-946f-1d9dad144680/coverage.cobertura.xml",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/build-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/clean-build-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/clean-console-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/clean-restore-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/clean-test-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/commit-history.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": [
+        "Codex",
+        "codex@openai.com"
+      ]
+    },
+    {
+      "file": "evidence/console-transcript.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/e2e-output/activity.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/e2e-output/library.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/e2e-output/report-1.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/e2e-output/report-2.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/e2e-results.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/environment.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/numbered-selection-transcript.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/test-output.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/test-results/clean-results.trx",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "evidence/test-results/results.trx",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "global.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "samples/activity.txt",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "samples/library.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "samples/report-1.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "samples/report-2.csv",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Algorithms/PlayerAlgorithms.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Application/Contracts.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Application/LibraryService.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Domain/Models.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/GameStats.Console.csproj",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Infrastructure/JsonLibraryRepository.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Infrastructure/TextActivityLogger.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Presentation/ConsoleApplication.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Presentation/ConsoleInput.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Presentation/ConsoleView.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Program.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/Reports/Reports.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "src/GameStats.Console/packages.lock.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "tests/GameStats.Tests/AuditRegressionTests.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "tests/GameStats.Tests/GameStats.Tests.csproj",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "tests/GameStats.Tests/LibraryTests.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "tests/GameStats.Tests/PresentationTests.cs",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "tests/GameStats.Tests/packages.lock.json",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "tools/README.md",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "tools/rebuild_documentation.py",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    },
+    {
+      "file": "tools/verify_console.py",
+      "inspection": "complete text/bytes read",
+      "identity_matches": []
+    }
+  ],
+  "git_history": [
+    "81db80b1ff39af64af43e498f872765d5ed863b6 Codex <codex@openai.com> | Codex <codex@openai.com>",
+    "b938fb716d7903a80403cae7f73d654b3f39b8f6 Project Development <development@localhost> | Project Development <development@localhost>",
+    "9cf381c42705e459afd25797f7abab63a10d385e Project Development <development@localhost> | Project Development <development@localhost>",
+    "7b7378243eafd6fbc4cd6d213fc5eaa988baad16 Project Development <development@localhost> | Project Development <development@localhost>",
+    "0ebdfe02d10f05539e8eff644d0a9a35b81d622d Project Development <development@localhost> | Project Development <development@localhost>",
+    "cce358f6c99d8dc9117f8e7344683a4adecb1d67 Project Development <development@localhost> | Project Development <development@localhost>"
+  ],
+  "local_identity": {
+    "name": "Kushal Subedi",
+    "email": "kushalsubedi527@gmail.com",
+    "author_and_committer_resolution": "PASS"
+  },
+  "original_head_preserved": "81db80b1ff39af64af43e498f872765d5ed863b6",
+  "new_commits_created": 0,
+  "source_project_test_files_unchanged": 16,
+  "remote": "",
+  "github_authentication": "NOT AUTHENTICATED",
+  "github_contributors_profile_workflows": "UNVERIFIED",
+  "local_workflow_files": [],
+  "changes": [
+    "Configured local Git identity for future genuine developer commits",
+    "Corrected handoff and metadata audit documentation",
+    "Restored portable transcript and bundle to the unchanged original Git history"
+  ],
+  "retained": [
+    "Historical author/committer records",
+    "Required dependency and build metadata",
+    "Genuine test results and rendering metadata",
+    "Licenses and technical references"
+  ],
+  "initial_export_mismatch": "Previous portable export used altered labels; now reconciled with original repository",
+  "complete_git_authorship_audit": {
+    "total_commits": 6,
+    "branches": [
+      "refs/heads/main 81db80b1ff39af64af43e498f872765d5ed863b6",
+      "refs/heads/usability-improvements 9cf381c42705e459afd25797f7abab63a10d385e"
+    ],
+    "tags": [],
+    "merge_commits": [],
+    "verified_misattributions": 0,
+    "corrected_commits": 0,
+    "author_committer_mismatches": 0,
+    "commits": [
+      {
+        "hash": "81db80b1ff39af64af43e498f872765d5ed863b6",
+        "parents": "b938fb716d7903a80403cae7f73d654b3f39b8f6",
+        "author_name": "Codex",
+        "author_email": "codex@openai.com",
+        "committer_name": "Codex",
+        "committer_email": "codex@openai.com",
+        "author_date": "2026-12-25T13:56:25+05:45",
+        "committer_date": "2026-12-25T13:56:25+05:45",
+        "message": "Document complete audit, verified UML and remaining submission evidence",
+        "changed_files": [
+          "M\tCHANGELOG.md",
+          "M\tOPEN-FIRST.txt",
+          "M\tREADME.md",
+          "M\tTest.cmd",
+          "A\tdocs/AUDIT-REPORT.md",
+          "M\tdocs/GameStats-Design-Document.docx",
+          "M\tdocs/GameStats-Design-Document.pdf",
+          "M\tdocs/agile-board.html",
+          "M\tdocs/backlog.csv",
+          "M\tdocs/debugging-reflection.md",
+          "A\tdocs/diagrams/activity.dot",
+          "A\tdocs/diagrams/activity.png",
+          "A\tdocs/diagrams/activity.svg",
+          "M\tdocs/diagrams/domain.dot",
+          "M\tdocs/diagrams/domain.png",
+          "M\tdocs/diagrams/domain.svg",
+          "A\tdocs/diagrams/presentation.dot",
+          "A\tdocs/diagrams/presentation.png",
+          "A\tdocs/diagrams/presentation.svg",
+          "M\tdocs/diagrams/record-gameplay-sequence.png",
+          "M\tdocs/diagrams/record-gameplay-sequence.svg",
+          "M\tdocs/diagrams/record-gameplay.puml",
+          "M\tdocs/diagrams/reports.dot",
+          "M\tdocs/diagrams/reports.png",
+          "M\tdocs/diagrams/reports.svg",
+          "M\tdocs/diagrams/services.dot",
+          "M\tdocs/diagrams/services.png",
+          "M\tdocs/diagrams/services.svg",
+          "A\tdocs/diagrams/use-case.dot",
+          "A\tdocs/diagrams/use-case.png",
+          "A\tdocs/diagrams/use-case.svg",
+          "M\tdocs/evidence-checklist.md",
+          "M\tdocs/github-and-agile.md",
+          "M\tdocs/package-verification.md",
+          "M\tdocs/requirements.csv",
+          "M\tdocs/screencast-script.md",
+          "M\tdocs/source-register.csv",
+          "M\tdocs/verification-results.md",
+          "A\tevidence/audit/artifact-validation.json",
+          "A\tevidence/audit/audit-summary.json",
+          "A\tevidence/audit/baseline-artifact-checks.json",
+          "A\tevidence/audit/baseline-build.txt",
+          "A\tevidence/audit/baseline-restore.txt",
+          "A\tevidence/audit/before-fix-reproductions.json",
+          "A\tevidence/audit/board-progress.json",
+          "A\tevidence/audit/build-output.txt",
+          "A\tevidence/audit/clean-output.txt",
+          "A\tevidence/audit/coverage-summary.json",
+          "A\tevidence/audit/coverage.cobertura.xml",
+          "A\tevidence/audit/dependency-audit.json",
+          "A\tevidence/audit/fresh-build-output.txt",
+          "A\tevidence/audit/fresh-extraction.json",
+          "A\tevidence/audit/fresh-restore-output.txt",
+          "A\tevidence/audit/fresh-system-output.txt",
+          "A\tevidence/audit/fresh-test-output.txt",
+          "A\tevidence/audit/fresh-test-results/final-extraction.trx",
+          "A\tevidence/audit/inventory-before.csv",
+          "A\tevidence/audit/provided-visual-studio-start.webp",
+          "A\tevidence/audit/reference-link-checks.json",
+          "A\tevidence/audit/restore-output.txt",
+          "A\tevidence/audit/source-inventory-summary.json",
+          "A\tevidence/audit/source-members.csv",
+          "A\tevidence/audit/system-output.txt",
+          "A\tevidence/audit/system-results.json",
+          "A\tevidence/audit/test-output.txt",
+          "A\tevidence/audit/test-results/9edbe59d-59f3-403f-9235-9639c798e0a5/coverage.cobertura.xml",
+          "A\tevidence/audit/test-results/_08f8c1e13f30_2026-12-25_13_33_10/In/08f8c1e13f30/coverage.cobertura.xml",
+          "A\tevidence/audit/test-results/_08f8c1e13f30_2026-12-25_13_39_20/In/08f8c1e13f30/coverage.cobertura.xml",
+          "A\tevidence/audit/test-results/audit-results.trx",
+          "A\tevidence/audit/test-results/ca4348ac-a0c7-4073-946f-1d9dad144680/coverage.cobertura.xml",
+          "M\tevidence/commit-history.txt",
+          "M\tevidence/console-transcript.txt",
+          "M\tevidence/e2e-output/activity.txt",
+          "M\tevidence/e2e-output/library.json",
+          "M\tevidence/e2e-output/report-1.csv",
+          "M\tevidence/e2e-output/report-2.csv",
+          "M\tevidence/e2e-results.txt",
+          "A\ttools/README.md",
+          "A\ttools/rebuild_documentation.py"
+        ],
+        "author_committer_match": true,
+        "assessment": "Retain: this session records the assistant creating and committing these audit/documentation changes; no evidence of student-authored misattribution.",
+        "corrected_hash": "81db80b1ff39af64af43e498f872765d5ed863b6",
+        "correction": "NONE"
+      },
+      {
+        "hash": "b938fb716d7903a80403cae7f73d654b3f39b8f6",
+        "parents": "9cf381c42705e459afd25797f7abab63a10d385e",
+        "author_name": "Project Development",
+        "author_email": "development@localhost",
+        "committer_name": "Project Development",
+        "committer_email": "development@localhost",
+        "author_date": "2026-12-25T13:49:48+05:45",
+        "committer_date": "2026-12-25T13:49:48+05:45",
+        "message": "Fix input and persistence gaps; add safe deletion and 97-case regression coverage",
+        "changed_files": [
+          "M\tsrc/GameStats.Console/Application/Contracts.cs",
+          "M\tsrc/GameStats.Console/Application/LibraryService.cs",
+          "M\tsrc/GameStats.Console/Domain/Models.cs",
+          "M\tsrc/GameStats.Console/Infrastructure/JsonLibraryRepository.cs",
+          "M\tsrc/GameStats.Console/Infrastructure/TextActivityLogger.cs",
+          "M\tsrc/GameStats.Console/Presentation/ConsoleApplication.cs",
+          "M\tsrc/GameStats.Console/Program.cs",
+          "M\tsrc/GameStats.Console/Reports/Reports.cs",
+          "A\ttests/GameStats.Tests/AuditRegressionTests.cs",
+          "M\ttests/GameStats.Tests/GameStats.Tests.csproj",
+          "M\ttests/GameStats.Tests/LibraryTests.cs",
+          "M\ttests/GameStats.Tests/PresentationTests.cs",
+          "M\ttests/GameStats.Tests/packages.lock.json",
+          "M\ttools/verify_console.py"
+        ],
+        "author_committer_match": true,
+        "assessment": "Retain: assistant implemented and committed these robustness fixes and regression tests in this session.",
+        "corrected_hash": "b938fb716d7903a80403cae7f73d654b3f39b8f6",
+        "correction": "NONE"
+      },
+      {
+        "hash": "9cf381c42705e459afd25797f7abab63a10d385e",
+        "parents": "7b7378243eafd6fbc4cd6d213fc5eaa988baad16",
+        "author_name": "Project Development",
+        "author_email": "development@localhost",
+        "committer_name": "Project Development",
+        "committer_email": "development@localhost",
+        "author_date": "2026-12-25T01:58:24+05:45",
+        "committer_date": "2026-12-25T01:58:24+05:45",
+        "message": "Improve console navigation, numbered selections and Windows launchers; verify 63 tests",
+        "changed_files": [
+          "A\tCHANGELOG.md",
+          "M\tOPEN-FIRST.txt",
+          "M\tREADME.md",
+          "A\tRun-Demo.cmd",
+          "A\tRun.cmd",
+          "A\tTest.cmd",
+          "M\tdocs/GameStats-Design-Document.docx",
+          "M\tdocs/GameStats-Design-Document.pdf",
+          "M\tdocs/package-verification.md",
+          "M\tdocs/requirements.csv",
+          "M\tdocs/screencast-script.md",
+          "M\tdocs/verification-results.md",
+          "M\tevidence/build-output.txt",
+          "M\tevidence/clean-build-output.txt",
+          "A\tevidence/clean-console-output.txt",
+          "M\tevidence/clean-restore-output.txt",
+          "M\tevidence/clean-test-output.txt",
+          "A\tevidence/commit-history.txt",
+          "M\tevidence/console-transcript.txt",
+          "M\tevidence/e2e-output/activity.txt",
+          "M\tevidence/e2e-output/library.json",
+          "M\tevidence/e2e-output/report-1.csv",
+          "M\tevidence/e2e-output/report-2.csv",
+          "A\tevidence/numbered-selection-transcript.txt",
+          "M\tevidence/test-output.txt",
+          "M\tevidence/test-results/clean-results.trx",
+          "M\tevidence/test-results/results.trx",
+          "M\tsrc/GameStats.Console/Presentation/ConsoleApplication.cs",
+          "A\tsrc/GameStats.Console/Presentation/ConsoleInput.cs",
+          "A\tsrc/GameStats.Console/Presentation/ConsoleView.cs",
+          "A\ttests/GameStats.Tests/PresentationTests.cs"
+        ],
+        "author_committer_match": true,
+        "assessment": "Retain: original development identity recorded. Repository objects/reflogs do not independently establish personal authorship by Kushal Subedi; no verified correction.",
+        "corrected_hash": "9cf381c42705e459afd25797f7abab63a10d385e",
+        "correction": "NONE"
+      },
+      {
+        "hash": "7b7378243eafd6fbc4cd6d213fc5eaa988baad16",
+        "parents": "0ebdfe02d10f05539e8eff644d0a9a35b81d622d",
+        "author_name": "Project Development",
+        "author_email": "development@localhost",
+        "committer_name": "Project Development",
+        "committer_email": "development@localhost",
+        "author_date": "2026-12-25T01:49:13+05:45",
+        "committer_date": "2026-12-25T01:49:13+05:45",
+        "message": "Document design, verification, evidence backlog and recording workflow",
+        "changed_files": [
+          "M\t.gitignore",
+          "A\tOPEN-FIRST.txt",
+          "A\tREADME.md",
+          "A\tdocs/GameStats-Design-Document.docx",
+          "A\tdocs/GameStats-Design-Document.pdf",
+          "A\tdocs/agile-board.html",
+          "A\tdocs/backlog.csv",
+          "A\tdocs/debugging-reflection.md",
+          "A\tdocs/diagrams/domain.dot",
+          "A\tdocs/diagrams/domain.png",
+          "A\tdocs/diagrams/domain.svg",
+          "A\tdocs/diagrams/record-gameplay-sequence.png",
+          "A\tdocs/diagrams/record-gameplay-sequence.svg",
+          "A\tdocs/diagrams/record-gameplay.puml",
+          "A\tdocs/diagrams/reports.dot",
+          "A\tdocs/diagrams/reports.png",
+          "A\tdocs/diagrams/reports.svg",
+          "A\tdocs/diagrams/services.dot",
+          "A\tdocs/diagrams/services.png",
+          "A\tdocs/diagrams/services.svg",
+          "A\tdocs/evidence-checklist.md",
+          "A\tdocs/github-and-agile.md",
+          "A\tdocs/package-verification.md",
+          "A\tdocs/requirements.csv",
+          "A\tdocs/risk-register.csv",
+          "A\tdocs/roadmap.csv",
+          "A\tdocs/screencast-script.md",
+          "A\tdocs/source-register.csv",
+          "A\tdocs/submission-checklist.md",
+          "A\tdocs/verification-results.md",
+          "A\tevidence/build-output.txt",
+          "A\tevidence/clean-build-output.txt",
+          "A\tevidence/clean-restore-output.txt",
+          "A\tevidence/clean-test-output.txt",
+          "A\tevidence/console-transcript.txt",
+          "A\tevidence/e2e-output/activity.txt",
+          "A\tevidence/e2e-output/library.json",
+          "A\tevidence/e2e-output/report-1.csv",
+          "A\tevidence/e2e-output/report-2.csv",
+          "A\tevidence/e2e-results.txt",
+          "A\tevidence/environment.txt",
+          "A\tevidence/test-output.txt",
+          "A\tevidence/test-results/clean-results.trx",
+          "A\tevidence/test-results/results.trx",
+          "A\tsamples/activity.txt",
+          "A\tsamples/library.json",
+          "A\tsamples/report-1.csv",
+          "A\tsamples/report-2.csv",
+          "M\ttools/verify_console.py"
+        ],
+        "author_committer_match": true,
+        "assessment": "Retain: original development identity recorded. Repository objects/reflogs do not independently establish personal authorship by Kushal Subedi; no verified correction.",
+        "corrected_hash": "7b7378243eafd6fbc4cd6d213fc5eaa988baad16",
+        "correction": "NONE"
+      },
+      {
+        "hash": "0ebdfe02d10f05539e8eff644d0a9a35b81d622d",
+        "parents": "cce358f6c99d8dc9117f8e7344683a4adecb1d67",
+        "author_name": "Project Development",
+        "author_email": "development@localhost",
+        "committer_name": "Project Development",
+        "committer_email": "development@localhost",
+        "author_date": "2026-12-25T01:43:53+05:45",
+        "committer_date": "2026-12-25T01:43:53+05:45",
+        "message": "Add 42 test cases and handle malformed JSON at application boundaries",
+        "changed_files": [
+          "A\tglobal.json",
+          "M\tsrc/GameStats.Console/Presentation/ConsoleApplication.cs",
+          "M\tsrc/GameStats.Console/Program.cs",
+          "A\tsrc/GameStats.Console/packages.lock.json",
+          "A\ttests/GameStats.Tests/GameStats.Tests.csproj",
+          "A\ttests/GameStats.Tests/LibraryTests.cs",
+          "A\ttests/GameStats.Tests/packages.lock.json",
+          "A\ttools/verify_console.py"
+        ],
+        "author_committer_match": true,
+        "assessment": "Retain: original development identity recorded. Repository objects/reflogs do not independently establish personal authorship by Kushal Subedi; no verified correction.",
+        "corrected_hash": "0ebdfe02d10f05539e8eff644d0a9a35b81d622d",
+        "correction": "NONE"
+      },
+      {
+        "hash": "cce358f6c99d8dc9117f8e7344683a4adecb1d67",
+        "parents": "",
+        "author_name": "Project Development",
+        "author_email": "development@localhost",
+        "committer_name": "Project Development",
+        "committer_email": "development@localhost",
+        "author_date": "2026-12-25T01:38:15+05:45",
+        "committer_date": "2026-12-25T01:38:15+05:45",
+        "message": "Implement validated library domain, persistence and console workflows",
+        "changed_files": [
+          "A\t.gitignore",
+          "A\tGameStatsManager.sln",
+          "A\tsrc/GameStats.Console/Algorithms/PlayerAlgorithms.cs",
+          "A\tsrc/GameStats.Console/Application/Contracts.cs",
+          "A\tsrc/GameStats.Console/Application/LibraryService.cs",
+          "A\tsrc/GameStats.Console/Domain/Models.cs",
+          "A\tsrc/GameStats.Console/GameStats.Console.csproj",
+          "A\tsrc/GameStats.Console/Infrastructure/JsonLibraryRepository.cs",
+          "A\tsrc/GameStats.Console/Infrastructure/TextActivityLogger.cs",
+          "A\tsrc/GameStats.Console/Presentation/ConsoleApplication.cs",
+          "A\tsrc/GameStats.Console/Program.cs",
+          "A\tsrc/GameStats.Console/Reports/Reports.cs"
+        ],
+        "author_committer_match": true,
+        "assessment": "Retain: original development identity recorded. Repository objects/reflogs do not independently establish personal authorship by Kushal Subedi; no verified correction.",
+        "corrected_hash": "cce358f6c99d8dc9117f8e7344683a4adecb1d67",
+        "correction": "NONE"
+      }
+    ],
+    "checks": {
+      "strict_fsck": "PASS",
+      "bundle_unbundle_pack_verification": "PASS",
+      "transcript_matches_git_log": true
+    },
+    "backup": "No rewrite performed. Existing development-history.bundle preserves all branch heads and original reachable history; not a backup of uncommitted workspace files.",
+    "github": "UNVERIFIED: no remote and gh not authenticated",
+    "rewrites_and_force_pushes": 0
+  },
+  "final_identity_standardization": {
+    "files_inspected_from_latest_zip": 123,
+    "file_by_file_report": "docs/identity-correction-report.csv",
+    "legitimate_correction": "Removed unnecessary repeated provider name/email in docs/AUDIT-REPORT.md; kept reference to true Git evidence",
+    "verified_incorrect_author_records": 0,
+    "git_commits_changed": 0,
+    "original_and_corrected_hashes": "All unchanged; complete per-commit mapping retained above",
+    "word_pdf": [
+      {
+        "file": "docs/GameStats-Design-Document.docx",
+        "check": "DOCX ZIP/XML and paragraph/table parsing PASS",
+        "unchanged": true
+      },
+      {
+        "file": "docs/GameStats-Design-Document.pdf",
+        "check": "19 PDF pages opened and rendered PASS",
+        "unchanged": true
+      }
+    ],
+    "bundle_unchanged": true,
+    "backup": "Bundle not modified, so no new pre-rewrite backup needed; original bundle remains intact. Prior ZIP revision remains saved.",
+    "source_tools_project_hashes_unchanged": 20,
+    "tests": "Not rerun; no application/test/build/tool changes",
+    "github": "Unverified: no remote/authentication",
+    "remaining": "No verified misattribution awaiting correction. Genuine historical identities retained; hosted account association still needs access."
+  }
+}

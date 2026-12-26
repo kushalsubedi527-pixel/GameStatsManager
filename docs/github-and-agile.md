@@ -1,6 +1,6 @@
 # GitHub and Agile handoff
 
-Local Git commits record actual work in this session with the neutral identity `Project Development <development@localhost>`. They do not claim to have been made by the student. No remote repository or public release was created.
+Local Git commits retain their recorded author and committer identities. Five commits use the existing development identity; one has a tool-specific historical identity. None is reassigned to the student. No remote repository or public release was created.
 
 The ZIP contains `development-history.bundle`, a portable copy of the actual local commit history. To preserve it, install Git, open a terminal beside the extracted folder and execute:
 
@@ -31,3 +31,24 @@ For each subsequent change: make one coherent change, run relevant checks, updat
 Definition of Done: implemented, relevant checks passed, documentation matches, evidence captured where required and meaningful commit recorded. Assessment-wide Done additionally requires the debugger evidence, MP4 and declaration.
 
 Audit status: no remote is configured and gh is not signed in. The user explicitly deferred repository details. Local history and bundle were inspected; no remote file match or hosted screenshots are claimed.
+
+## Developer identity and metadata audit
+
+The existing workspace repository is configured locally for future commits genuinely authored by Kushal Subedi:
+
+```sh
+git config --local user.name "Kushal Subedi"
+git config --local user.email "kushalsubedi527@gmail.com"
+git config --local --get user.name
+git config --local --get user.email
+```
+
+Run these commands inside your cloned repository too. Local configuration is held in .git/config and is not transferred by a source ZIP or Git bundle. Configuration alone does not change historical authorship, prove authorship or authenticate a GitHub account. No new commit was created under the student's identity during this audit.
+
+Git stores author, committer, email, timestamp and message in each commit. GitHub displays and links these records to accounts using commit email association; profile email settings and contributor graphs are managed by GitHub. This audit cannot verify the association of the supplied email without the account/repository details. Check the email in GitHub account settings and actual commits after publishing.
+
+The previous portable export had altered author labels. This audit restores the original local records in the transcript and bundle so both agree with the existing repository. Historical tool attribution is retained rather than reassigned. No additional history rewrite, force push, dependency removal or workflow change was performed. No repository workflow files or automated workflow contributions were found locally; hosted activity remains unverified.
+
+References (accessed 25 December 2026):
+- https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-a-projects-contributors
+- https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/troubleshooting-missing-contributions
