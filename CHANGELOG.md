@@ -1,3 +1,10 @@
+# Documentation update, 27 December 2026
+
+- Select the personal repository and existing board for submission after instructor clarification.
+- Add independently reviewed Windows diagnostic summary and sanitized build/test extracts; status remains STILL BLOCKED.
+- Update report interpretation, README, links, guides and issue acceptance criteria without changing application/test source or historical commits.
+- Public repository/board access remains pending browser verification; no MP4, declaration or Canvas upload is claimed.
+
 # Improvements in version 1.1
 
 - Numbered player, game and gameplay selections remove the need to copy GUIDs for ordinary actions. Full-ID selections and immutable IDs remain supported.

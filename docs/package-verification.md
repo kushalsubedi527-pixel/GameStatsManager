@@ -1,3 +1,5 @@
+> Historical record. Use README.md, the current design report and evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md for the latest submission/execution status. This dated record is retained for provenance.
+
 # Fresh-extraction verification
 
 Date: 25 December 2026 (Asia/Kathmandu).

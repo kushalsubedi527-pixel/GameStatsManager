@@ -1,21 +1,17 @@
-GameStats Manager
+GameStats Manager, CET2007 Scenario 1
 
-1. Extract the complete ZIP to a writable folder.
-   For a quick sample run, double-click Run-Demo.cmd.
-   Run.cmd starts normal data; Test.cmd runs the tests.
-2. Open GameStatsManager.sln in Visual Studio 2026.
-3. Allow NuGet package restore. Install .NET 10 components if prompted.
-4. Set GameStats.Console as the startup project.
-5. Press Ctrl+F5.
-6. Test > Test Explorer > Run All Tests.
+Selected submission repository:
+https://github.com/kushalsubedi527-pixel/GameStatsManager
+Project board:
+https://github.com/users/kushalsubedi527-pixel/projects/2
 
-README.md contains complete instructions, command-line alternatives and data paths.
-The application prints where it stores library.json, activity.txt and CSV reports.
-Sample data is separate. Never overwrite live data with sample files.
+1. Read README.md and SUBMISSION-LINKS.md.
+2. Open docs/GameStats-Design-Report.pdf; editable DOCX is beside it.
+3. Current UML: docs/diagrams/current-drawio or GameStats-UML-Diagrams.zip.
+4. Open GameStatsManager.sln in Visual Studio with a compatible .NET 10 SDK, in an authorized execution environment.
+5. Read evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md before attempting laptop tests/startup. The recorded 27 December build passed, but tests and EXE startup remain blocked by Application Control.
+6. Follow docs/submission-checklist.md. Public repository/board verification, actual MP4, official declaration and Canvas upload are not complete merely because the source/report exist.
 
-Verified on Linux: Release build, 97 passing test cases and 19 process-level checks.
-Measured production coverage: 93.13% lines, 85.71% branches.
-See docs/AUDIT-REPORT.md for the complete 46-checkpoint audit.
-Still required for the assessment: target Windows verification, genuine Visual Studio/GitHub/Agile screenshots, final report details, actual MP4 and official declaration.
+Run.cmd uses normal data; Run-Demo.cmd uses separate sample data; Run-Recording-Demo.cmd creates a fresh empty recording folder each launch. None is a workaround for security policy. Never overwrite live data with samples.
 
-The Word and PDF are drafts awaiting required evidence, not final submissions.
+Archived Linux results: 97 passing cases, 19 process checks; line/branch coverage 93.13%/85.71%. These are distinct from current Windows results.

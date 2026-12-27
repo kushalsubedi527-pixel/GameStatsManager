@@ -1,3 +1,5 @@
+> Historical record. Use README.md, the current design report and evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md for the latest submission/execution status. This dated record is retained for provenance.
+
 # GameStats Manager final project audit
 
 Audit date: 25 December 2026. Scope: existing CET2007 Scenario 1 solution, every source/configuration/document/data/diagram/test/evidence file, actual local Git history and available execution checks. The original assignment brief and later audit instructions were reconciled rather than treated as interchangeable requirements.

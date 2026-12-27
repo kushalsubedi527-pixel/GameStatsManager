@@ -1,54 +1,36 @@
-# GitHub and Agile handoff
+# GitHub and current submission tracking
 
-Local Git commits retain their recorded author and committer identities. Five commits use the existing development identity; one has a tool-specific historical identity. None is reassigned to the student. No remote repository or public release was created.
+## Selected account and links
 
-The ZIP contains `development-history.bundle`, a portable copy of the actual local commit history. To preserve it, install Git, open a terminal beside the extracted folder and execute:
+The instructor clarified on 27 December 2026 that either personal or college accounts are acceptable, but the assignment repository must be public and the GitHub project link included at submission.
 
-```sh
-git clone GameStatsManager/development-history.bundle GameStatsManager-Git
-```
+Selected repository: https://github.com/kushalsubedi527-pixel/GameStatsManager
 
-Open the solution inside the cloned folder. Configure your own Git identity for future commits; do not rewrite earlier author information. Create an empty private GitHub repository named `cet2007-gamestats-manager` without a README or license. From the cloned folder, replace YOUR-USERNAME with the actual account:
+Project board: https://github.com/users/kushalsubedi527-pixel/projects/2
 
-```sh
-git remote remove origin
-```
+The personal repository retains the original development/integration history and existing issue board. The college repository kit25cksl-cyber/GameStatsManager is a secondary import and is not the selected submission link. Its initial/import commits are not represented as original student development; an exact verified archive preserves the original eight-commit snapshot there.
 
-```sh
-git remote add origin https://github.com/YOUR-USERNAME/cet2007-gamestats-manager.git
-```
+Public repository and project-board access remain pending final browser verification in this revision. A signed-in owner view is not sufficient. The browser sign-in step requires the user's supported sign-in method; repository-content access through the connector does not imply browser settings access.
 
-```sh
-git push -u origin main
-```
+## Current evidence and task states
 
-The first command removes the local bundle path remote created by clone. Authenticate through GitHub's supported sign-in flow. Do not put credentials in project files.
+G1-G5 under evidence/github-current are genuine earlier captures. They show the private repository, seven commits through 36ee28a, README and the board at Todo 2 / In Progress 1 / Done 0. Those values are dated capture facts, not current counts. Commit 94cd412 subsequently published the revised academic report/UML. New documentation commits preserve the earlier objects; no backdating or authorship rewrite is performed.
 
-On GitHub, open your profile > Projects > New project > Board. Use Todo, In Progress and Done. Create issues using `backlog.csv`, with acceptance criteria from that file. Use the true present state and capture actual changes. GitHub Projects is an optional hosted board; the brief also permits a simple similar board. The supplied local HTML/CSV board records actual current work. `backlog.csv` and `agile-board.html` are not proof of hosted activity. Screenshots of actual progress are still required.
+- Issue #1 covers the report, identity, repository/board links, captions/references and PDF review.
+- Issue #2 remains open until an actual MP4 is recorded and reviewed, not merely scripted.
+- Issue #3 tracks final packaging, public-access verification, declaration and Canvas upload.
+- Issue #4 tracks the unresolved Windows execution block and requires real successful execution evidence to close.
 
-For each subsequent change: make one coherent change, run relevant checks, update documentation/evidence, commit a meaningful description and move the matching issue only when its acceptance criteria are met. Capture repository commits, README and real board progress.
+Update board columns only to reflect actual issue acceptance. Linking a newly created issue to the board and checking its visibility requires the board UI; creating a repository issue alone does not prove that it has been added to the project.
 
-Definition of Done: implemented, relevant checks passed, documentation matches, evidence captured where required and meaningful commit recorded. Assessment-wide Done additionally requires the debugger evidence, MP4 and declaration.
+## Runtime evidence
 
-Audit status: no remote is configured and gh is not signed in. The user explicitly deferred repository details. Local history and bundle were inspected; no remote file match or hosted screenshots are claimed.
+The 27 December Windows investigation records a successful build but blocked test discovery and blocked EXE startup. No current Windows test pass is claimed. See evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md. Archived Linux counters remain separate. No security policy was changed by this repository documentation update.
 
-## Developer identity and metadata audit
+## Historical records
 
-The existing workspace repository is configured locally for future commits genuinely authored by Kushal Subedi:
+The original development-history.bundle and commit transcript are historical snapshots. Older audit/planning files state their own dates and should not be read as current hosting or Windows execution status. Keep recorded author, committer, date and message intact. Use meaningful new commits for actual changes, not artificial history.
 
-```sh
-git config --local user.name "Kushal Subedi"
-git config --local user.email "kushalsubedi527@gmail.com"
-git config --local --get user.name
-git config --local --get user.email
-```
+## Completion criteria
 
-Run these commands inside your cloned repository too. Local configuration is held in .git/config and is not transferred by a source ZIP or Git bundle. Configuration alone does not change historical authorship, prove authorship or authenticate a GitHub account. No new commit was created under the student's identity during this audit.
-
-Git stores author, committer, email, timestamp and message in each commit. GitHub displays and links these records to accounts using commit email association; profile email settings and contributor graphs are managed by GitHub. This audit cannot verify the association of the supplied email without the account/repository details. Check the email in GitHub account settings and actual commits after publishing.
-
-The previous portable export had altered author labels. This audit restores the original local records in the transcript and bundle so both agree with the existing repository. Historical tool attribution is retained rather than reassigned. No additional history rewrite, force push, dependency removal or workflow change was performed. No repository workflow files or automated workflow contributions were found locally; hosted activity remains unverified.
-
-References (accessed 25 December 2026):
-- https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-a-projects-contributors
-- https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/troubleshooting-missing-contributions
+Repository preparation requires complete source/test projects, samples, current report/UML and working links. GitHub publication additionally requires actual public-access verification of the selected repository and the required project link. Assessment completion still requires the real MP4, official declaration and Canvas receipt. No marks or acceptance are guaranteed by a passing archive check.

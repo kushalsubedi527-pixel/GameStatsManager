@@ -1,0 +1,7 @@
+Test run for <PROJECT_ROOT>\tests\GameStats.Tests\bin\Debug\net10.0\GameStats.Tests.dll (.NETCoreApp,Version=v10.0)
+Logging Vstest Diagnostics in file: <PROJECT_ROOT>\evidence\20261227-080749642\test-platform.diag.log
+A total of 1 test files matched the specified pattern.
+[MSTest][Discovery][<PROJECT_ROOT>\tests\GameStats.Tests\bin\Debug\net10.0\GameStats.Tests.dll] Failed to discover tests from assembly <PROJECT_ROOT>\tests\GameStats.Tests\bin\Debug\net10.0\GameStats.Tests.dll. Reason:Could not load file or assembly '<PROJECT_ROOT>\tests\GameStats.Tests\bin\Debug\net10.0\GameStats.Tests.dll'. An Application Control policy has blocked this file. (0x800711C7)
+No test is available in <PROJECT_ROOT>\tests\GameStats.Tests\bin\Debug\net10.0\GameStats.Tests.dll. Make sure that test discoverer & executors are registered and platform & framework version settings are appropriate and try again.
+Results File: <PROJECT_ROOT>\evidence\20261227-080749642\trx\baseline.trx
+

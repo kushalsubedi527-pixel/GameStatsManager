@@ -1,12 +1,23 @@
 # GameStats Manager
 
-Current report: [design report PDF](docs/GameStats-Design-Report.pdf) and [editable DOCX](docs/GameStats-Design-Report.docx). Current UML sources/exports: [draw.io folder](docs/diagrams/current-drawio). Read [current package status](evidence/windows-current/CURRENT-STATUS.md).
+CET2007 Scenario 1: Game Library & Player Stats Manager. This C# console application manages players, games and gameplay records; searches by stable ID or exact username; ranks activity and per-game scores; persists JSON, writes TXT activity logs and exports CSV reports.
 
-Repository: https://github.com/kushalsubedi527-pixel/GameStatsManager
+## Submission links
 
-Project board: https://github.com/users/kushalsubedi527-pixel/projects/2
+- Selected submission repository: https://github.com/kushalsubedi527-pixel/GameStatsManager
+- GitHub project board: https://github.com/users/kushalsubedi527-pixel/projects/2
+- [Design report PDF](docs/GameStats-Design-Report.pdf) and [editable report](docs/GameStats-Design-Report.docx)
+- [Editable draw.io UML and PNG/SVG exports](docs/diagrams/current-drawio)
+- [Current Windows verification](evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md)
+- [Remaining submission checklist](docs/submission-checklist.md)
 
-CET2007 Scenario 1: Game Library & Player Stats Manager. This console application manages players, a minimal game catalogue and gameplay statistics. It searches by immutable player ID or exact username, ranks real records, saves JSON, logs changes to TXT and exports CSV reports.
+The module clarification on 27 December permits either personal or college GitHub accounts and requires a public repository plus the project link at submission. This personal repository is selected because it retains the original development/integration history and existing board. Public repository and board access are still pending final browser verification; do not assume anonymous access from a signed-in owner view. The college repository is a secondary copy, not the selected submission link.
+
+## Verification status
+
+On 27 December 2026 the supplied Windows build succeeded with **0 warnings and 0 errors**. Application Control then blocked test discovery for GameStats.Tests.dll (0x800711C7); TRX records **zero executed tests**, despite command exit 0. A disposable GameStats.Console.exe startup was also blocked, exit 1. Status is **STILL BLOCKED**, not a current Windows pass. See the linked verified summary.
+
+Archived Debian Linux evidence separately records **97 passing MSTest cases**, **19 process checks**, **93.13% line coverage** and **85.71% branch coverage**. Those runs were not repeated during this documentation revision. Earlier Windows manual captures remain historical evidence.
 
 ## Open in Visual Studio 2026
 
@@ -88,7 +99,7 @@ TXT log timestamps are UTC ISO 8601. Log entries include affected IDs, values an
 
 ## Audit verification
 
-The final audit covers 46 traceability checkpoints. The archived Linux automated results are 97 passing MSTest cases and 19 passing process-level system checks. These are not a current Windows test pass; Application Control blocked discovery on the supplied Windows machine (0x800711C7, zero executed tests). Measured coverage is 93.13% of lines and 85.71% of branches in the production assembly. The entry point is tested by separate processes and has no in-process coverage hits. These figures are measurements, not proof that every environment or hardware failure is covered.
+The archived audit covers 46 traceability checkpoints. The archived Linux automated results are 97 passing MSTest cases and 19 passing process-level system checks. These are not a current Windows test pass; Application Control blocked discovery on the supplied Windows machine (0x800711C7, zero executed tests). Measured coverage is 93.13% of lines and 85.71% of branches in the production assembly. The entry point is tested by separate processes and has no in-process coverage hits. These figures are measurements, not proof that every environment or hardware failure is covered.
 
 Read `docs/AUDIT-REPORT.md` and `evidence/audit/audit-summary.json`. Current TRX, coverage XML and process-level results are under `evidence/audit/`. Earlier files outside that folder record earlier development runs and may have lower test counts.
 

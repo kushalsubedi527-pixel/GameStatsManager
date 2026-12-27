@@ -1,3 +1,5 @@
+> Historical record. Use README.md, the current design report and evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md for the latest submission/execution status. This dated record is retained for provenance.
+
 # Final verification results
 
 Date: 25 December 2026. Environment: Debian 13 Linux x64, .NET SDK 10.0.405, runtime 10.0.16. Test dependencies are pinned and locked. Production code has no external package dependency.

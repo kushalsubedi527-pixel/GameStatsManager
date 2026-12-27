@@ -1,0 +1,30 @@
+{
+  "platform": "Windows",
+  "sdk": "10.0.401",
+  "date": "2026-12-27",
+  "build": {
+    "succeeded": true,
+    "warnings": 0,
+    "errors": 0
+  },
+  "tests": {
+    "discovery": "blocked",
+    "error": "0x800711C7",
+    "total": 0,
+    "executed": 0,
+    "passed": 0,
+    "failed": 0,
+    "command_exit_code": 0
+  },
+  "startup": {
+    "executable": "GameStats.Console.exe",
+    "data": "disposable directory",
+    "blocked_before_application_code": true,
+    "exit_code": 1
+  },
+  "overall_status": "STILL BLOCKED",
+  "policy_name": "VerifiedAndReputableDesktop",
+  "policy_guid": "{0283ac0f-fff1-49ae-ada1-8a933130cad6}",
+  "policy_id": "27555.1000.240208",
+  "source_archive_sha256": "916d20080034caa14143e4541a3ba5b845f1d514cebd5dcba7d9f716a4e7c2cb"
+}

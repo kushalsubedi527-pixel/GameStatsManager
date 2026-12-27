@@ -1,22 +1,21 @@
 # Current submission checklist
 
-## Prepared in this package
+## Prepared
 
-- [x] Final report PDF and editable DOCX, including the supplied student identity.
-- [x] Eight current UML diagrams, editable draw.io, PNG and SVG.
-- [x] Genuine Windows and GitHub screenshots with evidence status.
-- [x] Full Visual Studio solution, both projects, source and locked test packages.
-- [x] Demonstration JSON, TXT log and CSV files in samples/.
-- [x] Archive integrity, report embedding and source-preservation checks.
-- [x] Numbered recording guide, fresh recording launcher and GitHub update instructions.
+- [x] Select personal GitHub account as the main submission repository.
+- [x] Preserve genuine source, tests, samples and existing commit history.
+- [x] Include report PDF/DOCX and editable draw.io, PNG/SVG UML.
+- [x] Include repository and project-board links.
+- [x] Review 27 December Windows diagnostic evidence and state STILL BLOCKED honestly.
+- [x] Keep archived Linux results separate from current Windows results.
 
-## Required before final submission
+## Remaining actions
 
-- [ ] Record and review a genuine MP4 under ten minutes, with readable display and audible narration.
-- [x] Publish current documentation in the GitHub commit containing this checklist.
-- [ ] Verify assessor access to the private repository and project board.
-- [ ] Resolve Windows tests through an authorized environment or retain and clearly show the blocked result. Archived Linux results remain distinct.
+- [ ] Make the selected repository public and verify it without signing in.
+- [ ] Verify project-board public access and current task states.
+- [ ] Obtain an approved execution environment for the required tests and screencast.
+- [ ] Record and review an actual MP4 no longer than ten minutes.
 - [ ] Complete the official Canvas academic declaration truthfully.
-- [ ] Confirm actual Canvas deadline, accepted files and upload requirements; upload and check receipt.
+- [ ] Confirm the actual deadline and upload the requested files; retain the receipt.
 
-No Canvas upload, official declaration, new runtime test or completed video is claimed by this package.
+A private owner view, build success, zero-test exit 0 or a recording plan does not complete the corresponding requirement.

@@ -1,3 +1,5 @@
+> Current prerequisite: on 27 December the laptop blocked test discovery and EXE startup. Use an institution-approved execution environment or a supported resolution before recording. This guide is not evidence of a completed MP4 or a policy workaround.
+
 # Screencast recording guide, target 9 minutes 30 seconds
 
 This is a preparation guide, not a recorded demonstration. Narrate only what is actually visible. The final MP4 must be no longer than ten minutes. Practise once before recording. Increase console font size and keep microphone audio clear. Do not expose passwords, codes, unrelated messages or personal files.
