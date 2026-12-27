@@ -1,3 +1,0 @@
-  Determining projects to restore...
-  Restored /tmp/gamestats-final-a3s0zobt/GameStatsManager/tests/GameStats.Tests/GameStats.Tests.csproj (in 1.3 sec).
-  Restored /tmp/gamestats-final-a3s0zobt/GameStatsManager/src/GameStats.Console/GameStats.Console.csproj (in 6 ms).

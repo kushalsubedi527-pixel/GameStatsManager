@@ -1,3 +1,0 @@
-  Determining projects to restore...
-  Restored /workspace/scratch/9fd225125dab/GameStatsManager/src/GameStats.Console/GameStats.Console.csproj (in 461 ms).
-  Restored /workspace/scratch/9fd225125dab/GameStatsManager/tests/GameStats.Tests/GameStats.Tests.csproj (in 28.67 sec).

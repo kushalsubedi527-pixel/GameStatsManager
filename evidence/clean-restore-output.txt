@@ -1,3 +1,0 @@
-  Determining projects to restore...
-  Restored /tmp/gamestats-v2-clean-ah8y5118/GameStatsManager/src/GameStats.Console/GameStats.Console.csproj (in 245 ms).
-  Restored /tmp/gamestats-v2-clean-ah8y5118/GameStatsManager/tests/GameStats.Tests/GameStats.Tests.csproj (in 463 ms).

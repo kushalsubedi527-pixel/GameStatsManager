@@ -101,7 +101,7 @@ TXT log timestamps are UTC ISO 8601. Log entries include affected IDs, values an
 
 The archived audit covers 46 traceability checkpoints. The archived Linux automated results are 97 passing MSTest cases and 19 passing process-level system checks. These are not a current Windows test pass; Application Control blocked discovery on the supplied Windows machine (0x800711C7, zero executed tests). Measured coverage is 93.13% of lines and 85.71% of branches in the production assembly. The entry point is tested by separate processes and has no in-process coverage hits. These figures are measurements, not proof that every environment or hardware failure is covered.
 
-Read `docs/AUDIT-REPORT.md` and `evidence/audit/audit-summary.json`. Current TRX, coverage XML and process-level results are under `evidence/audit/`. Earlier files outside that folder record earlier development runs and may have lower test counts.
+Read `evidence/audit/audit-summary.json`. Archived TRX, coverage XML and process-level results are under `evidence/audit/`.
 
 To collect coverage:
 

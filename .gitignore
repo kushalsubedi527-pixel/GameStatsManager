@@ -6,3 +6,9 @@ TestResults/
 *.user
 *.suo
 development-history.bundle
+
+# Local-only files, not published to GitHub
+/CET2007*.pdf
+/evidence/20261227-080749642/
+/evidence/20261227-080749642.zip
+

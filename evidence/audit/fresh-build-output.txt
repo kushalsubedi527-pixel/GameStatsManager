@@ -1,8 +1,0 @@
-  GameStats.Console -> /tmp/gamestats-final-a3s0zobt/GameStatsManager/src/GameStats.Console/bin/Release/net10.0/GameStats.Console.dll
-  GameStats.Tests -> /tmp/gamestats-final-a3s0zobt/GameStatsManager/tests/GameStats.Tests/bin/Release/net10.0/GameStats.Tests.dll
-
-Build succeeded.
-    0 Warning(s)
-    0 Error(s)
-
-Time Elapsed 00:00:12.13
