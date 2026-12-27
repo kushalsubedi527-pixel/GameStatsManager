@@ -11,8 +11,8 @@
 
 ## Remaining actions
 
-- [ ] Make the selected repository public and verify it without signing in.
-- [ ] Verify project-board public access and current task states.
+- [x] Make the selected repository public and verify it without signing in, checked 27 December.
+- [x] Verify public project-board access and current task states: Todo 2, In Progress 0, Done 1, checked 27 December.
 - [ ] Obtain an approved execution environment for the required tests and screencast.
 - [ ] Record and review an actual MP4 no longer than ten minutes.
 - [ ] Complete the official Canvas academic declaration truthfully.

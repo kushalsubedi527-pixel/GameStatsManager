@@ -12,4 +12,4 @@ C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensio
 
 Verify that executable exists before using it. A missing PATH entry is not proof that no Git installation exists.
 
-The instructor requires a public repository. Public visibility and project-board access must be verified separately through authorized GitHub settings and an anonymous view. Do not mark those checks complete until they have actually succeeded.
+The instructor requires a public repository. Public visibility and project-board access must be verified separately through authorized GitHub settings and an anonymous view. Both public URLs were successfully checked in a signed-out browser on 27 December 2026. Recheck the links before final submission.

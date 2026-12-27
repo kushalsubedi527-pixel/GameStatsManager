@@ -9,4 +9,4 @@ A new Windows diagnostic archive was reviewed. Build succeeded with 0 warnings a
 
 Archived Linux evidence: 97 passing MSTest cases and 19 process checks, retained separately. No new runtime execution occurred in this publishing workspace.
 
-The instructor permits either account but requires a public repository and a project link. Personal account selected. Repository and board public-access verification still pending browser completion. Report/data/code files are prepared; a completed screencast, official declaration and Canvas upload are not supplied or claimed.
+The instructor permits either account but requires a public repository and a project link. Personal account selected. Repository and board public access were verified in a signed-out browser on 27 December; board Todo 2, In Progress 0, Done 1. Report/data/code files are prepared; a completed screencast, official declaration and Canvas upload are not supplied or claimed.

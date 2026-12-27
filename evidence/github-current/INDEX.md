@@ -13,4 +13,4 @@ These supplied screenshots record the captured state, not live verification of t
 Repository: https://github.com/kushalsubedi527-pixel/GameStatsManager
 Project: https://github.com/users/kushalsubedi527-pixel/projects/2
 
-The latest captured commit was authored by Documentation Review and committed by Kushal Subedi. This package does not rewrite that history. The final documentation publication is later than those screenshots; consult the repository history for that new commit. Assessor access remains unverified.
+The latest captured commit was authored by Documentation Review and committed by Kushal Subedi. This package does not rewrite that history. The final documentation publication is later than those screenshots; consult the repository history for that new commit. Public signed-out access was subsequently verified on 27 December; see PUBLIC-ACCESS-20261227.md.

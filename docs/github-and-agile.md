@@ -10,7 +10,7 @@ Project board: https://github.com/users/kushalsubedi527-pixel/projects/2
 
 The personal repository retains the original development/integration history and existing issue board. The college repository kit25cksl-cyber/GameStatsManager is a secondary import and is not the selected submission link. Its initial/import commits are not represented as original student development; an exact verified archive preserves the original eight-commit snapshot there.
 
-Public repository and project-board access remain pending final browser verification in this revision. A signed-in owner view is not sufficient. The browser sign-in step requires the user's supported sign-in method; repository-content access through the connector does not imply browser settings access.
+On 27 December 2026 the owner made the selected repository and project board public. Both URLs then opened successfully in a signed-out browser. The observed board was Todo 2, In Progress 0 and Done 1: report #1 completed, screencast #2 and final submission #3 open. Windows execution remains tracked separately in #4. This access check does not complete the video, declaration or Canvas submission.
 
 ## Current evidence and task states
 

@@ -11,7 +11,7 @@ CET2007 Scenario 1: Game Library & Player Stats Manager. This C# console applica
 - [Current Windows verification](evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md)
 - [Remaining submission checklist](docs/submission-checklist.md)
 
-The module clarification on 27 December permits either personal or college GitHub accounts and requires a public repository plus the project link at submission. This personal repository is selected because it retains the original development/integration history and existing board. Public repository and board access are still pending final browser verification; do not assume anonymous access from a signed-in owner view. The college repository is a secondary copy, not the selected submission link.
+The module clarification on 27 December permits either personal or college GitHub accounts and requires a public repository plus the project link at submission. This personal repository is selected because it retains the original development/integration history and existing board. The repository and project board were made public and both opened successfully in a signed-out browser on 27 December 2026. The college repository is a secondary copy, not the selected submission link.
 
 ## Verification status
 
@@ -119,8 +119,8 @@ Use `GAMESTATS_DOTNET` only when dotnet is not on PATH. The check creates dispos
 
 ## Development history
 
-The portable `development-history.bundle` contains actual local commits. See `docs/github-and-agile.md` to clone and push them to your authorised account. Historical author and committer records are preserved. Future student-authored commits use the developer identity described in the handoff.
+The selected repository preserves its genuine development and integration commits. The downloadable submission package also includes the original local `development-history.bundle` as an archive. See `docs/github-and-agile.md` for history and repository guidance. Historical author and committer records are preserved. Future student-authored commits use the developer identity described in the handoff.
 
 ## Evidence and submission
 
-See `docs/AUDIT-REPORT.md`, `docs/verification-results.md`, `docs/requirements.csv`, `docs/evidence-checklist.md` and `docs/screencast-script.md`. A script is not a completed recording. Required personal/title-page details, GitHub/Agile screenshots, Visual Studio debugger screenshots and the MP4 must be completed before submission. No Canvas submission or public release has been performed.
+See the current report, `docs/submission-checklist.md`, `docs/screencast-script-current.md` and `evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md`. Supplied student details, earlier evidence and public GitHub links are included. A script is not a completed recording. An approved execution environment, actual MP4, official declaration and Canvas upload remain required. No current Windows pass or Canvas submission is claimed.
