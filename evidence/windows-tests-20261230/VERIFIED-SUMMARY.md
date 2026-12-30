@@ -13,6 +13,7 @@ The device owner turned Smart App Control off on the laptop (policy state now 0)
 | TRX counters | total 97, executed 97, passed 97, failed 0, not executed 0 |
 | TRX file | `windows-tests-20261230.trx` |
 | Raw console summaries | `debug-test-output.txt`, `release-test-output.txt` |
+| Supplied passing-test screenshot | `passing-test-screenshot.png` (owner's PowerShell capture: total 97, failed 0, succeeded 97, skipped 0) |
 
 The 27 December diagnostic in `evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md` remains a historical record of the Application Control block (0x800711C7, zero executed tests). For test execution it is superseded by this run. The archived Linux results (97 passing MSTest cases, 19 process checks, 93.13% line and 85.71% branch coverage) are retained separately and were not repeated here.
 

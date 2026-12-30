@@ -16,10 +16,13 @@ On 27 December 2026 the owner made the selected repository and project board pub
 
 G1-G5 under evidence/github-current are genuine earlier captures. They show the private repository, seven commits through 36ee28a, README and the board at Todo 2 / In Progress 1 / Done 0. Those values are dated capture facts, not current counts. Commit 94cd412 subsequently published the revised academic report/UML. New documentation commits preserve the earlier objects; no backdating or authorship rewrite is performed.
 
-- Issue #1 covers the report, identity, repository/board links, captions/references and PDF review.
+Fresh captures G1-G6 under evidence/github-current-20261230/ (30 December 2026) show the public repository, the hosted commit history, the rendered README, the project board at Todo 2 / In Progress 1 / Done 2, and the open/closed issue lists before the report refresh. The 30 December board capture lists #2 and #5 in Todo, #3 in Progress and #1/#4 in Done.
+
+- Issue #1 covers the report, identity, repository/board links, captions/references and PDF review; closed 27 December 2026.
 - Issue #2 remains open until an actual MP4 is recorded and reviewed, not merely scripted.
 - Issue #3 tracks final packaging, public-access verification, declaration and Canvas upload.
 - Issue #4 tracked the Windows execution block; closed on 30 December 2026 after the laptop test suite passed 97 of 97 cases (evidence/windows-tests-20261230/VERIFIED-SUMMARY.md).
+- Issue #5 tracks updating the report with the 30 December passing Windows test evidence and fresh captures; it is closed once the revised report is published.
 
 Update board columns only to reflect actual issue acceptance. Linking a newly created issue to the board and checking its visibility requires the board UI; creating a repository issue alone does not prove that it has been added to the project.
 
