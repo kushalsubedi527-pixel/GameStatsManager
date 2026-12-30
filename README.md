@@ -10,6 +10,7 @@ CET2007 Scenario 1: Game Library & Player Stats Manager. This C# console applica
 - [Editable draw.io UML and PNG/SVG exports](docs/diagrams/current-drawio)
 - [Current Windows verification](evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md)
 - [Windows test run, 30 December 2026: 97 passed](evidence/windows-tests-20261230/VERIFIED-SUMMARY.md)
+- [Fresh GitHub captures, 30 December 2026](evidence/github-current-20261230/INDEX.md)
 - [Remaining submission checklist](docs/submission-checklist.md)
 
 The module clarification on 27 December permits either personal or college GitHub accounts and requires a public repository plus the project link at submission. This personal repository is selected because it retains the original development/integration history and existing board. The repository and project board were made public and both opened successfully in a signed-out browser on 27 December 2026. The college repository is a secondary copy, not the selected submission link.
