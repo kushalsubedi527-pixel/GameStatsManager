@@ -9,15 +9,18 @@ CET2007 Scenario 1: Game Library & Player Stats Manager. This C# console applica
 - [Design report PDF](docs/GameStats-Design-Report.pdf) and [editable report](docs/GameStats-Design-Report.docx)
 - [Editable draw.io UML and PNG/SVG exports](docs/diagrams/current-drawio)
 - [Current Windows verification](evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md)
+- [Windows test run, 30 December 2026: 97 passed](evidence/windows-tests-20261230/VERIFIED-SUMMARY.md)
 - [Remaining submission checklist](docs/submission-checklist.md)
 
 The module clarification on 27 December permits either personal or college GitHub accounts and requires a public repository plus the project link at submission. This personal repository is selected because it retains the original development/integration history and existing board. The repository and project board were made public and both opened successfully in a signed-out browser on 27 December 2026. The college repository is a secondary copy, not the selected submission link.
 
 ## Verification status
 
-On 27 December 2026 the supplied Windows build succeeded with **0 warnings and 0 errors**. Application Control then blocked test discovery for GameStats.Tests.dll (0x800711C7); TRX records **zero executed tests**, despite command exit 0. A disposable GameStats.Console.exe startup was also blocked, exit 1. Status is **STILL BLOCKED**, not a current Windows pass. See the linked verified summary.
+On 27 December 2026 the supplied Windows build succeeded with **0 warnings and 0 errors**. Application Control then blocked test discovery for GameStats.Tests.dll (0x800711C7); that diagnostic remains a historical record in [Windows verification 27 December 2026](evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md).
 
-Archived Debian Linux evidence separately records **97 passing MSTest cases**, **19 process checks**, **93.13% line coverage** and **85.71% branch coverage**. Those runs were not repeated during this documentation revision. Earlier Windows manual captures remain historical evidence.
+**30 December 2026:** after the laptop owner turned Smart App Control off, both the Debug and Release Windows test runs passed: **97 passed, 0 failed, 0 skipped**. See [Windows test run 30 December 2026](evidence/windows-tests-20261230/VERIFIED-SUMMARY.md) for commands, raw console output and the TRX.
+
+Archived Debian Linux evidence separately records **97 passing MSTest cases**, **19 process checks**, **93.13% line coverage** and **85.71% branch coverage**. Earlier Windows manual captures remain historical evidence.
 
 ## Open in Visual Studio 2026
 
@@ -99,7 +102,7 @@ TXT log timestamps are UTC ISO 8601. Log entries include affected IDs, values an
 
 ## Audit verification
 
-The archived audit covers 46 traceability checkpoints. The archived Linux automated results are 97 passing MSTest cases and 19 passing process-level system checks. These are not a current Windows test pass; Application Control blocked discovery on the supplied Windows machine (0x800711C7, zero executed tests). Measured coverage is 93.13% of lines and 85.71% of branches in the production assembly. The entry point is tested by separate processes and has no in-process coverage hits. These figures are measurements, not proof that every environment or hardware failure is covered.
+The archived audit covers 46 traceability checkpoints. The archived Linux automated results are 97 passing MSTest cases and 19 passing process-level system checks. The current Windows test runs on 30 December 2026 also passed all 97 MSTest cases in Debug and Release. Measured coverage is 93.13% of lines and 85.71% of branches in the production assembly. The entry point is tested by separate processes and has no in-process coverage hits. These figures are measurements, not proof that every environment or hardware failure is covered.
 
 Read `evidence/audit/audit-summary.json`. Archived TRX, coverage XML and process-level results are under `evidence/audit/`.
 
@@ -123,4 +126,4 @@ The selected repository preserves its genuine development and integration commit
 
 ## Evidence and submission
 
-See the current report, `docs/submission-checklist.md`, `docs/screencast-script-current.md` and `evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md`. Supplied student details, earlier evidence and public GitHub links are included. A script is not a completed recording. An approved execution environment, actual MP4, official declaration and Canvas upload remain required. No current Windows pass or Canvas submission is claimed.
+See the current report, `docs/submission-checklist.md`, `docs/screencast-script-current.md`, `evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md` and `evidence/windows-tests-20261230/VERIFIED-SUMMARY.md`. Supplied student details, earlier evidence and public GitHub links are included. A script is not a completed recording. The actual MP4, official declaration and Canvas upload remain required. No Canvas submission is claimed.

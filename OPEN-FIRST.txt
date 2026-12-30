@@ -9,9 +9,9 @@ https://github.com/users/kushalsubedi527-pixel/projects/2
 2. Open docs/GameStats-Design-Report.pdf; editable DOCX is beside it.
 3. Current UML: docs/diagrams/current-drawio or GameStats-UML-Diagrams.zip.
 4. Open GameStatsManager.sln in Visual Studio with a compatible .NET 10 SDK, in an authorized execution environment.
-5. Read evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md before attempting laptop tests/startup. The recorded 27 December build passed, but tests and EXE startup remain blocked by Application Control.
+5. On 30 December 2026 the laptop owner turned Smart App Control off and the Windows MSTest suite passed: 97 passed, 0 failed in Debug and Release (evidence/windows-tests-20261230/VERIFIED-SUMMARY.md). The 27 December Application Control block remains a historical record (evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md).
 6. Follow docs/submission-checklist.md. Public repository and board access were verified on 27 December. Actual MP4, official declaration and Canvas upload remain incomplete.
 
 Run.cmd uses normal data; Run-Demo.cmd uses separate sample data; Run-Recording-Demo.cmd creates a fresh empty recording folder each launch. None is a workaround for security policy. Never overwrite live data with samples.
 
-Archived Linux results: 97 passing cases, 19 process checks; line/branch coverage 93.13%/85.71%. These are distinct from current Windows results.
+Archived Linux results: 97 passing cases, 19 process checks; line/branch coverage 93.13%/85.71%. Windows MSTest run on 30 December 2026: 97 passed, 0 failed.

@@ -1,6 +1,8 @@
 # Windows verification, 27 December 2026
 
-Status: **STILL BLOCKED**. This is current Windows evidence, separate from the archived Linux runs. The uploaded diagnostic archive was inspected independently; this repository update did not run commands on the laptop.
+> Historical record of the Application Control block on this date. For current Windows test execution see `evidence/windows-tests-20261230/VERIFIED-SUMMARY.md`.
+
+Status (27 December 2026): **BLOCKED**. This is the earlier Windows evidence, separate from the archived Linux runs. The uploaded diagnostic archive was inspected independently; this repository update did not run commands on the laptop.
 
 | Check | Recorded result |
 | --- | --- |

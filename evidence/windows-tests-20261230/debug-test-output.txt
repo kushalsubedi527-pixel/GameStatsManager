@@ -1,0 +1,9 @@
+﻿  Determining projects to restore...
+  All projects are up-to-date for restore.
+  GameStats.Console -> C:\Users\kusha\Downloads\GameStats-Current-Handoff\GameStatsManager\src\GameStats.Console\bin\Debug\net10.0\GameStats.Console.dll
+  GameStats.Tests -> C:\Users\kusha\Downloads\GameStats-Current-Handoff\GameStatsManager\tests\GameStats.Tests\bin\Debug\net10.0\GameStats.Tests.dll
+Test run for C:\Users\kusha\Downloads\GameStats-Current-Handoff\GameStatsManager\tests\GameStats.Tests\bin\Debug\net10.0\GameStats.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:    97, Skipped:     0, Total:    97, Duration: 330 ms - GameStats.Tests.dll (net10.0)
+

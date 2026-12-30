@@ -10,7 +10,7 @@ Project board: https://github.com/users/kushalsubedi527-pixel/projects/2
 
 The personal repository retains the original development/integration history and existing issue board. The college repository kit25cksl-cyber/GameStatsManager is a secondary import and is not the selected submission link. Its initial/import commits are not represented as original student development; an exact verified archive preserves the original eight-commit snapshot there.
 
-On 27 December 2026 the owner made the selected repository and project board public. Both URLs then opened successfully in a signed-out browser. The observed board was Todo 2, In Progress 0 and Done 1: report #1 completed, screencast #2 and final submission #3 open. Windows execution remains tracked separately in #4. This access check does not complete the video, declaration or Canvas submission.
+On 27 December 2026 the owner made the selected repository and project board public. Both URLs then opened successfully in a signed-out browser. The observed board was Todo 2, In Progress 0 and Done 1: report #1 completed, screencast #2 and final submission #3 open. Windows execution was tracked separately in #4, which was closed on 30 December 2026 after the laptop MSTest suite passed 97/97. This access check does not complete the video, declaration or Canvas submission.
 
 ## Current evidence and task states
 
@@ -19,13 +19,13 @@ G1-G5 under evidence/github-current are genuine earlier captures. They show the 
 - Issue #1 covers the report, identity, repository/board links, captions/references and PDF review.
 - Issue #2 remains open until an actual MP4 is recorded and reviewed, not merely scripted.
 - Issue #3 tracks final packaging, public-access verification, declaration and Canvas upload.
-- Issue #4 tracks the unresolved Windows execution block and requires real successful execution evidence to close.
+- Issue #4 tracked the Windows execution block; closed on 30 December 2026 after the laptop test suite passed 97 of 97 cases (evidence/windows-tests-20261230/VERIFIED-SUMMARY.md).
 
 Update board columns only to reflect actual issue acceptance. Linking a newly created issue to the board and checking its visibility requires the board UI; creating a repository issue alone does not prove that it has been added to the project.
 
 ## Runtime evidence
 
-The 27 December Windows investigation records a successful build but blocked test discovery and blocked EXE startup. No current Windows test pass is claimed. See evidence/windows-diagnosis-20261227/VERIFIED-SUMMARY.md. Archived Linux counters remain separate. No security policy was changed by this repository documentation update.
+The 27 December Windows investigation recorded a successful build but blocked test discovery and blocked EXE startup; that summary remains a historical record. On 30 December 2026, after the device owner turned Smart App Control off, both Debug and Release Windows test runs passed 97 of 97 MSTest cases. See evidence/windows-tests-20261230/VERIFIED-SUMMARY.md. Archived Linux counters remain separate. No production or test source was changed for these updates.
 
 ## Historical records
 
